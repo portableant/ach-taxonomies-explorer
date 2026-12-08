@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, Cambria, "Times New Roman", serif;
+  }
+
+  html[data-text-scale="large"] {
+    font-size: 112.5%;
+  }
+
+  html[data-text-scale="xlarge"] {
+    font-size: 125%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  html.a11y-dyslexia body,
+  html.a11y-dyslexia h1,
+  html.a11y-dyslexia h2 {
+    font-family: Verdana, Arial, Helvetica, sans-serif !important;
+    letter-spacing: 0.03em;
+    word-spacing: 0.1em;
+    line-height: 1.65;
+  }
+
+  html.a11y-high-contrast body {
+    background-color: #ffffff;
+    color: #020617;
+  }
+
+  html.a11y-high-contrast .border-stone-200,
+  html.a11y-high-contrast .border-stone-300,
+  html.a11y-high-contrast .border-slate-200 {
+    border-color: #0f172a !important;
+  }
+
+  html.a11y-high-contrast .text-slate-500,
+  html.a11y-high-contrast .text-slate-600 {
+    color: #1e293b !important;
+  }
+
+  html.a11y-reduced-motion *,
+  html.a11y-reduced-motion *::before,
+  html.a11y-reduced-motion *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #0f172a;
+    outline-offset: 2px;
+  }
+}
+
+/* Editorial styling overrides for Driver.js tour popovers */
+.driver-popover {
+  border: 1px solid #e7e5e4;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.25);
+  color: #0f172a;
+  font-family: var(--font-sans);
+}
+
+.driver-popover-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.driver-popover-description {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.driver-popover-next-btn {
+  background-color: #0f172a !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  text-shadow: none !important;
+  border: none !important;
+}
+
+.driver-popover-prev-btn {
+  border-radius: 8px !important;
+}
+
+/* Clean Print / Save-to-PDF Business Case Stylesheet */
+@media print {
+  header,
+  .no-print,
+  button[role="tab"],
+  nav {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  section,
+  article {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  footer {
+    margin-top: 1.5rem !important;
+    border-top: 1px solid #94a3b8 !important;
+  }
+}

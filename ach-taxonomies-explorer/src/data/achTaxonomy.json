@@ -1,0 +1,1364 @@
+{
+  "metadata": {
+    "schemaVersion": "2.0.0",
+    "validatedAgainst": [
+      "Leeson, A. (2026). Developing Taxonomies for Arts, Culture and Heritage: Executive Summary. London: Historic England.",
+      "Brown, H., Leeson, A., Towell, P., Woodley, S., Carlisle, P., & Bennett, E. (2026). ACH Taxonomies Project report 3.1: Taking Stock: A Taxonomy of Assets for Arts, Culture and Heritage. London: Historic England.",
+      "Bennett, E., & Leeson, A. (2026). ACH Taxonomies Project report 3.2: Services and Activities: Taxonomies for Arts, Culture, and Heritage. London: Historic England.",
+      "Bennett, E., & Leeson, A. (2026). ACH Taxonomies Project report 3.3: A Taxonomy of Benefits for Arts, Culture and Heritage. London: Historic England.",
+      "Bennett, E. (2026). ACH Taxonomies Project report 3.4: Developing the ACH Taxonomies Framework: Stakeholder Report. London: Historic England.",
+      "Colwill, T., Mahajan, D., & Sajeev, M. (2026). Unlocking the Value and Impact of Archaeology. Research Report Series 20/2026. Historic England."
+    ],
+    "funding": "Culture and Heritage Capital (CHC) Programme (AH/Y000552/1), funded by AHRC (UKRI) and DCMS.",
+    "hubUrl": "https://historicengland.org.uk/research/current/social-and-economic-research/culture-and-heritage-capital/achtaxonomies/",
+    "projectTimeline": "September 2023 - August 2026"
+  },
+  "conceptualNotes": {
+    "bundledProducts": "ACH stocks are defined as bottom-up 'bundled products' (Bhargava, 2021) combining tangible, intangible, and digital assets at a snapshot in time, using post-coordination rather than rigid pre-coordinated categories.",
+    "digitalAssets": "Digital is NOT a separate stock category; following stakeholder consensus and ESPON HERMES, digital (e.g. scans, MP4s, born-digital scripts) is treated as a form/descriptor of an asset.",
+    "nonLinearity": "The Cascade Model (Stocks -> Activities -> Services -> Benefits) is a practical analytical simplification of a broader regenerative cycle; activities can generate new stocks (e.g. new knowledge or IP).",
+    "wellbeingOutcomesAndDisbenefits": "Benefits are better described as 'wellbeing outcomes' to objectively capture positive, negative (disbenefits), and neutral states across concurrent, experienced, and extended/cumulative timeframes (Carnwath & Brown, 2014).",
+    "beneficiariesAndCulturalRights": "A formal taxonomy of beneficiaries (e.g. UK National Accounts institutional units or NESCS Plus) and cultural rights (baseline human rights, not benefits) are noted as future research areas.",
+    "numberingNote": "Domain 1 sub-domain numbering follows Report 3.1 (Taking Stock): 1.1 Collections & Archives, 1.2 Designations, 1.3 Cultural Heritage Landscapes, 1.4 Buildings & Structures, 1.5 IP & IPPs, 1.6 Furnishings & Equipment."
+  },
+  "evidenceStats": {
+    "focusGroupsAndWorkshops": 40,
+    "individualsEngaged": "130+",
+    "organisationsEngaged": "80+",
+    "caseStudiesCount": 8,
+    "technicalReportsCount": 15,
+    "nationalSurveyN": 70,
+    "internationalSurveyN": 103,
+    "surveyFindings": {
+      "internationalTriedMeasuring": "44%",
+      "nationalFrequentlyMeasured": "42%",
+      "nationalRarelyMeasured": "29%",
+      "nationalFoundDifficult": "58%",
+      "nationalFoundVeryDifficult": "24%",
+      "internationalExpectIncreasedDemand": "90.9%",
+      "nationalExpectIncreasedDemand": "92.7%",
+      "nationalSurveyBreakdowns": {
+        "stocksMostSelected": {
+          "Designated/Non-Designated Buildings and Structures": "28%",
+          "Collections and Archives": "18%",
+          "Creative and Artistic Works": "10%",
+          "Other (primarily wanting multiple categories)": "8%"
+        },
+        "servicesMostSelected": {
+          "Experiential": "83%",
+          "Identity": "73%",
+          "Capability": "60%",
+          "Environmental": "43%",
+          "Functional": "43%",
+          "Other": "12%"
+        },
+        "enablingActivitiesMostSelected": {
+          "Conservation and Preservation": "65%",
+          "Transmission and Engagement": "65%",
+          "Creation and Production": "47%",
+          "Use and Trade": "33%",
+          "Other": "9%"
+        },
+        "culturalActivitiesMostSelected": {
+          "Using and Engaging": "89%",
+          "Sharing and Caring": "65%",
+          "Other": "9%"
+        },
+        "benefitsMostSelected": {
+          "Personal Wellbeing": "83%",
+          "Education and Skills": "76%",
+          "Where We Live": "70%",
+          "Personal Finance": "18%",
+          "Other": "9%"
+        }
+      }
+    }
+  },
+  "vocabularies": [
+    {
+      "name": "FISH Thesaurus of Monument Types",
+      "scope": "Built and buried heritage of the British Isles (sites, monuments, buildings, structures)"
+    },
+    {
+      "name": "FISH Historic Characterisation Thesaurus",
+      "scope": "Historic Landscape and Seascape Characterisation"
+    },
+    {
+      "name": "OASIS Protection Status",
+      "scope": "Statutory and non-statutory designations (Scheduled Monument, World Heritage Site, Listed Building, Conservation Area)"
+    },
+    {
+      "name": "FISH Archaeological Objects Thesaurus",
+      "scope": "Archaeological and museum objects in Britain and Ireland"
+    },
+    {
+      "name": "Copyright, Designs and Patents Act 1988",
+      "scope": "UK legal definition of IP fixed in material form"
+    },
+    {
+      "name": "DCMS / UNESCO 2003 ICH Convention (7 UK Categories)",
+      "scope": "Intangible Cultural Heritage domains"
+    },
+    {
+      "name": "Getty Art and Architecture Thesaurus (AAT)",
+      "scope": "Furnishings, equipment, collections, and creative works"
+    },
+    {
+      "name": "CIDOC CRM & LRMoo",
+      "scope": "Ontology distinguishing intangible creative works, expressions, manifestations, and tangible items"
+    },
+    {
+      "name": "UK SIC (2007) / NACE / ISIC & SOC",
+      "scope": "Economic activity proxies for Enabling Activities"
+    },
+    {
+      "name": "ONS UK Measures of National Well-being (UK MNW)",
+      "scope": "10 core wellbeing outcome domains"
+    }
+  ],
+  "stocks": [
+    {
+      "id": "1",
+      "name": "ACH Objects and Materials",
+      "description": "Physical and tangible assets aligned with cultural economic theories of cultural value embedded in objects (Throsby, 1999).",
+      "subdomains": [
+        {
+          "id": "1.1",
+          "name": "Collections and Archives",
+          "description": "Groupings of objects and artefacts held in museums, galleries, libraries, and archives, including associated cataloguing/acquisition metadata stored in databases.",
+          "vocabularies": [
+            "FISH Archaeological Objects Thesaurus",
+            "Getty AAT"
+          ],
+          "examples": [
+            "Archive Collections",
+            "Art Collections",
+            "Library Collections",
+            "Museum Collections",
+            "Natural Collections (geology, entomology, zooarchaeology)"
+          ]
+        },
+        {
+          "id": "1.2",
+          "name": "Designations",
+          "description": "Classifications of statutory and non-statutory designated assets and protected statuses. Conceptually a separate post-coordinated dimension/descriptor of 1.3 and 1.4 rather than a strictly mutually exclusive sub-domain.",
+          "vocabularies": [
+            "OASIS Protection Status",
+            "FISH"
+          ],
+          "examples": [
+            "Designated Archaeological Areas",
+            "Area of Outstanding Natural Beauty",
+            "Conservation Area (~10,000 in England)",
+            "Historic Marine Protection Area",
+            "Inventory of Battlefields",
+            "Listed Building",
+            "Locally Listed Heritage Asset",
+            "Scheduled Monument",
+            "World Heritage Site",
+            "National Register of Historic Vessels"
+          ]
+        },
+        {
+          "id": "1.3",
+          "name": "Cultural Heritage Landscapes",
+          "description": "Landscapes shaped by human activity and their protection regimes, allowing a landscape or historic quarter to be classified as a single collection at flexible levels of specificity (e.g. Urban Settlement -> Town -> Market Town).",
+          "vocabularies": [
+            "FISH Historic Landscape Character Thesaurus",
+            "OASIS Protection Status"
+          ],
+          "examples": [
+            "Civic Amenities",
+            "Commerce",
+            "Communications and Movement",
+            "Cultural Topography",
+            "Enclosure",
+            "Fisheries and Aquaculture",
+            "Industry",
+            "Military",
+            "Orchards and Horticulture",
+            "Recreation and Leisure",
+            "Rural Settlement",
+            "Unimproved Land",
+            "Urban Settlement",
+            "Valley Floor and Wetland Exploitation",
+            "Woodland"
+          ]
+        },
+        {
+          "id": "1.4",
+          "name": "Buildings and Structures",
+          "description": "Single built works or structures including arts and cultural venues, community centres, streetscapes, and 'meanwhile spaces' (counted only when in use as a cultural venue at point of measurement to avoid double counting).",
+          "vocabularies": [
+            "FISH Thesaurus of Monument Types",
+            "OASIS Protection Status"
+          ],
+          "examples": [
+            "Music, Speech and Dance Venue (Bandstand, Cabaret, Concert Hall, Dance Hall, Dance Studio, Music Hall, Nightclub, Opera Theatre)",
+            "Artists Studios",
+            "Cinema & Open Air Cinema",
+            "Visitor Centre",
+            "Community Centres & Village Halls",
+            "Meanwhile Spaces",
+            "Agricultural",
+            "Commercial",
+            "Defence",
+            "Domestic",
+            "Educational",
+            "Industry and Utilities",
+            "Maritime",
+            "Religious, Ritual and Funerary",
+            "Transport"
+          ]
+        },
+        {
+          "id": "1.5",
+          "name": "Intellectual Property (IP) and Intellectual Property Products (IPPs)",
+          "description": "IP and resulting bundled IPPs fixed in material form under the UK Copyright, Designs and Patents Act 1988, modeled via CIDOC CRM and LRMoo. Separates tangible/fixed IPPs from underlying non-IP concepts/public domain knowledge (2.1).",
+          "vocabularies": [
+            "Copyright, Designs and Patents Act 1988",
+            "2008 SNA / ONS",
+            "CIDOC CRM",
+            "LRMoo"
+          ],
+          "examples": [
+            "Original manuscripts",
+            "Films (bundled script, soundtrack, performances)",
+            "Music & sound recordings",
+            "ACH-specific software and databases",
+            "Designs",
+            "Choreography",
+            "Trademarks"
+          ]
+        },
+        {
+          "id": "1.6",
+          "name": "Furnishings and Equipment",
+          "description": "Primarily movable owned artefacts used for recurrent cultural production over more than one accounting period (analogous to FRS 102 Plant & Equipment, plus accrued cultural value). Distinct from curated Collections & Archives (1.1).",
+          "vocabularies": [
+            "Getty AAT",
+            "FRS 102"
+          ],
+          "examples": [
+            "Tools and equipment",
+            "Musical instruments & sound devices",
+            "Props and sets",
+            "Costumes and theatrical wardrobe",
+            "Staging, lighting, and PA equipment",
+            "Vehicles",
+            "Recreational artifacts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Creative and Cultural Knowledge",
+      "description": "Intangible cultural capital underpinned by sociological perspectives (Bourdieu, 1986; Klamer, 2004), capturing value within people, communities, and social structures.",
+      "subdomains": [
+        {
+          "id": "2.1",
+          "name": "Data, Information and Knowledge",
+          "description": "Non-IP concepts, public domain works, tacit/implicit knowledge (ISO 30401), unrecorded R&D/co-created knowledge, Traditional Cultural Expressions (TCEs), and rights/licenses to exploit IP.",
+          "vocabularies": [
+            "ISO 30401 Knowledge Management",
+            "WIPO TCEs",
+            "HMRC BIM35810"
+          ],
+          "examples": [
+            "Public domain myths, legends, and characters",
+            "Tacit organisational and diaspora memory (e.g. Tiger Bay)",
+            "Co-created audience/visitor insights",
+            "Traditional Cultural Expressions (e.g. Harris Tweed)",
+            "IP licenses, permissions, and software usage rights"
+          ]
+        },
+        {
+          "id": "2.2",
+          "name": "Intangible Infrastructure",
+          "description": "Human-made social structures facilitating knowledge exchange, collaboration, and absorptive capacity (distinct from physical cultural infrastructure and general internet/tech infrastructure).",
+          "vocabularies": [
+            "Bennett Institute Social Infrastructure",
+            "Frischmann (2012)"
+          ],
+          "examples": [
+            "Formal and informal practitioner networks",
+            "Communities of practice",
+            "Creative clusters, corridors, and hubs",
+            "Partnerships and freelance ecosystems",
+            "Governance structures, policies, and open-source/copyleft norms"
+          ]
+        },
+        {
+          "id": "2.3",
+          "name": "Intangible Cultural Heritage",
+          "description": "Living heritage reflecting community identity, following the UK DCMS 2025 implementation of the 2003 UNESCO Convention (7 UK categories).",
+          "vocabularies": [
+            "UNESCO 2003 ICH Convention",
+            "DCMS 2025 UK ICH Categories"
+          ],
+          "examples": [
+            "1. Oral Expressions (proverbs, riddles, songs, nursery rhymes, storytelling)",
+            "2. Performing Arts (musical practices, dance, drama)",
+            "3. Social Practices (calendar/seasonal customs, festivals, celebrations, rituals)",
+            "4. Nature, Land, and Spirituality (building techniques, land management, ecological knowledge)",
+            "5. Crafts (weaving, wood carving, pottery, blacksmithing, stonemasonry, thatching)",
+            "6. Sports and Games (Stoolball, Highland Games, Cornish Wrestling, Bando, Hurling)",
+            "7. Culinary Practices (traditional dishes, social sharing of food and drink)"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": {
+    "cultural": [
+      {
+        "id": "ca-1",
+        "name": "Using and engaging",
+        "description": "Active or passive end-user interactions with ACH stocks that activate or enhance service flows (note: passive/non-use existence values can also occur without active cultural activity).",
+        "examples": [
+          "Participating",
+          "Creating",
+          "Storytelling",
+          "Viewing",
+          "Listening",
+          "Reading",
+          "Attending",
+          "Worshipping",
+          "Meditating",
+          "Playing",
+          "Learning",
+          "Discovering",
+          "Exercising",
+          "Visiting"
+        ]
+      },
+      {
+        "id": "ca-2",
+        "name": "Sharing and caring",
+        "description": "End-user stewardship and community-supporting activities. Volunteering is placed here to capture benefits to volunteers as end-users, while acknowledging volunteers also support organisational enabling activities.",
+        "examples": [
+          "Volunteering",
+          "Campaigning",
+          "Raising awareness",
+          "Sharing",
+          "Fundraising",
+          "Stewardship",
+          "Supporting"
+        ]
+      }
+    ],
+    "enabling": [
+      {
+        "id": "ea-1",
+        "name": "Conservation and identification",
+        "description": "Organisational activities to identify, document, protect, and maintain ACH stocks (condenses HERMES Identification & Recognition and Preservation & Conservation; includes archaeological planning and development processes per Report 3.4).",
+        "examples": [
+          "Conserving",
+          "Restoring",
+          "Developing",
+          "Researching",
+          "Identifying",
+          "Discovering",
+          "Archiving",
+          "Curating",
+          "Cataloging",
+          "Archaeological planning and development"
+        ],
+        "sicExamples": [
+          "91.30 Conservation, restoration and other support activities for cultural heritage",
+          "43.99 Other specialised construction activities n.e.c."
+        ]
+      },
+      {
+        "id": "ea-2",
+        "name": "Transmission and engagement",
+        "description": "Organisational activities that disseminate information, interpret heritage, and engage audiences.",
+        "examples": [
+          "Engaging",
+          "Educating",
+          "Promoting",
+          "Training",
+          "Publicising",
+          "Performing"
+        ],
+        "sicExamples": [
+          "5913 Motion picture, video and television programme distribution activities",
+          "5914 Motion picture projection activities",
+          "5920 Sound recording and music publishing activities",
+          "6010 Radio broadcasting"
+        ]
+      },
+      {
+        "id": "ea-3",
+        "name": "Use and trade",
+        "description": "Organisational commercial, retail, ticketing, and property occupancy activities.",
+        "examples": [
+          "Selling",
+          "Buying",
+          "Ticketing",
+          "Occupying"
+        ],
+        "sicExamples": [
+          "4763 Retail sale in commercial art galleries",
+          "6202 Computer consultancy activities",
+          "68.20 Rental and operating of own or leased real estate",
+          "7312 Media representation",
+          "7722 Renting of video tapes and disks"
+        ]
+      },
+      {
+        "id": "ea-4",
+        "name": "Creation and production",
+        "description": "Organisational activities that create and grow ACH stocks (includes rehearsing per Report 3.4).",
+        "examples": [
+          "Commissioning",
+          "Producing",
+          "Creation",
+          "Rehearsing",
+          "Research and development",
+          "Acquisition"
+        ],
+        "sicExamples": [
+          "5911 Motion picture, video and television programme production activities",
+          "5912 Motion picture, video and television programme post-production activities",
+          "6201 Computer programming activities",
+          "7410 Specialised design activities",
+          "7420 Photographic activities",
+          "9001 Performing arts",
+          "9003 Artistic creation"
+        ]
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "s-1",
+      "name": "Experiential Services",
+      "description": "Transitory, ephemeral felt experiences produced through everyday or one-off interactions between people and ACH stocks (combines ECHCA aesthetic and inspiration services). Can be positive or negative.",
+      "types": [
+        {
+          "name": "Emotion",
+          "description": "Internal registers of emotion (e.g. Plutchik's 8 primary emotions, Ekman's 6)",
+          "examples": [
+            "Sadness",
+            "Anger",
+            "Happiness",
+            "Surprise",
+            "Joy",
+            "Awe",
+            "Grief",
+            "Guilt",
+            "Shame"
+          ]
+        },
+        {
+          "name": "Affect",
+          "description": "Collective, shared, transpersonal felt intensities",
+          "examples": [
+            "Atmospheres",
+            "Vibes",
+            "States",
+            "Moods",
+            "Shared intensities"
+          ]
+        },
+        {
+          "name": "Sensory",
+          "description": "Embodied sensory experience across the 8 sensory systems (including aesthetic appreciation)",
+          "examples": [
+            "Visual",
+            "Auditory",
+            "Olfactory",
+            "Gustatory",
+            "Tactile",
+            "Vestibular",
+            "Proprioception",
+            "Interoception"
+          ]
+        },
+        {
+          "name": "Behavioural",
+          "description": "External manifestations of felt experience",
+          "examples": [
+            "Crying",
+            "Laughing",
+            "Cheering",
+            "Applauding",
+            "Smiling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s-2",
+      "name": "Identity Services",
+      "description": "Interactions which create and embed individual and social identity (combines ECHCA identity and communal services), including perceived authenticity and ontological security. Can also generate negative exclusion/alienation.",
+      "types": [
+        {
+          "name": "Individual (Personal Identity)",
+          "description": "Personal traits and attributes differentiating the individual from others",
+          "examples": [
+            "Sense of self",
+            "Interests",
+            "Personality",
+            "Perceived authenticity",
+            "Distinctiveness"
+          ]
+        },
+        {
+          "name": "Social Identity",
+          "description": "Identities developed through social, cultural, and place-based processes",
+          "examples": [
+            "Sense of place",
+            "Sense of community",
+            "Collective memories",
+            "Social bonds",
+            "Spirituality",
+            "Ontological security",
+            "Rootedness"
+          ]
+        }
+      ],
+      "measurementTools": [
+        "Utrecht Management of Identity Commitments Scale (U-MICS)",
+        "Social and Personal Identities Scale (SIPI)",
+        "About Me Questionnaire (AMQ)",
+        "Aspects of Identity Questionnaire (AIQ-IV)"
+      ]
+    },
+    {
+      "id": "s-3",
+      "name": "Capability Services",
+      "description": "Enable abilities, competencies, and creative practice through formal or informal transmission of knowledge and skills (combines ECHCA knowledge and creativity; includes 'practice' per Report 3.4).",
+      "types": [
+        {
+          "name": "Formal",
+          "description": "Exchange and transmission of formal skills and knowledge",
+          "examples": [
+            "Design",
+            "Craft",
+            "Construction & heritage repair",
+            "Technical & digital skills",
+            "Practice"
+          ]
+        },
+        {
+          "name": "Informal",
+          "description": "Exchange and transmission of informal or 'soft' skills and knowledge",
+          "examples": [
+            "Empathy",
+            "Creativity",
+            "Collaboration",
+            "Communication",
+            "Decision-making",
+            "Problem solving",
+            "Resilience",
+            "Confidence",
+            "Innovation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s-4",
+      "name": "Environmental Services",
+      "description": "Ecosystem services provided through interactions of ACH stocks with people and environments (aligned with ENCA / ONS Natural Capital; excludes cultural ecosystem services which are covered elsewhere).",
+      "types": [
+        {
+          "name": "Provisioning",
+          "description": "Products extracted, harvested, or derived from nature",
+          "examples": [
+            "Timber",
+            "Water resources",
+            "Food",
+            "Fuel",
+            "Renewable energy (e.g. festival solar/mobile power hubs)"
+          ]
+        },
+        {
+          "name": "Regulating",
+          "description": "Regulation of natural processes maintaining environmental quality",
+          "examples": [
+            "Air quality regulation",
+            "Carbon sequestration",
+            "Urban cooling",
+            "Flood mitigation",
+            "Noise mitigation",
+            "Pollination"
+          ]
+        },
+        {
+          "name": "Supporting / Bundled",
+          "description": "Essential intermediate services supporting other ecosystem services",
+          "examples": [
+            "Habitat provision (e.g. swifts in churches, peregrine falcons on cathedrals, calaminarian grasslands)",
+            "Soil formation",
+            "Nutrient cycling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s-5",
+      "name": "Functional Services",
+      "description": "Productive use and market/economic exchange of ACH stocks (analogous to OECD capital services; aligned with ONS UK National Accounts transaction categories).",
+      "types": [
+        {
+          "name": "Transaction in products",
+          "description": "Market exchanges of goods and services",
+          "examples": [
+            "Ticket transactions",
+            "Property rental or sales",
+            "Studio/venue hire",
+            "Equipment hire"
+          ]
+        },
+        {
+          "name": "Distributive transactions",
+          "description": "Unrequited transfers of income or wealth between economic units",
+          "examples": [
+            "Wages and remuneration",
+            "Taxes and subsidies",
+            "Tax reliefs and grants",
+            "Income",
+            "In-kind transfers"
+          ]
+        },
+        {
+          "name": "Financial transactions",
+          "description": "Transactions in financial claims",
+          "examples": [
+            "Insurance",
+            "Loans",
+            "Pensions"
+          ]
+        }
+      ]
+    }
+  ],
+  "benefits": [
+    {
+      "id": "1",
+      "name": "Personal Wellbeing",
+      "description": "Umbrella domain strongly correlated with the other 9 domains; uses ONS4 plus Hope and Fair Treatment (also measured via WEMWBS, WHOQOL, PANAS).",
+      "subdomains": [
+        {
+          "id": "1.1",
+          "name": "Life Satisfaction",
+          "indicators": [
+            "Overall, how satisfied are you with your life nowadays? (0-10)"
+          ]
+        },
+        {
+          "id": "1.2",
+          "name": "Worthwhile",
+          "indicators": [
+            "To what extent do you feel the things you do in life are worthwhile? (0-10)"
+          ]
+        },
+        {
+          "id": "1.3",
+          "name": "Happy",
+          "indicators": [
+            "Overall, how happy did you feel yesterday? (0-10)"
+          ]
+        },
+        {
+          "id": "1.4",
+          "name": "Anxiety",
+          "indicators": [
+            "Overall, how anxious did you feel yesterday? (0-10)"
+          ]
+        },
+        {
+          "id": "1.5",
+          "name": "Hopeful",
+          "indicators": [
+            "Overall, how hopeful do you feel about your future? (0-10)"
+          ]
+        },
+        {
+          "id": "1.6",
+          "name": "Fair Treatment",
+          "indicators": [
+            "How fairly or unfairly do you feel you are treated by society?"
+          ]
+        },
+        {
+          "id": "1.7",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Our Relationships",
+      "description": "Social relationships with family, friends, wider social networks, trust, loneliness, and community cohesion.",
+      "subdomains": [
+        {
+          "id": "2.1",
+          "name": "Social networks and personal relationships",
+          "indicators": [
+            "Happiness/satisfaction with relationships",
+            "Level of connection",
+            "People to rely on",
+            "Going out socially"
+          ]
+        },
+        {
+          "id": "2.2",
+          "name": "Trust",
+          "indicators": [
+            "Interpersonal (particularised) trust",
+            "Generalised social trust",
+            "Extent people trust others"
+          ]
+        },
+        {
+          "id": "2.3",
+          "name": "Loneliness and Social Isolation",
+          "indicators": [
+            "Subjective loneliness (feeling left out, lacking companionship)",
+            "Objective social isolation (size/frequency of network)"
+          ]
+        },
+        {
+          "id": "2.4",
+          "name": "Community cohesion",
+          "indicators": [
+            "Frequency of interactions with neighbours",
+            "Cross-group social interactions",
+            "Extent people from different backgrounds get on well"
+          ]
+        },
+        {
+          "id": "2.5",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Health",
+      "description": "Physical health, mental health, and health-promoting behaviours (aligned with ONS, Understanding Society, NHS Health Survey for England).",
+      "subdomains": [
+        {
+          "id": "3.1",
+          "name": "Physical Health",
+          "indicators": [
+            "Healthy life expectancy",
+            "Physical health conditions (~100 variables in Understanding Society)",
+            "Self-reported health status",
+            "Biological health indicators"
+          ]
+        },
+        {
+          "id": "3.2",
+          "name": "Mental Health",
+          "indicators": [
+            "Anxiety and depression data",
+            "Satisfaction with mental health",
+            "General Health Questionnaire (GHQ) scores (~110 variables in Understanding Society)"
+          ]
+        },
+        {
+          "id": "3.3",
+          "name": "Healthy living and behaviours",
+          "indicators": [
+            "Exercising",
+            "Caregiving",
+            "Health-promoting cultural/outdoor participation"
+          ]
+        },
+        {
+          "id": "3.4",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "What we Do",
+      "description": "Subjective and objective measures of work, leisure, cultural participation, and volunteering (DCMS Community & Engagement Survey, ONS Time Use).",
+      "subdomains": [
+        {
+          "id": "4.1",
+          "name": "Participation",
+          "indicators": [
+            "Likelihood of participating/visiting",
+            "Number of visitors",
+            "Barriers to participation",
+            "Average daily time spent"
+          ]
+        },
+        {
+          "id": "4.2",
+          "name": "Engagement",
+          "indicators": [
+            "Frequency of participation/visitation",
+            "Propensity for future engagement",
+            "Memberships"
+          ]
+        },
+        {
+          "id": "4.3",
+          "name": "Satisfaction with time use",
+          "indicators": [
+            "Satisfaction/dissatisfaction with ACH experience, activity, or facilities"
+          ]
+        },
+        {
+          "id": "4.4",
+          "name": "Volunteering",
+          "indicators": [
+            "Number of volunteers",
+            "Volunteer hours",
+            "Type of volunteering"
+          ]
+        },
+        {
+          "id": "4.5",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Where we Live",
+      "description": "Housing, local environment, spatial belonging, place attachment, pride in place, and safety (supplemented with Historic England Social Impact Framework).",
+      "subdomains": [
+        {
+          "id": "5.1",
+          "name": "Place satisfaction",
+          "indicators": [
+            "Satisfaction with area lived/worked/visited",
+            "Satisfaction with local ACH amenities",
+            "Perceived positive/negative change over time"
+          ]
+        },
+        {
+          "id": "5.2",
+          "name": "Place attachment",
+          "indicators": [
+            "Emotional bond to place (dependence, affect, identity, social bonding)",
+            "Plans to stay",
+            "Willingness to improve neighbourhood"
+          ]
+        },
+        {
+          "id": "5.3",
+          "name": "Sense of Belonging to place",
+          "indicators": [
+            "Spatial sense of belonging and fitting into a place (distinct from non-spatial group belonging in 2.4)"
+          ]
+        },
+        {
+          "id": "5.4",
+          "name": "Pride in place",
+          "indicators": [
+            "Level of pride in local area (kept distinct from belonging to capture nuanced feelings)"
+          ]
+        },
+        {
+          "id": "5.5",
+          "name": "Perceptions of safety",
+          "indicators": [
+            "Feeling safe in place",
+            "Safety concerns",
+            "Crime data and perceptions"
+          ]
+        },
+        {
+          "id": "5.6",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Education and Skills",
+      "description": "Human capital, qualifications, skills, satisfaction with education, and personal development.",
+      "subdomains": [
+        {
+          "id": "6.1",
+          "name": "Knowledge and skills",
+          "indicators": [
+            "Self-reported awareness/knowledge",
+            "Skills types and gaps",
+            "Job readiness",
+            "Lifetime earnings"
+          ]
+        },
+        {
+          "id": "6.2",
+          "name": "Educational qualifications and training",
+          "indicators": [
+            "Qualification levels",
+            "Vocational training/apprenticeships",
+            "Number of trainees/students",
+            "NEET status"
+          ]
+        },
+        {
+          "id": "6.3",
+          "name": "Satisfaction with education and skills",
+          "indicators": [
+            "Satisfaction with own education/skills",
+            "Satisfaction with education system"
+          ]
+        },
+        {
+          "id": "6.4",
+          "name": "Personal development",
+          "indicators": [
+            "Educational aspirations",
+            "Generalised Self-Efficacy scale",
+            "Rosenberg Self-Esteem scale",
+            "Educational visits"
+          ]
+        },
+        {
+          "id": "6.5",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Civic Engagement and Governance",
+      "description": "Adapted from ONS 'Governance' by adding 'Civic Engagement' (aligned with OECD) to capture active, everyday community participation and empowerment.",
+      "subdomains": [
+        {
+          "id": "7.1",
+          "name": "Civic Engagement",
+          "indicators": [
+            "Signing petitions",
+            "Attending public meetings",
+            "Fundraising",
+            "Joining demonstrations",
+            "Taking part in consultations"
+          ]
+        },
+        {
+          "id": "7.2",
+          "name": "Voice",
+          "indicators": [
+            "Voter turnout",
+            "Feeling heard in local/national politics",
+            "Degree of empowerment"
+          ]
+        },
+        {
+          "id": "7.3",
+          "name": "Trust in Institutions",
+          "indicators": [
+            "Self-reported trust/distrust in institutions (government, police, courts, cultural bodies)"
+          ]
+        },
+        {
+          "id": "7.4",
+          "name": "Satisfaction with Institutions",
+          "indicators": [
+            "Self-reported satisfaction/dissatisfaction with institutions"
+          ]
+        },
+        {
+          "id": "7.5",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Environment",
+      "description": "Greenhouse gas emissions (including embodied carbon of historic buildings), energy use, environmental condition, climate literacy, and pro-environmental behaviours.",
+      "subdomains": [
+        {
+          "id": "8.1",
+          "name": "Greenhouse Gas Emissions",
+          "indicators": [
+            "Operational and embodied carbon",
+            "Digital emissions",
+            "Carbon sequestration"
+          ]
+        },
+        {
+          "id": "8.2",
+          "name": "Energy use",
+          "indicators": [
+            "Total energy use",
+            "Renewable energy use",
+            "Heating/cooling retrofit metrics"
+          ]
+        },
+        {
+          "id": "8.3",
+          "name": "Condition of the environment",
+          "indicators": [
+            "Urban heat island",
+            "Erosion/flooding",
+            "Air quality and noise",
+            "Biodiversity and priority species",
+            "Waste"
+          ]
+        },
+        {
+          "id": "8.4",
+          "name": "Climate literacy and awareness",
+          "indicators": [
+            "Environmental awareness levels",
+            "Perceived personal responsibility",
+            "Environmental learning and accredited training"
+          ]
+        },
+        {
+          "id": "8.5",
+          "name": "Pro-Environmental lifestyle and behaviours",
+          "indicators": [
+            "Pro-Environmental Behaviour Scale (Conservation Lifestyles, Land Stewardship, Social Environmentalism, Environmental Citizenship)"
+          ]
+        },
+        {
+          "id": "8.6",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Economy",
+      "description": "Market transactions, GVA, employment (SIC/SOC), visitor economy, business resilience, productivity, and innovation spillovers.",
+      "subdomains": [
+        {
+          "id": "9.1",
+          "name": "Employment",
+          "indicators": [
+            "Jobs created/safeguarded",
+            "Self-employment",
+            "Job satisfaction/security",
+            "Employment by SIC/SOC"
+          ]
+        },
+        {
+          "id": "9.2",
+          "name": "Final Production of goods and services (output)",
+          "indicators": [
+            "GDP",
+            "Gross Value Added (GVA)",
+            "Sector output"
+          ]
+        },
+        {
+          "id": "9.3",
+          "name": "Business resilience",
+          "indicators": [
+            "Business units",
+            "Birth/death/survival rates",
+            "Turnover",
+            "Skills shortages"
+          ]
+        },
+        {
+          "id": "9.4",
+          "name": "Trade",
+          "indicators": [
+            "Exports and imports of cultural goods/services",
+            "Ticket sales and rental revenues"
+          ]
+        },
+        {
+          "id": "9.5",
+          "name": "Productivity",
+          "indicators": [
+            "Output per hour/job/worker",
+            "Capital deepening",
+            "Labour composition"
+          ]
+        },
+        {
+          "id": "9.6",
+          "name": "Innovation",
+          "indicators": [
+            "Patents",
+            "R&D investment",
+            "University collaborations",
+            "Reduced operational costs",
+            "Enhanced production speed"
+          ]
+        },
+        {
+          "id": "9.7",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Personal Finance",
+      "description": "Household income, earnings, consumer confidence, and earnings distribution (including freelance reliance and gender pay gap).",
+      "subdomains": [
+        {
+          "id": "10.1",
+          "name": "Wages and Earnings",
+          "indicators": [
+            "Median annual earnings",
+            "Wage growth"
+          ]
+        },
+        {
+          "id": "10.2",
+          "name": "Consumer confidence",
+          "indicators": [
+            "Household spending on cultural goods/services",
+            "Intentions to spend",
+            "Household finances"
+          ]
+        },
+        {
+          "id": "10.3",
+          "name": "Distributions of earnings",
+          "indicators": [
+            "Gender pay gaps",
+            "Low pay rates",
+            "Income inequality"
+          ]
+        },
+        {
+          "id": "10.4",
+          "name": "Other",
+          "indicators": []
+        }
+      ]
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "cs-1",
+      "organisation": "From the Heart Theatre Company",
+      "source": "Executive Summary (Fig. 3), Reports 3.1, 3.2, 3.3",
+      "stock": "Theatre production about local Midlands history using regional accents ('The Allesley Silas', 'The Bear who went to War'), plus founder networks & organisational knowledge (1.5, 2.1, 2.2)",
+      "enablingActivity": "Co-create, produce, and perform the production (Creation and production; Transmission and engagement)",
+      "culturalActivity": "Audiences attend and local communities co-create (Using and engaging)",
+      "service": "Gain a positive sense of self and authentic regional identity (Identity service)",
+      "benefit": "Increases belonging to place, place satisfaction, and pride in place (5.1, 5.3, 5.4)"
+    },
+    {
+      "id": "cs-2",
+      "organisation": "Rhiannon Faith Company",
+      "source": "Executive Summary (Fig. 4), Reports 3.2, 3.3",
+      "stock": "The Care Weekender Festival, 'Smack That (A Conversation)', 'A Place to Be', and socially-engaged dance theatre practice (1.5, 2.2, 2.3)",
+      "enablingActivity": "Promote and stage festival/performances; train 12 UK arts venues as J9 domestic abuse safe spaces; include childcare in touring budgets (Transmission and engagement; Creation and production)",
+      "culturalActivity": "People participate in performances, attend health/wellbeing stalls, and go on to volunteer locally (Using and engaging; Sharing and caring)",
+      "service": "Gain knowledge of how to seek mental health support; profound emotional/behavioural response (Capability service; Experiential service)",
+      "benefit": "Better longer-term mental health (3.2), civic engagement & pride (7.1), and fairer earnings/support for touring mothers (10.3)"
+    },
+    {
+      "id": "cs-3",
+      "organisation": "Lincoln School of Creative Arts",
+      "source": "Executive Summary (Fig. 5), Report 3.3",
+      "stock": "Creative and cultural knowledge for the 'Nature and Culture for Well-being' unpaid carers project (2.1)",
+      "enablingActivity": "Co-produce creative arts workshops with Lincolnshire County Council (Creation and production; Transmission and engagement)",
+      "culturalActivity": "Unpaid carers create nature-based artworks (Using and engaging)",
+      "service": "Gain feelings of calm, joy, and restoration (Experiential service)",
+      "benefit": "Greater overall personal wellbeing and reduced anxiety/guilt (1.1, 1.3, 1.4)"
+    },
+    {
+      "id": "cs-4",
+      "organisation": "Liverpool Cathedral",
+      "source": "Reports 3.1, 3.2, 3.3",
+      "stock": "Grade I listed Cathedral building ('the city's living room'), art installations ('Museum of the Moon', 'Helios'), memorials, and co-created visitor knowledge (1.4, 1.2, 2.1)",
+      "enablingActivity": "Host large-scale installations, run 'The Slavery Truth Project', and support local food insecurity charities (Transmission and engagement; Conservation and identification)",
+      "culturalActivity": "60,000+ visitors gather, socialise, explore architecture/faith, and engage in reflective conversations (Using and engaging; Sharing and caring)",
+      "service": "Awe, spiritual/faith-based experience, intercultural dialogue, and community identity (Experiential service; Identity service)",
+      "benefit": "Stronger social relationships, trust, and community cohesion (2.1, 2.2, 2.4)"
+    },
+    {
+      "id": "cs-5",
+      "organisation": "Chiswick House and Gardens Trust",
+      "source": "Reports 3.2, 3.3",
+      "stock": "Neo-Palladian villa, Grade I listed 65-acre gardens, and walled kitchen garden (1.2, 1.3, 1.4)",
+      "enablingActivity": "Maintain open access and co-design 'Growing Together' participatory creative/gardening programmes with West London charities (Conservation and identification; Transmission and engagement)",
+      "culturalActivity": "Underserved communities visit, garden, and volunteer as guides, beekeepers, archivists, and rangers; local residents also benefit passively by walking past (Using and engaging; Sharing and caring)",
+      "service": "Restorative sensory/nature experience, skills exchange, and local identity (Experiential, Capability, Identity services)",
+      "benefit": "Increased participation, engagement, satisfaction with time use, and volunteering (4.1, 4.2, 4.3, 4.4)"
+    },
+    {
+      "id": "cs-6",
+      "organisation": "Tiger Bay and the World Foundation",
+      "source": "Reports 3.1, 3.2, 3.3",
+      "stock": "Oral history recordings, archival photographs, and precarious tacit memories of Cardiff Docklands' global diaspora (1.1, 2.1)",
+      "enablingActivity": "Record/archive oral histories, curate exhibitions, train volunteers, and co-create DARPL school curriculum materials (Conservation and identification; Transmission and engagement)",
+      "culturalActivity": "Young people, students, residents, and global diaspora learn, volunteer, and research family/social history (Using and engaging; Sharing and caring)",
+      "service": "Archival/oral history skills transfer and critical reflection on historic inequalities (Capability service; Experiential & Identity services)",
+      "benefit": "Knowledge and skills, training, and personal development (6.1, 6.2, 6.4)"
+    },
+    {
+      "id": "cs-7",
+      "organisation": "The National Poetry Centre (Leeds)",
+      "source": "Reports 3.1, 3.2, 3.3",
+      "stock": "Redeveloped Trinity St David's listed disused church and national/international poetry networks (1.2, 1.4, 2.2)",
+      "enablingActivity": "£20m sustainable adaptive reuse of historic building and forging connections between poets, audiences, and reading groups (Conservation and identification; Transmission and engagement)",
+      "culturalActivity": "Audiences and volunteers create, share, and discuss poetry together (Using and engaging; Sharing and caring)",
+      "service": "Shared collective affect/atmospheres, community identity, and environmental conservation (Experiential, Identity, Environmental services)",
+      "benefit": "Reduced embodied carbon, energy use, and landfill (8.1, 8.2, 8.3); reduced loneliness via volunteering (2.3)"
+    },
+    {
+      "id": "cs-8",
+      "organisation": "Canal and River Trust",
+      "source": "Reports 3.1, 3.2, 3.3",
+      "stock": "Historic canal network, locks, canal-side sensory gardens, tacit lock-maintenance knowledge, and specialised equipment (1.3, 1.4, 1.6, 2.1)",
+      "enablingActivity": "Maintain waterways and sensory gardens; employ 1,800+ staff with progressive pay equity (Conservation and identification; Use and trade)",
+      "culturalActivity": "Public visits waterways/sensory gardens for recreation and wellbeing (Using and engaging)",
+      "service": "Sensory regulation, heritage skills activation, and employment/remuneration (Experiential, Capability, Functional services)",
+      "benefit": "Equitable earnings (-14.44% median gender pay gap in favour of female colleagues) (10.1, 10.3) and physical/mental health (3.1, 3.2)"
+    },
+    {
+      "id": "cs-9",
+      "organisation": "Museum of Liverpool - The Hartley Hut (Illustrative Example)",
+      "source": "Report 3.2 (Conclusion)",
+      "stock": "Octagonal granite dockside building and newly commissioned artwork using excavated dock pottery fragments (1.4, 1.1)",
+      "enablingActivity": "Shifted from planned catering lease (functional) to community-informed redevelopment as a 'micro museum' (Conservation and identification; Transmission and engagement)",
+      "culturalActivity": "Visitors discover, learn, and participate in dockside working history (Using and engaging)",
+      "service": "Aesthetic experience, sense of place, and sense of history (Experiential & Identity services)",
+      "benefit": "Enhanced belonging and pride in place (5.3, 5.4)"
+    }
+  ],
+  "valuationEvidenceExamples": {
+    "source": "Colwill, T., Mahajan, D., & Sajeev, M. (2026). Unlocking the Value and Impact of Archaeology. Historic England Research Report Series 20/2026.",
+    "studies": [
+      {
+        "method": "Contingent Valuation (WTP / WTA)",
+        "subject": "National Archaeological Archives Centre (n=2,300 England survey)",
+        "keyFindings": "Median WTP of £10/household (one-off tax) to secure archive preservation; median WTA of £30/household to accept loss of legal protections (with ~1/3 refusing any compensation). Driven strongly by bequest and existence values."
+      },
+      {
+        "method": "Wellbeing Valuation (WELLBY / Understanding Society)",
+        "subject": "Active visits to heritage and archaeological sites",
+        "keyFindings": "Monthly heritage site visits valued at ~£2,092/person/year (95% CI: £640-£3,544; ~£9.6bn/year across England). Cross-sectional OLS positive for archaeology visits, though FE inconclusive due to binary 12-month survey question."
+      },
+      {
+        "method": "Passive Wellbeing Valuation (NRHE + Understanding Society)",
+        "subject": "Living within 1km of archaeological excavations vs. visible historic assets",
+        "keyFindings": "Visible historic asset density significantly boosts life satisfaction; buried/excavation density alone is not significant once visible heritage is controlled for—demonstrating that archaeology requires activation ('making the invisible visible') via interpretation and local displays."
+      },
+      {
+        "method": "Zonal Travel Cost Method (Mobile GPS Analytics)",
+        "subject": "Avebury Stone Circle (free) & Wroxeter Roman City (ticketed, £8.10)",
+        "keyFindings": "Consumer surplus of £3.91/capita at Avebury (total recreational value £3.34m) and £2.08/capita at Wroxeter (~26% above ticket price; total recreational value £579,475)."
+      },
+      {
+        "method": "Volunteering Impact Tool (Wage Replacement + Green Book Wellbeing)",
+        "subject": "Archaeological volunteering (Winchester community group & London estimate)",
+        "keyFindings": "Combines market wage replacement (+10% admin uplift) and non-market wellbeing (£645-£1,235/person/year), adjusted for optimism bias: £118,432/year for a 50-volunteer group; ~£24.7m/year across London."
+      }
+    ]
+  },
+  "technicalReports": [
+    {
+      "rq": "RQ1",
+      "id": "1.1",
+      "title": "Parameters of a well-designed taxonomy for Arts, Culture, and Heritage",
+      "authors": "Leeson, A., Towell, P., Woodley, S. & Clark, K."
+    },
+    {
+      "rq": "RQ1",
+      "id": "1.2",
+      "title": "Accounting for Arts, Culture, and Heritage: Lessons Learned from Nature",
+      "authors": "Leeson, A. & Bayfield, E."
+    },
+    {
+      "rq": "RQ1",
+      "id": "1.3",
+      "title": "Operationalising Taxonomies",
+      "authors": "Leeson, A., Clark, K. & Bayfield, E."
+    },
+    {
+      "rq": "RQ2",
+      "id": "1.0",
+      "title": "What work has already been done to classify? Context, Concepts and Challenges",
+      "authors": "Clark, K., Towell, P. & Woodley, S."
+    },
+    {
+      "rq": "RQ2",
+      "id": "2.0",
+      "title": "Mapping Taxonomies for Arts, Culture and Heritage: A Summary",
+      "authors": "O'Brien, D., Riganti, P. & Bennett, E."
+    },
+    {
+      "rq": "RQ2",
+      "id": "2.1",
+      "title": "Taxonomies of Stocks",
+      "authors": "Woodley, S., Carlisle, P. & Towell, P."
+    },
+    {
+      "rq": "RQ3",
+      "id": "2.3",
+      "title": "Cultural Capital and the Culture and Heritage Capital Framework: A systematic review",
+      "authors": "Ahmed, A. & Riganti, P."
+    },
+    {
+      "rq": "RQ3",
+      "id": "2.5",
+      "title": "Operationalising Cultural Capital for Policy Appraisal: A Working Paper",
+      "authors": "Riganti, P. (2026)"
+    },
+    {
+      "rq": "RQ4",
+      "id": "2.2",
+      "title": "Arts, Culture and Heritage within a Capitals Framework: A Literature Review",
+      "authors": "Bennett, E. & White, N."
+    },
+    {
+      "rq": "RQ5",
+      "id": "3.1",
+      "title": "Taking Stock: Arts, Culture, and Heritage Assets",
+      "authors": "Brown, H., Leeson, A., Towell, P., Woodley, S., Carlisle, P. & Bennett, E."
+    },
+    {
+      "rq": "RQ5",
+      "id": "3.2",
+      "title": "Services and Activities - Taxonomies for Arts, Culture and Heritage",
+      "authors": "Bennett, E. & Leeson, A."
+    },
+    {
+      "rq": "RQ5",
+      "id": "3.3",
+      "title": "A Taxonomy of Benefits for Arts, Culture and Heritage",
+      "authors": "Bennett, E. & Leeson, A."
+    },
+    {
+      "rq": "RQ6",
+      "id": "2.4",
+      "title": "Mapping Arts, Culture and Heritage: Stakeholder Report",
+      "authors": "Bennett, E."
+    },
+    {
+      "rq": "RQ6",
+      "id": "3.4",
+      "title": "Developing the ACH Taxonomies Framework: Stakeholder Report",
+      "authors": "Bennett, E."
+    },
+    {
+      "rq": "RQ6",
+      "id": "4.1",
+      "title": "Case Studies",
+      "authors": "Rypkema, D. & Cotton, K."
+    },
+    {
+      "rq": "RQ6",
+      "id": "4.2",
+      "title": "National and International Surveys",
+      "authors": "Rypkema, D., Cotton, K. & Bennett, E."
+    }
+  ]
+}
