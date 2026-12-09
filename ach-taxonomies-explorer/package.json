@@ -6,9 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "build:chrono": "npm --prefix vendor/chrono-manifest run build:lib",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@micropasts/chrono-manifest": "file:./vendor/chrono-manifest",
     "@types/d3": "^7.4.3",
     "d3": "^7.9.2",
     "driver.js": "^1.14.0",

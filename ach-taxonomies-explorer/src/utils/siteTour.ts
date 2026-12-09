@@ -72,6 +72,16 @@ export function startSiteTour(onSelectView: (view: AppView) => void) {
         },
       },
       {
+        element: '#nav-tab-timeline',
+        popover: {
+          title: '04 · Spatio-Temporal Map & Timeline (@micropasts/chrono-manifest)',
+          description:
+            'Scrub through time-based UK case study interventions, archaeology valuation sites (Avebury, Wroxeter, Winchester, London), and the 2023–2026 roadmap with synchronized MapLibre GL JS maps and Linked Art provenance.',
+          side: 'bottom',
+          align: 'center',
+        },
+      },
+      {
         element: '#nav-tab-lod',
         popover: {
           title: '04 · Visualise & Data Studio',

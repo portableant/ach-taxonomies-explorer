@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChronoManifest Shadow DOM E2E Fixture</title>
+    <!-- Intentionally hostile host-page CSS to prove Shadow DOM style encapsulation -->
+    <style>
+      body {
+        margin: 0;
+        padding: 16px;
+        background: #fef3c7;
+        font-family: "Comic Sans MS", cursive;
+      }
+      button {
+        background: rgb(255, 255, 0) !important;
+        color: rgb(255, 0, 255) !important;
+        border: 5px solid rgb(255, 0, 0) !important;
+      }
+      .host-banner {
+        margin-bottom: 12px;
+        font-weight: bold;
+      }
+      chrono-manifest {
+        height: 640px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="host-banner">
+      <button id="host-button" type="button">Host Page Button</button>
+    </div>
+
+    <chrono-manifest
+      id="wc-viewer"
+      title="Shadow DOM Heritage Archive"
+      subtitle="Encapsulated Web Component Fixture"
+      theme="light"
+      accent="#8b1e3f"
+      disable-ingest
+      font-sans="'Georgia', serif"
+      radius="0.5rem"
+    ></chrono-manifest>
+
+    <script type="module">
+      import '/src/web-component.ts';
+
+      const el = document.getElementById('wc-viewer');
+      el.styles = '.chrono-manifest-root { letter-spacing: 0.015em; }';
+      el.initialData = {
+        id: 'shadow-e2e',
+        title: 'Shadow DOM Heritage Archive',
+        subtitle: 'Encapsulated Web Component Fixture',
+        format: 'json',
+        items: [
+          {
+            id: 'wc-item-1',
+            title: 'Avebury Stone Circle',
+            displayDate: '1882',
+            start: Date.UTC(1882, 7, 18),
+            summary: 'First scheduled ancient monument protected in 1882.',
+            location: { lng: -1.854, lat: 51.4286, zoom: 13 },
+            media: { type: 'map', sourceUrl: 'urn:shadow:avebury' },
+          },
+          {
+            id: 'wc-item-2',
+            title: 'Shrewsbury Flaxmill Maltings',
+            displayDate: '2022',
+            start: Date.UTC(2022, 8, 10),
+            summary: 'World first iron-framed building restored and reopened.',
+            location: { lng: -2.7429, lat: 52.7186, zoom: 14 },
+            media: { type: 'map', sourceUrl: 'urn:shadow:flaxmill' },
+          },
+        ],
+      };
+
+      window.__wcEvents = [];
+      document.addEventListener('chrono-theme-change', (e) => {
+        window.__wcEvents.push({ type: 'theme', detail: e.detail });
+      });
+      document.addEventListener('chrono-select', (e) => {
+        window.__wcEvents.push({ type: 'select', detail: e.detail.item.id });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+[
+  {
+    "title": "Overview & Features",
+    "pageTitle": "ChronoManifest (@micropasts/chrono-manifest)",
+    "href": "./index.html",
+    "excerpt": "A synchronized, multi-modal spatio-temporal archival viewer built with React, TypeScript, Tailwind CSS v4, MapLibre GL JS (OpenFreeMap API-key-free vector tiles), and the MicroPasts cultural heritage viewer ecosystem (@micropasts/iiif-viewer, @micropasts/glb-model-viewer, @micropasts/linked-art-viewer, and @micropasts/provenance-timeline)."
+  },
+  {
+    "title": "Features",
+    "pageTitle": "Overview & Features",
+    "href": "./index.html#features",
+    "excerpt": "A synchronized, multi-modal spatio-temporal archival viewer built with React, TypeScript, Tailwind CSS v4, MapLibre GL JS (OpenFreeMap API-key-free vector tiles), and the MicroPasts cultural heritage viewer ecosystem (@micropasts/iiif-viewer, @micropasts/glb-model-viewer, @micropasts/linked-art-viewer, and @micropasts/provenance-timeline)."
+  },
+  {
+    "title": "Architecture",
+    "pageTitle": "Architecture",
+    "href": "./architecture.html",
+    "excerpt": "ChronoManifest separates pure data-ingestion adapters, a loop-safe bidirectional event bus, and synchronized React/Web-Component viewer panes so heterogeneous cultural heritage for"
+  },
+  {
+    "title": "Installation & Quick Start",
+    "pageTitle": "Installation & Quick Start",
+    "href": "./installation-quick-start.html",
+    "excerpt": "Import the component and its bundled stylesheet:"
+  },
+  {
+    "title": "Install as an npm Package (React 18 / 19)",
+    "pageTitle": "Installation & Quick Start",
+    "href": "./installation-quick-start.html#install-as-an-npm-package-react-18-19",
+    "excerpt": "Import the component and its bundled stylesheet:"
+  },
+  {
+    "title": "Local Development & Build Scripts",
+    "pageTitle": "Installation & Quick Start",
+    "href": "./installation-quick-start.html#local-development-build-scripts",
+    "excerpt": "Import the component and its bundled stylesheet:"
+  },
+  {
+    "title": "Instantiation & Props",
+    "pageTitle": "Instantiation & Props (ChronoManifestProps)",
+    "href": "./instantiation-props.html",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "Props Reference",
+    "pageTitle": "Instantiation & Props",
+    "href": "./instantiation-props.html#props-reference",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "React Usage Examples",
+    "pageTitle": "Instantiation & Props",
+    "href": "./instantiation-props.html#react-usage-examples",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "1. Passing Pre-Loaded Data (Any Supported Format)",
+    "pageTitle": "Instantiation & Props",
+    "href": "./instantiation-props.html#1-passing-pre-loaded-data-any-supported-format",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "2. Bootstrapping from a Remote URL",
+    "pageTitle": "Instantiation & Props",
+    "href": "./instantiation-props.html#2-bootstrapping-from-a-remote-url",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "3. Read-Only / Curated Mode (Disabling Ingest Data)",
+    "pageTitle": "Instantiation & Props",
+    "href": "./instantiation-props.html#3-read-only-curated-mode-disabling-ingest-data",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "4. Customizing Theme, Accent Colors & CSS Tokens",
+    "pageTitle": "Instantiation & Props",
+    "href": "./instantiation-props.html#4-customizing-theme-accent-colors-css-tokens",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "5. Shadow DOM Web Component (@micropasts/chrono-manifest/web-component)",
+    "pageTitle": "Instantiation & Props",
+    "href": "./instantiation-props.html#5-shadow-dom-web-component-micropastschrono-manifestweb-component",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "6. Deep Linking & Standalone / Self-Hosted Setup (URL Query Parameters & Global Config)",
+    "pageTitle": "Instantiation & Props",
+    "href": "./instantiation-props.html#6-deep-linking-standalone-self-hosted-setup-url-query-parameters-global-config",
+    "excerpt": "Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m"
+  },
+  {
+    "title": "Building a Multi-Modal Timeline",
+    "pageTitle": "Building a Multi-Modal Timeline (Mixed Resource Types)",
+    "href": "./building-a-multi-modal-timeline.html",
+    "excerpt": "You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o"
+  },
+  {
+    "title": "Method A — Paste a Mixed Set of Resources at Once",
+    "pageTitle": "Building a Multi-Modal Timeline",
+    "href": "./building-a-multi-modal-timeline.html#method-a-paste-a-mixed-set-of-resources-at-once",
+    "excerpt": "You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o"
+  },
+  {
+    "title": "1. Paste a Mixed Normalized JSON Set (Full Control)",
+    "pageTitle": "Building a Multi-Modal Timeline",
+    "href": "./building-a-multi-modal-timeline.html#1-paste-a-mixed-normalized-json-set-full-control",
+    "excerpt": "You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o"
+  },
+  {
+    "title": "2. Paste a Mixed CSV Set (Fastest for Spreadsheets)",
+    "pageTitle": "Building a Multi-Modal Timeline",
+    "href": "./building-a-multi-modal-timeline.html#2-paste-a-mixed-csv-set-fastest-for-spreadsheets",
+    "excerpt": "You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o"
+  },
+  {
+    "title": "3. Paste a Mixed Linked Art JSON-LD Array",
+    "pageTitle": "Building a Multi-Modal Timeline",
+    "href": "./building-a-multi-modal-timeline.html#3-paste-a-mixed-linked-art-json-ld-array",
+    "excerpt": "You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o"
+  },
+  {
+    "title": "Method B — Add Resources One by One in the Interface",
+    "pageTitle": "Building a Multi-Modal Timeline",
+    "href": "./building-a-multi-modal-timeline.html#method-b-add-resources-one-by-one-in-the-interface",
+    "excerpt": "You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o"
+  },
+  {
+    "title": "Method C — Combine Multiple Formats Programmatically in Code",
+    "pageTitle": "Building a Multi-Modal Timeline",
+    "href": "./building-a-multi-modal-timeline.html#method-c-combine-multiple-formats-programmatically-in-code",
+    "excerpt": "You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o"
+  },
+  {
+    "title": "Exporting Your Timeline to JSON",
+    "pageTitle": "Building a Multi-Modal Timeline",
+    "href": "./building-a-multi-modal-timeline.html#exporting-your-timeline-to-json",
+    "excerpt": "You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o"
+  },
+  {
+    "title": "Normalized Data Schema",
+    "pageTitle": "Normalized Data Schema (TimelineItem & ChronoDataset)",
+    "href": "./normalized-data-schema.html",
+    "excerpt": "All adapters normalize incoming records into the canonical TypeScript types defined in src/types.ts:"
+  },
+  {
+    "title": "Special raw & media Conventions",
+    "pageTitle": "Normalized Data Schema",
+    "href": "./normalized-data-schema.html#special-raw-media-conventions",
+    "excerpt": "All adapters normalize incoming records into the canonical TypeScript types defined in src/types.ts:"
+  },
+  {
+    "title": "Parsing & Data Ingestion Adapters",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "Programmatic Ingestion API",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html#programmatic-ingestion-api",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "1. IIIF Presentation 2.0 & 3.0 Manifests (parseIIIF)",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html#1-iiif-presentation-20-30-manifests-parseiiif",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "2. Linked Art JSON-LD / CIDOC-CRM (parseLinkedArt)",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html#2-linked-art-json-ld-cidoc-crm-parselinkedart",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "3. CSV Tabular Data (parseCSV)",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html#3-csv-tabular-data-parsecsv",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "Supported Columns (Case-Insensitive)",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html#supported-columns-case-insensitive",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "Automatic Media Inference (when type is blank)",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html#automatic-media-inference-when-type-is-blank",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "4. Linked Places GeoJSON (parseLinkedPlaces / Peripleo & Locolligo)",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html#4-linked-places-geojson-parselinkedplaces-peripleo-locolligo",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "5. Normalized JSON (parseNormalizedJSON) & Flexible Date Parsing",
+    "pageTitle": "Parsing & Data Ingestion Adapters",
+    "href": "./parsing-data-ingestion-adapters.html#5-normalized-json-parsenormalizedjson-flexible-date-parsing",
+    "excerpt": "ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through <ChronoManifest initialData={...} />, via the UI Ingest Dat"
+  },
+  {
+    "title": "Bidirectional Event Bus",
+    "pageTitle": "Bidirectional Event Bus",
+    "href": "./bidirectional-event-bus.html",
+    "excerpt": "All zones synchronize through two custom window events defined in src/events.ts with strict loop prevention:"
+  },
+  {
+    "title": "chronomanifest:select",
+    "pageTitle": "Bidirectional Event Bus",
+    "href": "./bidirectional-event-bus.html#chronomanifestselect",
+    "excerpt": "All zones synchronize through two custom window events defined in src/events.ts with strict loop prevention:"
+  },
+  {
+    "title": "chronomanifest:av-progress",
+    "pageTitle": "Bidirectional Event Bus",
+    "href": "./bidirectional-event-bus.html#chronomanifestav-progress",
+    "excerpt": "All zones synchronize through two custom window events defined in src/events.ts with strict loop prevention:"
+  },
+  {
+    "title": "Built-in Sample Presets",
+    "pageTitle": "Built-in Sample Presets",
+    "href": "./built-in-sample-presets.html",
+    "excerpt": "Available in the Ingest Data → Sample Presets modal or programmatically via loadPresetDataset(key) from src/data/presets.ts:"
+  },
+  {
+    "title": "Profiling Application Memory & WebGL",
+    "pageTitle": "Profiling Application Memory & WebGL",
+    "href": "./profiling-application-memory-webgl.html",
+    "excerpt": "ChronoManifest includes an automated Chromium + Chrome DevTools Protocol (CDP) profiler at scripts/profile-memory-webgl.mjs that instruments both application memory (retained JS he"
+  },
+  {
+    "title": "Deploying to GitHub Pages",
+    "pageTitle": "Deploying to GitHub Pages",
+    "href": "./deploying-to-github-pages.html",
+    "excerpt": "1. Build the static bundle and synced documentation pages into docs/:\n   ``bash\n   npm run build:docs\n   `\n   This outputs the interactive example at docs/index.html (with relative"
+  }
+]

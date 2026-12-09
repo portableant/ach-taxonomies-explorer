@@ -1404,10 +1404,18 @@ export function ForceGraphView() {
                 <div className="space-y-3">
                   <div className="rounded-lg border border-stone-200 bg-stone-50 p-3 text-[11px]">
                     <p className="font-semibold text-slate-500 uppercase">
-                      Canonical URI
+                      Explorer Deep-Link URI (Local Identifier)
                     </p>
-                    <p className="mt-0.5 break-all font-mono text-slate-800">
+                    <a
+                      href={getNodeLodUri(selectedNode.id)}
+                      className="mt-0.5 block break-all font-mono text-teal-900 underline hover:text-slate-950"
+                    >
                       {getNodeLodUri(selectedNode.id)}
+                    </a>
+                    <p className="mt-1.5 text-[10px] leading-snug text-slate-500">
+                      Historic England does not currently publish official Linked Data URIs for the
+                      ACH taxonomies; URIs link to this explorer and reference the official Historic
+                      England hub via <code className="font-mono">rdfs:seeAlso</code>.
                     </p>
                     <p className="mt-2 font-semibold text-slate-500 uppercase">
                       CIDOC CRM / SKOS Class

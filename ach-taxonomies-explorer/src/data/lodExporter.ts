@@ -4,7 +4,24 @@ import type { TaxonomyGraphNode } from './taxonomyGraph';
 export type LodFormat = 'turtle' | 'jsonld' | 'rdfxml';
 export type LodScope = 'full' | 'stocks' | 'activities' | 'services' | 'benefits' | 'cases';
 
-export const ACH_BASE_URI = 'https://w3id.org/historic-england/ach-taxonomies/';
+export const EXPLORER_BASE_URL =
+  'https://portableant.github.io/ach-taxonomies-explorer/';
+export const ACH_BASE_URI = `${EXPLORER_BASE_URL}#`;
+export const HISTORIC_ENGLAND_HUB_URL = taxonomyData.metadata.hubUrl;
+
+export function getStockDeepLink(stockId: string): string {
+  return `${EXPLORER_BASE_URL}#view=graph&node=stock-${encodeURIComponent(stockId)}`;
+}
+
+export function getCaseStudyDeepLink(caseStudyId: string): string {
+  return `${EXPLORER_BASE_URL}#view=pathway&tab=cases&case=${encodeURIComponent(caseStudyId)}`;
+}
+
+export function getStageDeepLink(stage: string, query?: string): string {
+  return query
+    ? `${EXPLORER_BASE_URL}#view=explorer&stage=${encodeURIComponent(stage)}&q=${encodeURIComponent(query)}`
+    : `${EXPLORER_BASE_URL}#view=explorer&stage=${encodeURIComponent(stage)}`;
+}
 
 function slugId(raw: string): string {
   return raw.replace(/[^a-zA-Z0-9_-]/g, '_');
@@ -39,7 +56,10 @@ const STOCK_CRM_TYPES: Record<string, string> = {
 };
 
 export function getNodeLodUri(nodeId: string): string {
-  return `${ACH_BASE_URI}${slugId(nodeId)}`;
+  if (nodeId.startsWith('cs-')) {
+    return getCaseStudyDeepLink(nodeId);
+  }
+  return `${EXPLORER_BASE_URL}#view=graph&node=${encodeURIComponent(nodeId)}`;
 }
 
 export function getNodeCrmType(node: TaxonomyGraphNode): string {
@@ -57,18 +77,21 @@ export function getNodeCrmType(node: TaxonomyGraphNode): string {
 }
 
 export function generateNodeTurtle(node: TaxonomyGraphNode): string {
-  const uri = `ach:${slugId(node.id)}`;
+  const uri = `<${getNodeLodUri(node.id)}>`;
   const crmType = getNodeCrmType(node);
   const lines: string[] = [
+    `# Local explorer deep-link URIs (Historic England does not currently publish official Linked Data URIs)`,
     `@prefix ach: <${ACH_BASE_URI}> .`,
     `@prefix skos: <http://www.w3.org/2004/02/skos/core#> .`,
     `@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .`,
     `@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .`,
     `@prefix prov: <http://www.w3.org/ns/prov#> .`,
     `@prefix dcterms: <http://purl.org/dc/terms/> .`,
+    `@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .`,
     ``,
     `${uri} a skos:Concept, ${crmType} ;`,
-    `    skos:inScheme ach:Scheme ;`,
+    `    skos:inScheme <${EXPLORER_BASE_URL}#view=cascade> ;`,
+    `    rdfs:seeAlso <${HISTORIC_ENGLAND_HUB_URL}> ;`,
     `    skos:notation "${escapeTurtle(node.code)}" ;`,
     `    skos:prefLabel "${escapeTurtle(node.label)}"@en ;`,
     `    skos:definition "${escapeTurtle(node.description)}"@en`,
@@ -105,7 +128,8 @@ export function generateNodeJsonLd(node: TaxonomyGraphNode): string {
     'skos:notation': node.code,
     'skos:prefLabel': { '@value': node.label, '@language': 'en' },
     'skos:definition': { '@value': node.description, '@language': 'en' },
-    'skos:inScheme': { id: `${ACH_BASE_URI}Scheme` },
+    'skos:inScheme': { id: `${EXPLORER_BASE_URL}#view=cascade` },
+    'dcterms:source': { id: HISTORIC_ENGLAND_HUB_URL },
     ...(node.tags.length > 0 ? { 'dcterms:subject': node.tags } : {}),
     ...(node.details?.sicExamples
       ? { 'ach:ukSic2007Examples': node.details.sicExamples }
@@ -127,8 +151,9 @@ export function generateNodeJsonLd(node: TaxonomyGraphNode): string {
 export function generateTurtle(scope: LodScope = 'full'): string {
   const lines: string[] = [
     `# Arts, Culture and Heritage (ACH) Taxonomies Project — Linked Open Data (SKOS + CIDOC CRM + LRMoo)`,
+    `# Note: Historic England does not currently publish official Linked Data URIs; local ach: URIs resolve to this explorer.`,
     `# Schema Version: ${taxonomyData.metadata.schemaVersion}`,
-    `# Source Hub: ${taxonomyData.metadata.hubUrl}`,
+    `# Official Historic England Hub: ${taxonomyData.metadata.hubUrl}`,
     ``,
     `@prefix ach: <${ACH_BASE_URI}> .`,
     `@prefix skos: <http://www.w3.org/2004/02/skos/core#> .`,

@@ -1,0 +1,2838 @@
+{
+  "id": "roman-nomisma-world-timeline",
+  "title": "Roman World — Nomisma.org Numismatics, Getty, PAS & 3D Archive (269 BCE–476 CE)",
+  "subtitle": "60 Curated Entries · Nomisma.org SPARQL · Getty Linked Art & IIIF · PAS Hoards · MicroPasts 3D · Video",
+  "format": "mixed",
+  "items": [
+    {
+      "id": "rom-01-as-bronze-rome",
+      "title": "Roman Republican Bronze As & Aes Grave Standard (Nomisma)",
+      "displayDate": "269 BCE – 212 BCE",
+      "start": -70656019200000,
+      "end": -68857257600000,
+      "summary": "Early Republican Rome established cast bronze aes grave and struck silver didrachms at the Temple of Juno Moneta on the Capitoline Hill, laying the institutional foundation of Roman state coinage.",
+      "location": {
+        "lng": 12.5,
+        "lat": 41.9,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/as",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Roman Republic (As Standard) · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Roman Republic (As Standard)",
+        "mint": "Rome",
+        "denomination": "As",
+        "dynasty": "Roman Republic",
+        "nomismaAuthorityUri": "http://nomisma.org/id/as",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/as"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Roman_currency"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/as"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-03-marcellus-syracuse",
+      "title": "Marcus Claudius Marcellus — Five-Time Consul & Siege of Syracuse",
+      "displayDate": "212 BCE – 208 BCE",
+      "start": -68857257600000,
+      "end": -68731027200000,
+      "summary": "Five-time consul Marcus Claudius Marcellus captured Syracuse in 212 BCE during the Second Punic War, later commemorated on Republican denarii of his descendant P. Cornelius Lentulus Marcellinus.",
+      "location": {
+        "lng": 15.293,
+        "lat": 37.065,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/marcus_claudius_marcellus_rrc",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Marcus Claudius Marcellus · Rome (Syracuse Campaign))"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Marcus Claudius Marcellus",
+        "mint": "Rome (Syracuse Campaign)",
+        "denomination": "Denarius",
+        "dynasty": "Roman Republic",
+        "nomismaAuthorityUri": "http://nomisma.org/id/marcus_claudius_marcellus_rrc",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/marcus_claudius_marcellus_rrc"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Marcus_Claudius_Marcellus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          },
+          {
+            "type": "Wikidata",
+            "identifier": "http://www.wikidata.org/entity/Q312306"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-02-denarius-introduction",
+      "title": "Introduction of the Silver Denarius & Sestertius (Second Punic War)",
+      "displayDate": "211 BCE",
+      "start": -68825635200000,
+      "summary": "Introduced during the crisis of the Second Punic War, the silver denarius (worth 10 asses, later retariffed to 16) and silver sestertius became the monetary backbone of the Mediterranean for over four centuries.",
+      "location": {
+        "lng": 12.4828,
+        "lat": 41.8931,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/denarius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Denarius Reform · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Denarius Reform",
+        "mint": "Rome",
+        "denomination": "Denarius & Sestertius",
+        "dynasty": "Roman Republic",
+        "nomismaAuthorityUri": "http://nomisma.org/id/denarius",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/denarius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Denarius"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/sestertius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-01-getty-victorious-youth",
+      "title": "Statue of a Victorious Youth (77.AB.30) — Live Getty Linked Art",
+      "displayDate": "300 BCE – 100 BCE",
+      "start": -68478566400000,
+      "end": -65322892800000,
+      "summary": "Life-size Greek bronze athlete likely being transported by Roman collectors across the Adriatic before sinking off Pesaro. Fetched live from the J. Paul Getty Museum Linked Art JSON-LD API.",
+      "location": {
+        "lng": 12.9133,
+        "lat": 43.9102,
+        "zoom": 10.5,
+        "pitch": 52,
+        "bearing": -14
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://data.getty.edu/museum/collection/object/f0bbcd41-03d2-434a-988c-fa0675ce8d91",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum Linked Art API (77.AB.30)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art"
+      }
+    },
+    {
+      "id": "rom-04-aemilius-paullus-pydna",
+      "title": "Lucius Aemilius Paullus Macedonicus — Victory at Pydna",
+      "displayDate": "168 BCE",
+      "start": -67468809600000,
+      "summary": "Consul in 182 and 168 BCE, Aemilius Paullus defeated King Perseus of Macedon at the Battle of Pydna, ending the Antigonid dynasty and bringing Macedonian silver bullion into the Roman treasury.",
+      "location": {
+        "lng": 22.95,
+        "lat": 40.633333,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/lucius_aemilius_paullus",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Lucius Aemilius Paullus Macedonicus · Thessalonica)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Lucius Aemilius Paullus Macedonicus",
+        "mint": "Thessalonica",
+        "denomination": "Denarius",
+        "dynasty": "Roman Republic",
+        "nomismaAuthorityUri": "http://nomisma.org/id/lucius_aemilius_paullus",
+        "nomismaMintUri": "http://nomisma.org/id/thessalonica",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/lucius_aemilius_paullus"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/thessalonica"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Lucius_Aemilius_Paullus_Macedonicus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          },
+          {
+            "type": "Wikidata",
+            "identifier": "http://www.wikidata.org/entity/Q298168"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-05-sulla-aureus",
+      "title": "Lucius Cornelius Sulla — Dictatorship & Military Aurei",
+      "displayDate": "82 BCE – 79 BCE",
+      "start": -64754899200000,
+      "end": -64660204800000,
+      "summary": "Sulla revived the Roman dictatorship (82–81 BCE) and struck substantial gold aurei and silver denarii via mobile military mints to pay his legions, breaking precedent with traditional Senatorial control.",
+      "location": {
+        "lng": 12.487,
+        "lat": 41.898,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/sulla",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Sulla · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Sulla",
+        "mint": "Rome",
+        "denomination": "Aureus",
+        "dynasty": "Late Roman Republic",
+        "nomismaAuthorityUri": "http://nomisma.org/id/sulla",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/sulla"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Sulla"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/aureus"
+          },
+          {
+            "type": "Wikidata",
+            "identifier": "http://www.wikidata.org/entity/Q483783"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-06-pompey-magnus",
+      "title": "Pompey the Great — Hispania & Eastern Imperium Issues",
+      "displayDate": "67 BCE – 48 BCE",
+      "start": -64281513600000,
+      "end": -63681984000000,
+      "summary": "Gnaeus Pompeius Magnus suppressed Mediterranean piracy, reorganized the Roman East, and issued late Republican military denarii across Hispania and Greece during the civil war against Caesar.",
+      "location": {
+        "lng": 1.249594,
+        "lat": 41.115697,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/pompey",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Pompey · Tarraco)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Pompey",
+        "mint": "Tarraco",
+        "denomination": "Denarius",
+        "dynasty": "Late Roman Republic",
+        "nomismaAuthorityUri": "http://nomisma.org/id/pompey",
+        "nomismaMintUri": "http://nomisma.org/id/tarraco",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/pompey"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/tarraco"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Pompey"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          },
+          {
+            "type": "Wikidata",
+            "identifier": "http://www.wikidata.org/entity/Q125414"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-07-julius-caesar-dictator",
+      "title": "Julius Caesar — Elephant Denarius & First Living Portrait Coinage",
+      "displayDate": "49 BCE – 44 BCE",
+      "start": -63713520000000,
+      "end": -63555753600000,
+      "summary": "Crossing the Rubicon in 49 BCE, Julius Caesar struck massive issues of military denarii and aurei; in early 44 BCE he became the first living Roman depicted on official Rome mint coinage as Dictator Perpetuus.",
+      "location": {
+        "lng": 12.4853,
+        "lat": 41.8925,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/julius_caesar",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Julius Caesar · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Julius Caesar",
+        "mint": "Rome",
+        "denomination": "Denarius & Aureus",
+        "dynasty": "Late Roman Republic",
+        "nomismaAuthorityUri": "http://nomisma.org/id/julius_caesar",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/julius_caesar"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Julius_Caesar"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          },
+          {
+            "type": "Wikidata",
+            "identifier": "http://www.wikidata.org/entity/Q1048"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-08-mark-antony-legionary",
+      "title": "Mark Antony & Fulvia — Triumviral & Actium Legionary Denarii",
+      "displayDate": "43 BCE – 31 BCE",
+      "start": -63524131200000,
+      "end": -63145440000000,
+      "summary": "To finance his eastern army and fleet before the Battle of Actium (31 BCE), Mark Antony struck millions of slightly debased legionary denarii bearing warships and standards; they remained in circulation in Roman Britain for over two centuries.",
+      "location": {
+        "lng": 36.15,
+        "lat": 36.2,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/mark_antony",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Mark Antony · Antioch, Syria)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Mark Antony",
+        "mint": "Antioch, Syria",
+        "denomination": "Denarius",
+        "dynasty": "Second Triumvirate",
+        "nomismaAuthorityUri": "http://nomisma.org/id/mark_antony",
+        "nomismaMintUri": "http://nomisma.org/id/antiocheia_syria",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/mark_antony"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/antiocheia_syria"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Mark_Antony"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-02-laocoon-iiif",
+      "title": "Laocoön — Classical Marble Group (IIIF v3 WKT navPlace)",
+      "displayDate": "40 BCE – 20 BCE",
+      "start": -63271670400000,
+      "summary": "Praised by Pliny the Elder in the palace of Emperor Titus and unearthed on Rome's Esquiline Hill in 1506; presented via the IIIF Consortium Recipe 0240 manifest with geolocated canvases.",
+      "location": {
+        "lng": 12.4545,
+        "lat": 41.9065,
+        "zoom": 14.5,
+        "pitch": 55,
+        "bearing": 10
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/manifest.json",
+        "targetId": "https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/canvas/2",
+        "rights": "http://creativecommons.org/licenses/by/4.0/",
+        "requiredStatement": "IIIF Consortium Cookbook Recipe 0240 (Laocoön)"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "manifestLabel": "Laocoön — geolocated sculpture and painting"
+      }
+    },
+    {
+      "id": "rom-aug-03-scarab-roman-egypt-glb",
+      "title": "Colossal Diorite Scarab (EA74) — Roman Annexation of Egypt (MicroPasts 3D)",
+      "displayDate": "30 BCE",
+      "start": -63113904000000,
+      "summary": "Following Actium and the annexation of Alexandria by Augustus (30 BCE), monumental Egyptian diorite and granite sculptures entered Roman sanctuaries such as the Iseum Campense. Interactive MicroPasts 3D GLB scan of BM EA74.",
+      "location": {
+        "lng": 29.9098,
+        "lat": 31.2014,
+        "zoom": 13.5,
+        "pitch": 55,
+        "bearing": -18
+      },
+      "media": {
+        "type": "3d",
+        "sourceUrl": "https://raw.githubusercontent.com/MicroPasts/glb-viewer/main/demo/public/models/scarab.glb",
+        "rights": "CC-BY 4.0 MicroPasts / British Museum",
+        "requiredStatement": "The British Museum (EA74) · MicroPasts 3D Photogrammetry",
+        "mimeType": "model/gltf-binary"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "artifactId": "EA74",
+        "knownMaxDimensionMm": 1535,
+        "paradata": {
+          "title": "Colossal Diorite Scarab (EA74)",
+          "recordId": "EA74",
+          "objectMetadata": [
+            {
+              "label": "Context",
+              "value": "Ptolemaic–Roman Alexandria / British Museum EA74"
+            },
+            {
+              "label": "Material",
+              "value": "Diorite"
+            },
+            {
+              "label": "Calibrated Length",
+              "value": "1,535 mm"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rom-09-augustus-monetary-reform",
+      "title": "Augustus — Imperial Monetary Reform & Lugdunum Mint",
+      "displayDate": "27 BCE – 14 CE",
+      "start": -63019209600000,
+      "end": -61725369600000,
+      "summary": "First Roman Emperor (27 BCE – 14 CE). Augustus standardized the trimetallic imperial system (gold aureus, silver denarius, orichalcum sestertius/dupondius, copper as) and opened the premier western imperial mint at Lugdunum (Lyon).",
+      "location": {
+        "lng": 4.819444,
+        "lat": 45.759722,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/augustus",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Augustus · Lugdunum)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Augustus",
+        "mint": "Lugdunum",
+        "denomination": "Aureus, Denarius & Sestertius",
+        "dynasty": "Julio-Claudian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/augustus",
+        "nomismaMintUri": "http://nomisma.org/id/lugdunum",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/augustus"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/lugdunum"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Augustus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/aureus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-10-agrippa-nemausus",
+      "title": "Marcus Vipsanius Agrippa — Victor of Actium & Copper Asses",
+      "displayDate": "27 BCE – 12 BCE",
+      "start": -63019209600000,
+      "end": -62545910400000,
+      "summary": "Augustus's chief general and architect of the original Pantheon, Agrippa appeared on the crocodile dupondii of Nemausus and on millions of posthumous Neptune bronze asses widely found across Britain and the Rhine.",
+      "location": {
+        "lng": 12.4769,
+        "lat": 41.8986,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/agrippa",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Agrippa · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Agrippa",
+        "mint": "Rome",
+        "denomination": "As",
+        "dynasty": "Julio-Claudian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/agrippa",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/agrippa"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Marcus_Vipsanius_Agrippa"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/as"
+          },
+          {
+            "type": "Wikidata",
+            "identifier": "http://www.wikidata.org/entity/Q48174"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-04-smarthistory-ancient-rome-video",
+      "title": "Ancient Rome — Architecture, Coinage & Urban Empire (Smarthistory Video)",
+      "displayDate": "1 CE",
+      "start": -62135596800000,
+      "summary": "Smarthistory video overview tracing Rome's transformation from Republic to Mediterranean Empire through civic infrastructure, imperial portraiture, and public monuments.",
+      "location": {
+        "lng": 12.4853,
+        "lat": 41.8925,
+        "zoom": 13.8,
+        "pitch": 55,
+        "bearing": 0
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=e_phjB19ZEg",
+        "rights": "CC-BY-NC-SA Smarthistory",
+        "requiredStatement": "Smarthistory — Ancient Rome"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "Smarthistory (YouTube)",
+        "topic": "Roman Architecture & Empire"
+      }
+    },
+    {
+      "id": "rom-11-tiberius-lugdunum",
+      "title": "Tiberius — Lugdunum \"Pontifex Maxim\" Silver Denarii",
+      "displayDate": "14 CE – 37 CE",
+      "start": -61725369600000,
+      "end": -60999523200000,
+      "summary": "During Tiberius's reign the mint of Lugdunum struck nearly all imperial gold and silver coinage, including the famous seated Livia/Pax reverse denarius popularly known as the \"Tribute Penny\".",
+      "location": {
+        "lng": 4.824,
+        "lat": 45.762,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/tiberius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Tiberius · Lugdunum)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Tiberius",
+        "mint": "Lugdunum",
+        "denomination": "Denarius",
+        "dynasty": "Julio-Claudian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/tiberius",
+        "nomismaMintUri": "http://nomisma.org/id/lugdunum",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/tiberius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/lugdunum"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Tiberius"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-12-livia-emerita",
+      "title": "Livia Drusilla (Julia Augusta) — Provincial & Imperial Coinage",
+      "displayDate": "14 CE – 29 CE",
+      "start": -61725369600000,
+      "end": -61251984000000,
+      "summary": "Wife of Augustus and mother of Tiberius, Livia pioneered the numismatic iconography of Roman empresses as Salus, Pietas, and Iustitia across Rome and provincial mints such as Emerita Augusta (Mérida).",
+      "location": {
+        "lng": -6.34567,
+        "lat": 38.916159,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/livia",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Livia · Emerita)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Livia",
+        "mint": "Emerita",
+        "denomination": "Dupondius",
+        "dynasty": "Julio-Claudian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/livia",
+        "nomismaMintUri": "http://nomisma.org/id/emerita",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/livia"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/emerita"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Livia"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/sestertius"
+          },
+          {
+            "type": "Wikidata",
+            "identifier": "http://www.wikidata.org/entity/Q469701"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-14-caligula-rome",
+      "title": "Gaius (Caligula) — Adlocutio Cohortium & Imperial Sisters Sestertii",
+      "displayDate": "37 CE – 41 CE",
+      "start": -60999523200000,
+      "end": -60873292800000,
+      "summary": "Caligula relocated imperial gold and silver minting back to Rome and produced artistically celebrated brass sestertii depicting his sisters Agrippina, Drusilla, and Julia Livilla as Securitas, Concordia, and Fortuna.",
+      "location": {
+        "lng": 12.486,
+        "lat": 41.889,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/gaius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Gaius/Caligula · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Gaius/Caligula",
+        "mint": "Rome",
+        "denomination": "Sestertius",
+        "dynasty": "Julio-Claudian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/gaius",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/gaius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Caligula"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/sestertius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-15-claudius-britannia",
+      "title": "Claudius — Invasion of Britannia & Camulodunum (43 CE)",
+      "displayDate": "43 CE – 54 CE",
+      "start": -60810220800000,
+      "end": -60463065600000,
+      "summary": "Emperor Claudius personally entered Camulodunum (Colchester) in 43 CE to receive the surrender of British kings, commemorated on iconic DE BRITANN triumphal arch aurei and denarii.",
+      "location": {
+        "lng": 0.901298,
+        "lat": 51.889852,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/claudius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Claudius · Camulodunum)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Claudius",
+        "mint": "Camulodunum",
+        "denomination": "Aureus & Denarius",
+        "dynasty": "Julio-Claudian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/claudius",
+        "nomismaMintUri": "http://nomisma.org/id/camulodunum",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/claudius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/camulodunum"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Roman_conquest_of_Britain"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/aureus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-16-londinium-iiif",
+      "title": "Londinium — Georeferenced Urban Footprint Overlay (MicroPasts IIIF)",
+      "displayDate": "50 CE – 410 CE",
+      "start": -60589296000000,
+      "end": -49228819200000,
+      "summary": "Founded c. 47–50 CE on the north bank of the Thames, Londinium became the provincial capital and 4th-century imperial mint of Britannia. Explore the georeferenced Central London IIIF overlay.",
+      "location": {
+        "lng": -0.0889,
+        "lat": 51.5133,
+        "zoom": 14,
+        "pitch": 55,
+        "bearing": -8
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://micropasts.github.io/iiif-viewer/examples/georeferenced-london-manifest.json",
+        "rights": "MicroPasts / Esri World Imagery Demo",
+        "requiredStatement": "MicroPasts IIIF Georeferenced Overlay — Londinium"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "manifestLabel": "Londinium / Central London Georeferenced Overlay"
+      }
+    },
+    {
+      "id": "rom-16-nero-reform-64",
+      "title": "Nero — 64 CE Currency Reform & Port of Ostia Sestertii",
+      "displayDate": "54 CE – 68 CE",
+      "start": -60463065600000,
+      "end": -60021302400000,
+      "summary": "Following the Great Fire of Rome in 64 CE, Nero lowered the weight and silver fineness of the denarius (from ~98% to ~93.5%) and the aureus while introducing remarkably sculptural architectural sestertii depicting Ostia Harbour and the Temple of Janus.",
+      "location": {
+        "lng": 12.287656,
+        "lat": 41.754855,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/nero",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Nero · Ostia / Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Nero",
+        "mint": "Ostia / Rome",
+        "denomination": "Denarius & Sestertius",
+        "dynasty": "Julio-Claudian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/nero",
+        "nomismaMintUri": "http://nomisma.org/id/ostia",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/nero"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/ostia"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Nero"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/sestertius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-17-four-emperors-69",
+      "title": "Galba, Otho & Vitellius — Year of the Four Emperors",
+      "displayDate": "68 CE – 69 CE",
+      "start": -60021302400000,
+      "end": -59989680000000,
+      "summary": "Nero's death triggered civil war across Hispania, Gaul, Germania, and Italy; rapid minting by Galba (Tarraco), Otho (Rome), and Vitellius (Lugdunum) turned coins into urgent propaganda for legionary loyalty.",
+      "location": {
+        "lng": 1.253,
+        "lat": 41.118,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/galba",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Galba / Otho / Vitellius · Tarraco)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Galba / Otho / Vitellius",
+        "mint": "Tarraco",
+        "denomination": "Denarius",
+        "dynasty": "Year of the Four Emperors",
+        "nomismaAuthorityUri": "http://nomisma.org/id/galba",
+        "nomismaMintUri": "http://nomisma.org/id/tarraco",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/galba"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/tarraco"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-18-vespasian-flavian",
+      "title": "Vespasian — Flavian Dynasty & Judaea Capta Coinage",
+      "displayDate": "69 CE – 79 CE",
+      "start": -59989680000000,
+      "end": -59674147200000,
+      "summary": "Victor of the civil war of 69 CE, Vespasian stabilized imperial finances, struck the celebrated IVDAEA CAPTA series across Rome, Lugdunum, and Antioch, and initiated construction of the Colosseum.",
+      "location": {
+        "lng": 12.4922,
+        "lat": 41.8902,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/vespasian",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Vespasian · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Vespasian",
+        "mint": "Rome",
+        "denomination": "Denarius & Sestertius",
+        "dynasty": "Flavian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/vespasian",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/vespasian"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Vespasian"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-19-titus-colosseum-sestertius",
+      "title": "Titus — Inauguration of the Colosseum & Eruption of Vesuvius",
+      "displayDate": "79 CE – 81 CE",
+      "start": -59674147200000,
+      "end": -59610988800000,
+      "summary": "Titus's brief reign saw the eruption of Mount Vesuvius (79 CE) and the 80 CE inauguration of the Flavian Amphitheatre, immortalized on one of the rarest architectural sestertii in Roman numismatics.",
+      "location": {
+        "lng": 14.4869,
+        "lat": 40.7509,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/titus",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Titus · Rome (Pompeii & Campania))"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Titus",
+        "mint": "Rome (Pompeii & Campania)",
+        "denomination": "Sestertius",
+        "dynasty": "Flavian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/titus",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/titus"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Titus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/sestertius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-05-colosseum-video",
+      "title": "The Colosseum (Flavian Amphitheatre) — Smarthistory Video",
+      "displayDate": "80 CE",
+      "start": -59642611200000,
+      "summary": "Constructed under Vespasian and inaugurated by Titus in 80 CE (and depicted on Titus's iconic sestertius), the Flavian Amphitheatre seated over 50,000 spectators in the heart of Rome.",
+      "location": {
+        "lng": 12.4922,
+        "lat": 41.8902,
+        "zoom": 16,
+        "pitch": 55,
+        "bearing": -20
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=7FpQ1CmcPYQ",
+        "rights": "CC-BY-NC-SA Smarthistory",
+        "requiredStatement": "Smarthistory — The Colosseum"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "Smarthistory (YouTube)",
+        "monument": "Flavian Amphitheatre"
+      }
+    },
+    {
+      "id": "rom-20-domitian-silver-restoration",
+      "title": "Domitian — Denarius Silver Purity Restoration & Secular Games",
+      "displayDate": "81 CE – 96 CE",
+      "start": -59610988800000,
+      "end": -59137689600000,
+      "summary": "Domitian briefly restored the silver denarius to near-Augustan 98% fineness in 82 CE, raised legionary pay by a third, and celebrated the Ludi Saeculares (88 CE) on finely engraved Minerva and herald coin types.",
+      "location": {
+        "lng": 12.486,
+        "lat": 41.888,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/domitian",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Domitian · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Domitian",
+        "mint": "Rome",
+        "denomination": "Denarius",
+        "dynasty": "Flavian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/domitian",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/domitian"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Domitian"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-21-nerva-adoptive-principate",
+      "title": "Nerva — Civic Relief & Beginning of the Five Good Emperors",
+      "displayDate": "96 CE – 98 CE",
+      "start": -59137689600000,
+      "end": -59074531200000,
+      "summary": "Elevated by the Senate after Domitian's assassination, Nerva used his sestertii to broadcast fiscal reforms (VEHICVLATIONE ITALIAE REMISSA) and secured peaceful succession by adopting Trajan.",
+      "location": {
+        "lng": 12.486,
+        "lat": 41.894,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/nerva",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Nerva · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Nerva",
+        "mint": "Rome",
+        "denomination": "Sestertius",
+        "dynasty": "Nerva–Antonine",
+        "nomismaAuthorityUri": "http://nomisma.org/id/nerva",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/nerva"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Nerva"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/sestertius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-06-vindolanda-video",
+      "title": "The Vindolanda Writing Tablets — British Museum Video",
+      "displayDate": "97 CE – 105 CE",
+      "start": -59106067200000,
+      "end": -58853692800000,
+      "summary": "Thin ink-written wooden tablets preserved in anaerobic mud at the auxiliary fort of Vindolanda (just south of Hadrian's Wall) record soldier pay in denarii, supply requisitions, and Claudia Severa's birthday invitation.",
+      "location": {
+        "lng": -2.3607,
+        "lat": 54.9911,
+        "zoom": 14.2,
+        "pitch": 55,
+        "bearing": -12
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=TtmpdT7ia8o",
+        "rights": "The British Museum",
+        "requiredStatement": "The British Museum — Vindolanda Tablets"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "The British Museum (YouTube)",
+        "site": "Vindolanda, Northumberland"
+      }
+    },
+    {
+      "id": "rom-22-trajan-dacian-gold",
+      "title": "Trajan — Dacian Gold, Via Traiana & Maximum Extent of Empire",
+      "displayDate": "98 CE – 117 CE",
+      "start": -59074531200000,
+      "end": -58475001600000,
+      "summary": "Conquest of Dacia (101–106 CE) flooded Rome with gold and silver, funding Trajan's Forum, Column, and an enormous output of denarii and sestertii depicting the Danube Bridge, Circus Maximus, and conquered provinces.",
+      "location": {
+        "lng": 12.4843,
+        "lat": 41.8958,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/trajan",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Trajan · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Trajan",
+        "mint": "Rome",
+        "denomination": "Aureus & Denarius",
+        "dynasty": "Nerva–Antonine",
+        "nomismaAuthorityUri": "http://nomisma.org/id/trajan",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/trajan"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Trajan"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-07-pas-norfolk-roman",
+      "title": "PAS Norfolk Roman Trumpet Brooch & Denarius Assemblage (NMS)",
+      "displayDate": "100 CE – 250 CE",
+      "start": -59011459200000,
+      "end": -54277948800000,
+      "summary": "Portable Antiquities Scheme (PAS) Norfolk county assemblage recording Romano-British enamelled copper-alloy trumpet brooches and circulating silver denarii mapped via Finds Liaison Officers.",
+      "location": {
+        "lng": 1.2974,
+        "lat": 52.6309,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": 6
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://finds.org.uk/database",
+        "rights": "CC-BY 4.0 Portable Antiquities Scheme (British Museum)",
+        "requiredStatement": "Portable Antiquities Scheme (PAS) · Norfolk (NMS)"
+      },
+      "raw": {
+        "__sourceFormat": "csv",
+        "source": "Portable Antiquities Scheme (PAS)",
+        "pasPrefix": "NMS",
+        "broadperiod": "ROMAN",
+        "objecttype": "BROOCH & DENARIUS",
+        "county": "Norfolk",
+        "links": [
+          {
+            "type": "PAS Database",
+            "identifier": "https://finds.org.uk/database"
+          },
+          {
+            "type": "Nomisma Denarius",
+            "identifier": "http://nomisma.org/id/denarius"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Portable_Antiquities_Scheme"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-11-getty-medusa-mosaic-linked-art",
+      "title": "Mosaic Floor with Head of Medusa (71.AH.110) — Live Getty Linked Art",
+      "displayDate": "115 CE – 150 CE",
+      "start": -58538160000000,
+      "end": -57433622400000,
+      "summary": "Hadrianic–Antonine polychrome and black-and-white Roman mosaic from Rome centering Medusa within a rotating optical-illusion shield. Live Linked Art JSON-LD fetched from data.getty.edu.",
+      "location": {
+        "lng": 12.4964,
+        "lat": 41.9028,
+        "zoom": 14,
+        "pitch": 55,
+        "bearing": 10
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://data.getty.edu/museum/collection/object/7c56ab6c-9a46-44d0-ac0a-a285def86eae",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum Linked Art API (71.AH.110)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art"
+      }
+    },
+    {
+      "id": "rom-23-hadrian-travel-britannia",
+      "title": "Hadrian — Provincial Travel Series & First Britannia Coinage",
+      "displayDate": "117 CE – 138 CE",
+      "start": -58475001600000,
+      "end": -57812313600000,
+      "summary": "Hadrian consolidated imperial frontiers including Hadrian's Wall (122 CE) and issued the celebrated \"Travel Series\" celebrating provinces from Britannia and Hispania to Aegyptus and Alexandria.",
+      "location": {
+        "lng": -2.292,
+        "lat": 55.024,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/hadrian",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Hadrian · Rome (Hadrian's Wall Frontier))"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Hadrian",
+        "mint": "Rome (Hadrian's Wall Frontier)",
+        "denomination": "Sestertius & As",
+        "dynasty": "Nerva–Antonine",
+        "nomismaAuthorityUri": "http://nomisma.org/id/hadrian",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/hadrian"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Hadrian"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/sestertius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-08-getty-lansdowne-herakles",
+      "title": "Statue of Hercules (Lansdowne Herakles, 70.AA.109) — Live Getty Linked Art",
+      "displayDate": "125 CE",
+      "start": -58222540800000,
+      "summary": "Excavated near Hadrian's Villa at Tivoli in 1790, this over-life-size Roman marble statue of Hercules exemplifies Hadrianic classicism. Fetched live from the Getty Linked Art JSON-LD endpoint with full provenance.",
+      "location": {
+        "lng": 12.774,
+        "lat": 41.942,
+        "zoom": 14.5,
+        "pitch": 55,
+        "bearing": -15
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://data.getty.edu/museum/collection/object/d0522bc3-ed1c-4896-92a6-7600b26d1acc",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum Linked Art API (70.AA.109)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art"
+      }
+    },
+    {
+      "id": "rom-aug-09-caryatid-hadrian-canopus-glb",
+      "title": "Erechtheion Caryatid — Prototype for Hadrian's Villa Canopus (MicroPasts 3D)",
+      "displayDate": "126 CE – 134 CE",
+      "start": -58191004800000,
+      "end": -57938544000000,
+      "summary": "Emperor Hadrian commissioned marble replicas of the Athenian Erechtheion Caryatids to line the Canopus pool at his Tivoli villa. Explore the MicroPasts 3D photogrammetry mesh of BM 1816,0610.128.",
+      "location": {
+        "lng": 12.7715,
+        "lat": 41.9412,
+        "zoom": 15,
+        "pitch": 55,
+        "bearing": 16
+      },
+      "media": {
+        "type": "3d",
+        "sourceUrl": "https://raw.githubusercontent.com/MicroPasts/glb-viewer/main/demo/public/models/caryatid.glb",
+        "rights": "CC-BY 4.0 MicroPasts 3D Photogrammetry",
+        "requiredStatement": "MicroPasts 3D Scan · Erechtheion Caryatid (Hadrianic Canopus Prototype)",
+        "mimeType": "model/gltf-binary"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "artifactId": "BM-1816-0610-128",
+        "knownMaxDimensionMm": 2280,
+        "paradata": {
+          "title": "Caryatid of the Erechtheion (Hadrianic Prototype)",
+          "recordId": "1816,0610.128",
+          "objectMetadata": [
+            {
+              "label": "Roman Reception",
+              "value": "Copied in marble for Hadrian's Villa Canopus, Tivoli"
+            },
+            {
+              "label": "Material",
+              "value": "Pentelic Marble"
+            },
+            {
+              "label": "Height",
+              "value": "2,280 mm"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rom-aug-10-pantheon-video",
+      "title": "The Pantheon of Rome (Hadrianic Reconstruction) — Smarthistory Video",
+      "displayDate": "126 CE",
+      "start": -58191004800000,
+      "summary": "Rebuilt under Hadrian while retaining Marcus Agrippa's portico inscription, the Pantheon's 43.3-metre unreinforced concrete dome remains the supreme monument of Roman imperial engineering.",
+      "location": {
+        "lng": 12.4769,
+        "lat": 41.8986,
+        "zoom": 16.2,
+        "pitch": 55,
+        "bearing": -12
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=KaY8zqYfQI0",
+        "rights": "CC-BY-NC-SA Smarthistory",
+        "requiredStatement": "Smarthistory — The Pantheon"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "Smarthistory (YouTube)",
+        "monument": "Pantheon, Rome"
+      }
+    },
+    {
+      "id": "rom-24-antinous-alexandria",
+      "title": "Antinous — Deification Medallions across Alexandria & the Greek East",
+      "displayDate": "130 CE – 138 CE",
+      "start": -58064774400000,
+      "end": -57812313600000,
+      "summary": "Following Antinous's drowning in the Nile in 130 CE, Hadrian founded Antinoöpolis and civic mints across Egypt (Alexandria) and Asia Minor struck rare bronze medallions honoring the deified youth.",
+      "location": {
+        "lng": 29.909773,
+        "lat": 31.201435,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/antinous",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Antinous · Alexandria)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Antinous",
+        "mint": "Alexandria",
+        "denomination": "Drachm / Medallion",
+        "dynasty": "Nerva–Antonine",
+        "nomismaAuthorityUri": "http://nomisma.org/id/antinous",
+        "nomismaMintUri": "http://nomisma.org/id/alexandreia_egypt",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/antinous"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/alexandreia_egypt"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Antinous"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/tetradrachm"
+          },
+          {
+            "type": "Wikidata",
+            "identifier": "http://www.wikidata.org/entity/Q171876"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-12-getty-medusa-mosaic-iiif",
+      "title": "Mosaic Floor with Head of Medusa (71.AH.110) — Live Getty IIIF Deep Zoom",
+      "displayDate": "130 CE",
+      "start": -58064774400000,
+      "summary": "High-resolution companion IIIF Presentation manifest for the Getty Roman Medusa mosaic, allowing tessera-level inspection alongside its Linked Art provenance record.",
+      "location": {
+        "lng": 12.498,
+        "lat": 41.901,
+        "zoom": 14.5,
+        "pitch": 55,
+        "bearing": -8
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/2/0cc8ca64-241e-46c6-9449-daf3ead4a7fc",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum IIIF (71.AH.110)"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "manifestLabel": "Mosaic Floor with Head of Medusa"
+      }
+    },
+    {
+      "id": "rom-25-antoninus-pius-faustina",
+      "title": "Antoninus Pius & Faustina I — Antonine Wall & Britannia Asses",
+      "displayDate": "138 CE – 161 CE",
+      "start": -57812313600000,
+      "end": -57086467200000,
+      "summary": "Antoninus Pius extended the British frontier to the Antonine Wall (142 CE) and struck immense commemorative DIVA FAVSTINA issues for his wife Faustina the Elder alongside seated-Britannia asses.",
+      "location": {
+        "lng": -4.067,
+        "lat": 55.967,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/antoninus_pius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Antoninus Pius · Rome (Antonine Wall Frontier))"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Antoninus Pius",
+        "mint": "Rome (Antonine Wall Frontier)",
+        "denomination": "As & Denarius",
+        "dynasty": "Nerva–Antonine",
+        "nomismaAuthorityUri": "http://nomisma.org/id/antoninus_pius",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/antoninus_pius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Antoninus_Pius"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/as"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-13-pas-crosby-garrett-helmet",
+      "title": "PAS Crosby Garrett Roman Cavalry Helmet (LANCUM-E48D73 · Linked Art)",
+      "displayDate": "150 CE – 250 CE",
+      "start": -57433622400000,
+      "end": -54277948800000,
+      "summary": "Copper-alloy Roman cavalry parade helmet with Phrygian cap, griffin crest, and hinged faceplate discovered in Cumbria in May 2010 and recorded by the Portable Antiquities Scheme (LANCUM-E48D73).",
+      "location": {
+        "lng": -2.416,
+        "lat": 54.477,
+        "zoom": 12.5,
+        "pitch": 52,
+        "bearing": -14
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://finds.org.uk/database",
+        "rights": "CC-BY 4.0 Portable Antiquities Scheme",
+        "requiredStatement": "Portable Antiquities Scheme (LANCUM-E48D73) · CIDOC-CRM Provenance"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://finds.org.uk/database/artefacts/record/id/404894",
+        "type": "HumanMadeObject",
+        "_label": "Crosby Garrett Roman Cavalry Sports Helmet (LANCUM-E48D73)",
+        "identified_by": [
+          {
+            "type": "Identifier",
+            "content": "LANCUM-E48D73"
+          }
+        ],
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300036794",
+            "type": "Type",
+            "_label": "Roman Cavalry Parade Helmet"
+          }
+        ],
+        "made_of": [
+          {
+            "id": "http://vocab.getty.edu/aat/300010957",
+            "type": "Material",
+            "_label": "Copper Alloy"
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Roman Military Workshop (2nd–3rd century CE)",
+          "timespan": {
+            "begin_of_the_begin": "0150-01-01T00:00:00Z",
+            "end_of_the_end": "0250-12-31T23:59:59Z"
+          },
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Crosby Garrett, Cumbria, Britannia",
+              "defined_by": "POINT(-2.416 54.477)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Metal-Detector Discovery & PAS Recording, May 2010",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Archaeological Discovery"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "2010-05-01T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Unknown Roman Auxiliary"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Portable Antiquities Scheme (LANCUM Recording)"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Christie's Auction Sale & Public Loan Exhibitions (Tullie House / British Museum)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Private Acquisition & Museum Loan"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "2010-10-07T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Finder & Landowner"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Person",
+                "_label": "Private Collection (Exhibited on Loan)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-26-marcus-aurelius-danube",
+      "title": "Marcus Aurelius & Faustina II — Marcomannic Wars on the Danube",
+      "displayDate": "161 CE – 180 CE",
+      "start": -57086467200000,
+      "end": -56486937600000,
+      "summary": "Philosopher-emperor Marcus Aurelius spent much of his reign defending the Danube limes from Sirmium and Carnuntum during the Antonine Plague and Marcomannic Wars, accompanied by Empress Faustina the Younger (*Mater Castrorum*).",
+      "location": {
+        "lng": 19.610106,
+        "lat": 44.966447,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/marcus_aurelius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Marcus Aurelius · Sirmium (Danube Frontier))"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Marcus Aurelius",
+        "mint": "Sirmium (Danube Frontier)",
+        "denomination": "Denarius & Sestertius",
+        "dynasty": "Nerva–Antonine",
+        "nomismaAuthorityUri": "http://nomisma.org/id/marcus_aurelius",
+        "nomismaMintUri": "http://nomisma.org/id/sirmium",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/marcus_aurelius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/sirmium"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-28-septimius-severus-julia-domna",
+      "title": "Septimius Severus & Julia Domna — Eastern Mints & British Campaigns",
+      "displayDate": "193 CE – 211 CE",
+      "start": -56076624000000,
+      "end": -55508716800000,
+      "summary": "Born in Leptis Magna and married to Emesan scholar-empress Julia Domna, Septimius Severus debased the denarius to ~50% silver to fund legionary raises and campaigned in northern Britain until his death at Eboracum (York) in 211 CE.",
+      "location": {
+        "lng": -1.0819,
+        "lat": 53.9623,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/septimius_severus",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Septimius Severus · Rome & Antioch (York Campaign))"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Septimius Severus",
+        "mint": "Rome & Antioch (York Campaign)",
+        "denomination": "Denarius",
+        "dynasty": "Severan",
+        "nomismaAuthorityUri": "http://nomisma.org/id/septimius_severus",
+        "nomismaMintUri": "http://nomisma.org/id/antiocheia_syria",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/septimius_severus"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/antiocheia_syria"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Septimius_Severus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-29-caracalla-antoninianus",
+      "title": "Caracalla — Constitutio Antoniniana & Birth of the Antoninianus (215 CE)",
+      "displayDate": "211 CE – 217 CE",
+      "start": -55508716800000,
+      "end": -55319328000000,
+      "summary": "After granting Roman citizenship to nearly all free inhabitants of the Empire (212 CE), Caracalla introduced the radiate silver antoninianus (double denarius) in 215 CE — a denomination that dominated 3rd-century Roman hoards.",
+      "location": {
+        "lng": 12.492,
+        "lat": 41.879,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/caracalla",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Caracalla · Rome)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Caracalla",
+        "mint": "Rome",
+        "denomination": "Antoninianus",
+        "dynasty": "Severan",
+        "nomismaAuthorityUri": "http://nomisma.org/id/caracalla",
+        "nomismaMintUri": "http://nomisma.org/id/rome",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/caracalla"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/rome"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Antoninianus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/antoninianus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-30-severus-alexander",
+      "title": "Severus Alexander & Julia Mamaea — Last Classical Silver Denarii",
+      "displayDate": "222 CE – 235 CE",
+      "start": -55161561600000,
+      "end": -54751334400000,
+      "summary": "The final Severan emperor briefly halted production of the antoninianus and returned to the traditional silver denarius before his murder near Mogontiacum (Mainz) ushered in the Crisis of the Third Century.",
+      "location": {
+        "lng": 36.156,
+        "lat": 36.205,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/severus_alexander",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Severus Alexander · Antioch, Syria)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Severus Alexander",
+        "mint": "Antioch, Syria",
+        "denomination": "Denarius",
+        "dynasty": "Severan",
+        "nomismaAuthorityUri": "http://nomisma.org/id/severus_alexander",
+        "nomismaMintUri": "http://nomisma.org/id/antiocheia_syria",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/severus_alexander"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/antiocheia_syria"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Severus_Alexander"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/denarius"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-31-gallienus-mediolanum",
+      "title": "Gallienus & Cornelia Salonina — Mediolanum Cavalry Mint",
+      "displayDate": "253 CE – 268 CE",
+      "start": -54183254400000,
+      "end": -53709955200000,
+      "summary": "Facing simultaneous invasions and the capture of his father Valerian, Gallienus decentralized imperial minting to strategic military hubs such as Mediolanum (Milan) and Siscia as silver content plunged below 5%.",
+      "location": {
+        "lng": 9.18806,
+        "lat": 45.463746,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/gallienus",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Gallienus · Mediolanum)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Gallienus",
+        "mint": "Mediolanum",
+        "denomination": "Antoninianus",
+        "dynasty": "Crisis of the Third Century",
+        "nomismaAuthorityUri": "http://nomisma.org/id/gallienus",
+        "nomismaMintUri": "http://nomisma.org/id/mediolanum",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/gallienus"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/mediolanum"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Gallienus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/antoninianus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-32-postumus-gallic-empire",
+      "title": "Postumus — Breakaway Gallic Empire & Trier Mint",
+      "displayDate": "260 CE – 269 CE",
+      "start": -53962416000000,
+      "end": -53678332800000,
+      "summary": "Ruling Gaul, Germania, Britannia, and Hispania for a decade, Postumus struck high-quality antoniniani and giant double sestertii from the Rhine/Moselle mints of Cologne and Trier (Treveri).",
+      "location": {
+        "lng": 6.641389,
+        "lat": 49.756667,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/postumus",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Postumus · Trier (Treveri))"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Postumus",
+        "mint": "Trier (Treveri)",
+        "denomination": "Antoninianus",
+        "dynasty": "Gallic Empire",
+        "nomismaAuthorityUri": "http://nomisma.org/id/postumus",
+        "nomismaMintUri": "http://nomisma.org/id/treveri",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/postumus"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/treveri"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Postumus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/antoninianus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-34-aurelian-reform-274",
+      "title": "Aurelian — Restitutor Orbis & 274 CE XXI Coinage Reform",
+      "displayDate": "270 CE – 275 CE",
+      "start": -53646796800000,
+      "end": -53489030400000,
+      "summary": "Reuniting the Palmyrene and Gallic breakaway empires, Aurelian overhauled imperial mints (including Siscia, Serdica, and Cyzicus) and introduced silvered radiates marked XXI (20 parts copper to 1 part silver).",
+      "location": {
+        "lng": 16.371388,
+        "lat": 45.483168,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/aurelian",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Aurelian · Siscia)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Aurelian",
+        "mint": "Siscia",
+        "denomination": "Aurelianianus / Antoninianus",
+        "dynasty": "Illyrian Emperors",
+        "nomismaAuthorityUri": "http://nomisma.org/id/aurelian",
+        "nomismaMintUri": "http://nomisma.org/id/siscia",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/aurelian"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/siscia"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Aurelian"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/antoninianus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-35-probus-ticinum",
+      "title": "Probus — Frontier Restoration & Ticinum Imperial Mint",
+      "displayDate": "276 CE – 282 CE",
+      "start": -53457494400000,
+      "end": -53268105600000,
+      "summary": "Probus campaigned across the Rhine, Danube, and Egypt, leaving an extraordinary variety of helmeted military busts struck at Ticinum (Pavia), Lugdunum, Siscia, and Cyzicus.",
+      "location": {
+        "lng": 9.156562,
+        "lat": 45.185899,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/probus",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Probus · Ticinum)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Probus",
+        "mint": "Ticinum",
+        "denomination": "Antoninianus",
+        "dynasty": "Illyrian Emperors",
+        "nomismaAuthorityUri": "http://nomisma.org/id/probus",
+        "nomismaMintUri": "http://nomisma.org/id/ticinum",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/probus"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/ticinum"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Probus_(emperor)"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/antoninianus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-36-diocletian-tetrarchy-follis",
+      "title": "Diocletian — The Tetrarchy, Nicomedia Mint & Follis Reform (294 CE)",
+      "displayDate": "284 CE – 305 CE",
+      "start": -53205033600000,
+      "end": -52542345600000,
+      "summary": "Diocletian reorganized the Empire into the four-ruler Tetrarchy, standardized mintmarks across ~15 regional mints including Nicomedia and Carthage, introduced the silvered bronze follis (nummus), and issued the 301 CE Edict on Maximum Prices.",
+      "location": {
+        "lng": 29.916667,
+        "lat": 40.766667,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/diocletian",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Diocletian · Nicomedia)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Diocletian",
+        "mint": "Nicomedia",
+        "denomination": "Follis (Nummus)",
+        "dynasty": "Tetrarchy",
+        "nomismaAuthorityUri": "http://nomisma.org/id/diocletian",
+        "nomismaMintUri": "http://nomisma.org/id/nicomedia",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/diocletian"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/nicomedia"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Diocletian"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/follis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-37-carausius-allectus-londinium",
+      "title": "Carausius & Allectus — Imperium Britanniarum & Londinium Mint",
+      "displayDate": "286 CE – 296 CE",
+      "start": -53141875200000,
+      "end": -52826342400000,
+      "summary": "Commander of the Classis Britannica, Carausius seized Britain and northern Gaul in 286 CE, establishing the official Roman mint of Londinium (mintmark ML) and issuing Virgilian legend silver denarii before Allectus fell to Constantius Chlorus in 296 CE.",
+      "location": {
+        "lng": -0.088949,
+        "lat": 51.513335,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/carausius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Carausius & Allectus · Londinium)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Carausius & Allectus",
+        "mint": "Londinium",
+        "denomination": "Antoninianus & Denarius",
+        "dynasty": "Britannic Empire",
+        "nomismaAuthorityUri": "http://nomisma.org/id/carausius",
+        "nomismaMintUri": "http://nomisma.org/id/londinium",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/carausius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/londinium"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Carausius"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/antoninianus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-14-pas-frome-hoard",
+      "title": "PAS Frome Hoard — 52,503 Roman Coins & 766 Carausius Issues (SOM-991A71)",
+      "displayDate": "290 CE",
+      "start": -53015644800000,
+      "summary": "Discovered near Frome, Somerset in April 2010 and excavated in situ by Somerset PAS Finds Liaison Officers, the giant pot contained 52,503 coins (253–290 CE) including the largest single group of Carausius issues ever found.",
+      "location": {
+        "lng": -2.3215,
+        "lat": 51.2308,
+        "zoom": 12.8,
+        "pitch": 52,
+        "bearing": -10
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://finds.org.uk/database",
+        "rights": "CC-BY 4.0 Portable Antiquities Scheme / Museum of Somerset",
+        "requiredStatement": "Portable Antiquities Scheme (SOM-991A71) · Frome Hoard"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://finds.org.uk/linked-art/frome-hoard-som-991a71",
+        "type": "HumanMadeObject",
+        "_label": "The Frome Hoard (52,503 Roman Coins, SOM-991A71)",
+        "identified_by": [
+          {
+            "type": "Identifier",
+            "content": "SOM-991A71"
+          }
+        ],
+        "classified_as": [
+          {
+            "id": "http://nomisma.org/id/hoard",
+            "type": "Type",
+            "_label": "Roman Coin Hoard (Votive Deposit)"
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Accumulation of Radiates & Carausian Issues (253–290 CE)",
+          "timespan": {
+            "begin_of_the_begin": "0253-01-01T00:00:00Z",
+            "end_of_the_end": "0290-12-31T23:59:59Z"
+          },
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Frome, Somerset, UK",
+              "defined_by": "POINT(-2.3215 51.2308)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Discovery by Dave Crisp & PAS Controlled Excavation, April 2010",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Treasure Act Excavation"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "2010-04-11T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Romano-British Community Depositor"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Portable Antiquities Scheme / British Museum Conservation"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Acquired by Museum of Somerset, Taunton (NHMF Grant), 2011",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Museum Acquisition"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "2011-03-01T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Group",
+                "_label": "Treasure Valuation Committee"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Museum of Somerset, Taunton"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-38-maxentius-carthage-ostia",
+      "title": "Maxentius — Mint of Carthage & Battle of the Milvian Bridge",
+      "displayDate": "306 CE – 312 CE",
+      "start": -52510809600000,
+      "end": -52321507200000,
+      "summary": "Controlling Italy and North Africa, Maxentius operated the mints of Rome, Carthage, Aquileia, and Ostia, celebrating the Roma Aeterna temple on large folles until his defeat by Constantine at the Milvian Bridge (312 CE).",
+      "location": {
+        "lng": 10.312944,
+        "lat": 36.847009,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/maxentius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Maxentius · Carthage)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Maxentius",
+        "mint": "Carthage",
+        "denomination": "Follis",
+        "dynasty": "Tetrarchy",
+        "nomismaAuthorityUri": "http://nomisma.org/id/maxentius",
+        "nomismaMintUri": "http://nomisma.org/id/carthage",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/maxentius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/carthage"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Maxentius"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/follis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-39-constantine-solidus-constantinople",
+      "title": "Constantine I — The Gold Solidus & Founding of Constantinople",
+      "displayDate": "306 CE – 337 CE",
+      "start": -52510809600000,
+      "end": -51532502400000,
+      "summary": "Proclaimed emperor at Eboracum (York) in 306 CE, Constantine I introduced the 4.5-gram pure gold solidus (1/72 Roman pound) in 309/310 CE — a coin that held its weight and purity for seven centuries — and inaugurated Constantinople in 330 CE.",
+      "location": {
+        "lng": 28.976018,
+        "lat": 41.01224,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/constantine_i",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Constantine I · Constantinople)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Constantine I",
+        "mint": "Constantinople",
+        "denomination": "Solidus",
+        "dynasty": "Constantinian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/constantine_i",
+        "nomismaMintUri": "http://nomisma.org/id/constantinople",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/constantine_i"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/constantinople"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/solidus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-17-rome-reborn-vr-video",
+      "title": "Constantinian Rome (320 CE) — Rome Reborn Virtual Reconstruction (Smarthistory)",
+      "displayDate": "320 CE",
+      "start": -52069046400000,
+      "summary": "Smarthistory walkthrough of the Rome Reborn digital model showing the Basilica of Maxentius, Arch of Constantine, Forum Romanum, and Colosseum at the peak of Constantinian Rome.",
+      "location": {
+        "lng": 12.4877,
+        "lat": 41.8915,
+        "zoom": 15.2,
+        "pitch": 55,
+        "bearing": -14
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=f8hqR2O8HiM",
+        "rights": "CC-BY-NC-SA Smarthistory",
+        "requiredStatement": "Smarthistory — Ancient Rome Reborn"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "Smarthistory (YouTube)",
+        "era": "Constantinian Rome (320 CE)"
+      }
+    },
+    {
+      "id": "rom-40-constantius-ii-aquileia",
+      "title": "Constantius II — FEL TEMP REPARATIO & Aquileia Mint",
+      "displayDate": "337 CE – 361 CE",
+      "start": -51532502400000,
+      "end": -50775120000000,
+      "summary": "To mark Rome's 1,100th anniversary in 348 CE, Constantius II introduced the FEL TEMP REPARATIO (\"Restoration of Happy Times\") bronze series across Aquileia, Sirmium, Cyzicus, and Trier, alongside fine silver siliquae.",
+      "location": {
+        "lng": 13.364601,
+        "lat": 45.768259,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/constantius_ii",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Constantius II · Aquileia)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Constantius II",
+        "mint": "Aquileia",
+        "denomination": "Siliqua & Follis",
+        "dynasty": "Constantinian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/constantius_ii",
+        "nomismaMintUri": "http://nomisma.org/id/aquileia",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/constantius_ii"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/aquileia"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Constantius_II"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/siliqua"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-41-valentinian-valens-trier",
+      "title": "Valentinian I & Valens — Trier Imperial Capital & Silver Siliquae",
+      "displayDate": "364 CE – 378 CE",
+      "start": -50680512000000,
+      "end": -50238662400000,
+      "summary": "Brothers Valentinian I (West, based at Trier) and Valens (East, killed at Adrianople in 378 CE) issued abundant gold solidi and silver siliquae frequently recovered in late Roman British hoards.",
+      "location": {
+        "lng": 6.638,
+        "lat": 49.752,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/valentinian_i",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Valentinian I & Valens · Trier (Treveri))"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Valentinian I & Valens",
+        "mint": "Trier (Treveri)",
+        "denomination": "Solidus & Siliqua",
+        "dynasty": "Valentinianic",
+        "nomismaAuthorityUri": "http://nomisma.org/id/valentinian_i",
+        "nomismaMintUri": "http://nomisma.org/id/treveri",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/valentinian_i"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/treveri"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Valentinian_I"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/siliqua"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-43-theodosius-i-cyzicus",
+      "title": "Theodosius I — Last Emperor of a Unified Roman Empire",
+      "displayDate": "379 CE – 395 CE",
+      "start": -50207126400000,
+      "end": -49702204800000,
+      "summary": "Theodosius the Great made Nicene Christianity the official state religion and was the final emperor to rule both East and West; his eastern mints at Cyzicus, Thessalonica, and Constantinople struck vast gold and bronze emissions.",
+      "location": {
+        "lng": 27.892255,
+        "lat": 40.381323,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/theodosius_i",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Theodosius I · Cyzicus)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Theodosius I",
+        "mint": "Cyzicus",
+        "denomination": "Solidus",
+        "dynasty": "Theodosian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/theodosius_i",
+        "nomismaMintUri": "http://nomisma.org/id/cyzicus",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/theodosius_i"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/cyzicus"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Theodosius_I"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/solidus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-42-magnus-maximus-arelate",
+      "title": "Magnus Maximus — British Usurpation & Reopening of the London Mint",
+      "displayDate": "383 CE – 388 CE",
+      "start": -50080896000000,
+      "end": -49923129600000,
+      "summary": "Proclaimed by the army in Britain in 383 CE, Magnus Maximus briefly reopened the London mint (AVGOB / AVGPS for Augusta) alongside Trier and Arelate (Arles) before his defeat by Theodosius I.",
+      "location": {
+        "lng": 4.630799,
+        "lat": 43.677616,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/magnus_maximus",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Magnus Maximus · Arelate)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Magnus Maximus",
+        "mint": "Arelate",
+        "denomination": "Solidus & Siliqua",
+        "dynasty": "Late Roman West",
+        "nomismaAuthorityUri": "http://nomisma.org/id/magnus_maximus",
+        "nomismaMintUri": "http://nomisma.org/id/arelate",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/magnus_maximus"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/arelate"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Magnus_Maximus"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/solidus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-44-honorius-ravenna-410",
+      "title": "Honorius & Arcadius — Ravenna Mint, Sack of Rome & End of Roman Britain",
+      "displayDate": "395 CE – 423 CE",
+      "start": -49702204800000,
+      "end": -48818592000000,
+      "summary": "Honorius moved the Western imperial capital and mint to marsh-protected Ravenna in 402 CE; after 402–410 CE, bulk imperial coin shipments to Britain ceased, triggering the widespread clipping and hoarding of silver siliquae.",
+      "location": {
+        "lng": 12.196604,
+        "lat": 44.415718,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/honorius",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Honorius · Ravenna)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Honorius",
+        "mint": "Ravenna",
+        "denomination": "Solidus & Siliqua",
+        "dynasty": "Theodosian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/honorius",
+        "nomismaMintUri": "http://nomisma.org/id/ravenna",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/honorius"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/ravenna"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Honorius_(emperor)"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/siliqua"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-15-pas-hoxne-hoard",
+      "title": "PAS / British Museum Hoxne Hoard — 15,234 Late Roman Gold & Silver Coins",
+      "displayDate": "407 CE – 408 CE",
+      "start": -49323513600000,
+      "end": -49291977600000,
+      "summary": "Buried in Suffolk as Roman imperial administration withdrew from Britain, the Hoxne Hoard contained 569 gold solidi, 14,272 silver siliquae, gold body-chains, and silver pepper pots (including the Empress piperatorium).",
+      "location": {
+        "lng": 1.196,
+        "lat": 52.345,
+        "zoom": 13,
+        "pitch": 52,
+        "bearing": 12
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hoxne_Hoard",
+        "rights": "The British Museum / Portable Antiquities Scheme Context",
+        "requiredStatement": "Hoxne Hoard (Suffolk, 407/408 CE) · British Museum & PAS"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://micropasts.org/linked-art/hoxne-hoard",
+        "type": "HumanMadeObject",
+        "_label": "The Hoxne Late Roman Treasure Hoard (15,234 Coins & Plate)",
+        "classified_as": [
+          {
+            "id": "http://nomisma.org/id/hoard",
+            "type": "Type",
+            "_label": "Late Roman Gold & Silver Hoard"
+          }
+        ],
+        "made_of": [
+          {
+            "id": "http://vocab.getty.edu/aat/300011021",
+            "type": "Material",
+            "_label": "Gold (569 Solidi & Jewellery)"
+          },
+          {
+            "id": "http://vocab.getty.edu/aat/300011029",
+            "type": "Material",
+            "_label": "Silver (14,272 Siliquae & Tableware)"
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Late Roman Imperial Mints (Trier, Milan, Ravenna, Rome, Constantinople)",
+          "timespan": {
+            "begin_of_the_begin": "0355-01-01T00:00:00Z",
+            "end_of_the_end": "0408-12-31T23:59:59Z"
+          },
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Hoxne, Suffolk, UK",
+              "defined_by": "POINT(1.196 52.345)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Discovery by Eric Lawes & Suffolk Archaeological Unit Excavation, 1992",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Treasure Trove Discovery"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "1992-11-16T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Aurelius Ursicinus (Inscribed Owner)"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "The British Museum (Gallery 49)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-45-valentinian-iii-galla-placidia",
+      "title": "Valentinian III & Galla Placidia — Twilight of the Western Empire",
+      "displayDate": "425 CE – 455 CE",
+      "start": -48755433600000,
+      "end": -47808748800000,
+      "summary": "Guided early in his reign by his mother Galla Placidia, Valentinian III struck finely engraved gold solidi at Ravenna and Rome while Western provinces fragmented prior to the final deposition of Romulus Augustulus in 476 CE.",
+      "location": {
+        "lng": 12.203,
+        "lat": 44.421,
+        "zoom": 11.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/valentinian_iii",
+        "rights": "CC0 / Nomisma.org Linked Open Numismatic Data & Wikipedia CC-BY-SA 4.0",
+        "requiredStatement": "Nomisma.org (Valentinian III & Galla Placidia · Ravenna)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "source": "Nomisma.org SPARQL",
+        "authority": "Valentinian III & Galla Placidia",
+        "mint": "Ravenna",
+        "denomination": "Solidus",
+        "dynasty": "Theodosian",
+        "nomismaAuthorityUri": "http://nomisma.org/id/valentinian_iii",
+        "nomismaMintUri": "http://nomisma.org/id/ravenna",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/valentinian_iii"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/ravenna"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Valentinian_III"
+          },
+          {
+            "type": "Nomisma Denomination",
+            "identifier": "http://nomisma.org/id/solidus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rom-aug-18-lod-numismatics-video",
+      "title": "Linked Open Data for Numismatics & Cultural Heritage (Daniel Pett / MP4 + WebVTT)",
+      "displayDate": "476 CE",
+      "start": -47146060800000,
+      "summary": "Anchored at the traditional 476 CE endpoint of the Western Roman Empire, this Fitzwilliam Museum / museologi.st explainer shows how 5-star Linked Open Data unites Nomisma.org URIs, Getty Linked Art, and PAS finds.",
+      "location": {
+        "lng": 0.1194,
+        "lat": 52.1997,
+        "zoom": 14.2,
+        "pitch": 50,
+        "bearing": 0
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://museologi.st/video/linked.mp4",
+        "targetId": "#t=0,12",
+        "mimeType": "video/mp4",
+        "vttContent": "WEBVTT\n\n00:00:00.000 --> 00:00:05.280\nLinked Open Data connects numismatic authorities like Nomisma.org with museum collections and PAS finds.\n\n00:00:05.280 --> 00:00:12.000\nEvery Roman mint, emperor, denomination, and findspot resolves to a persistent URI across institutional silos.\n",
+        "rights": "CC0 / Fitzwilliam Museum & museologi.st",
+        "requiredStatement": "Fitzwilliam Museum · Linked Open Data Video + WebVTT"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "creator": "Daniel Pett (museologi.st)",
+        "standard": "Nomisma.org + Linked Art + PAS"
+      }
+    }
+  ]
+}

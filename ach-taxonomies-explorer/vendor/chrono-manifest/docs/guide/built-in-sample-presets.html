@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Built-in Sample Presets — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="Available in the Ingest Data → Sample Presets modal or programmatically via loadPresetDataset(key) from src/data/presets.ts:" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html" aria-current="page">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Built-in Sample Presets</h1>
+        
+        <p>Available in the <strong>Ingest Data → Sample Presets</strong> modal or programmatically via <code>loadPresetDataset(key)</code> from <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/data/presets.ts" target="_blank" rel="noreferrer">src/data/presets.ts</a>:</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Preset Key</th><th scope="col">Deep Link</th><th scope="col">Description</th></tr></thead><tbody><tr><td><code>&#39;romanNomisma&#39;</code></td><td><a href="../index.html?preset=roman-nomisma">Open <code>?preset=roman-nomisma</code></a></td><td><strong>60-entry Roman World — Nomisma.org Numismatics, Getty, PAS &amp; 3D Archive (269 BCE–476 CE)</strong>: 42 Roman authorities, mints &amp; monetary reforms harvested from Nomisma.org SPARQL (<code>rome</code>, <code>lugdunum</code>, <code>londinium</code>, <code>treveri</code>, <code>constantinople</code>, <code>ravenna</code>, <code>antiocheia_syria</code>, <code>alexandreia_egypt</code>, etc.), augmented with live Getty Museum Linked Art &amp; IIIF (<em>Lansdowne Herakles</em>, <em>Mosaic Floor with Head of Medusa</em>, <em>Victorious Youth</em>), Portable Antiquities Scheme hoards &amp; finds (Frome Hoard <code>SOM-991A71</code>, Crosby Garrett Helmet <code>LANCUM-E48D73</code>, Hoxne Hoard, Norfolk NMS), MicroPasts 3D <code>.glb</code> scans, Wikipedia links, and Smarthistory / British Museum / <code>museologi.st</code> video. Standalone JSON: <code>./examples/roman-nomisma-world.chronomanifest.json</code>.</td></tr><tr><td><code>&#39;ancientEgypt&#39;</code></td><td><a href="../index.html?preset=ancient-egypt">Open <code>?preset=ancient-egypt</code></a></td><td><strong>40-entry Ancient &amp; Historical Egypt — Nile Valley, Museums &amp; Linked Heritage (3100 BCE–2025)</strong>: spans the Narmer Palette, Abydos, Saqqara, Dahshur, Giza, Karnak, Valley of the Kings, Amarna, Abu Simbel, Tanis, Ptolemaic Alexandria, Oxyrhynchus, Philae, Saint Catherine&#39;s, Fatimid Cairo, Champollion (1822), Flinders Petrie (UCL), UNESCO Nubia rescue, and the Grand Egyptian Museum — uniting MicroPasts/Cairo 3D <code>.glb</code> scans (Hatshepsut, Cartonnage Coffin, Scarab EA74), live IIIF manifests (Rosetta Stone EA24, Getty <em>Mummy of Herakleides</em>, Bodleian <em>Book of Curiosities</em>), live Getty Linked Art, Nomisma Ptolemaic numismatics, and Smarthistory / British Museum / TED-Ed videos. Standalone JSON: <code>./examples/ancient-egypt-heritage.chronomanifest.json</code>.</td></tr><tr><td><code>&#39;historicEngland&#39;</code></td><td><a href="../index.html?preset=historic-england">Open <code>?preset=historic-england</code></a></td><td><strong>19-entry Historic England — Statutory Protection, Archive &amp; Public Heritage Timeline (1882–2026)</strong>: based on <a href="https://en.wikipedia.org/wiki/Historic_England" target="_blank" rel="noreferrer">Historic England (Wikipedia)</a> and <a href="https://historicengland.org.uk/" target="_blank" rel="noreferrer">historicengland.org.uk</a>, spanning Avebury, Stonehenge (<a href="../index.html?preset=historic-england&amp;item=he-04-raf-stonehenge-aerial-iiif">1945 RAF aerial IIIF</a>), Hadrian&#39;s Wall, Swindon (The Engine House 12M-item Archive), Portsmouth (Fort Cumberland), Goodwin Sands (<em>Rooswijk</em> Protected Wreck), Shrewsbury Flaxmill Maltings, York (NHLE &amp; Heritage Schools), London (Cannon Bridge House &amp; georeferenced Aerial Photo Explorer IIIF), official Historic England YouTube films (<code>AxeEc-r23q8</code> &amp; <em>Searching for Romani Gypsy Heritage</em> <code>vsGGBPoygT0</code>), Ilkley (2024 inaugural National Blue Plaque for Daphne Steele), and the 2026 Co-Chief Executives era. Standalone JSON: <code>./examples/historic-england-heritage.chronomanifest.json</code>.</td></tr><tr><td><code>&#39;britishMuseum&#39;</code></td><td><a href="../index.html?preset=british-museum">Open <code>?preset=british-museum</code></a></td><td><strong>14-entry British Museum History &amp; Collections Timeline (1753–2017)</strong>: based on the <a href="https://en.wikipedia.org/wiki/British_Museum" target="_blank" rel="noreferrer">British Museum Wikipedia article</a>, combining Sir Hans Sloane&#39;s founding bequest &amp; Montagu House (1753–1759), MicroPasts IIIF manifests (<a href="../index.html?preset=british-museum&amp;item=bm-03-rosetta-stone-iiif">Rosetta Stone EA24</a>, Erechtheion Caryatid, georeferenced Bloomsbury London aerial), MicroPasts 3D <code>.glb</code> scans (Scarab EA74, Caryatid <code>1816,0610.128</code>, animated statue of A&#39;a <code>Oc1911,0719.1</code>), Smirke quadrangle &amp; Round Reading Room, Natural History &amp; British Library separations, Sutton Hoo &amp; WWII Aldwych evacuation Linked Art provenance, Great Court &amp; WCEC, and the August 2017 <em>Shrine of Amaravati</em> British Museum × Google video. Standalone JSON: <code>./examples/british-museum-history.chronomanifest.json</code>.</td></tr><tr><td><code>&#39;museumAtlas&#39;</code></td><td><a href="../index.html?preset=museum-atlas">Open <code>?preset=museum-atlas</code></a></td><td><strong>21-entry Museum 3D, IIIF, MicroPasts &amp; PAS Atlas (1600 BCE–2026)</strong>: verified museum <code>.glb</code> scans (Hatshepsut, Cairo garlanded coffin, Erechtheion Caryatid, British Museum scarab EA74, animated statue of A&#39;a), live IIIF manifests (Rosetta Stone EA24, Caryatid, V&amp;A Cambodia deity, Bodleian Book of Curiosities &amp; Kalighat paintings, Wellcome 1859 volume, Laocoön WKT <code>navPlace</code>, London georeferenced aerial), live Getty Museum Linked Art JSON-LD endpoints, Portable Antiquities Scheme (WILT, NMS, KENT, LON) &amp; MicroPasts Arreton Down Hoard records, plus synchronized AV. Standalone JSON: <code>./examples/museum-pas-atlas.chronomanifest.json</code>.</td></tr><tr><td><code>&#39;showcase&#39;</code></td><td><a href="../index.html?preset=showcase">Open <code>?preset=showcase</code></a></td><td>Default multi-modal tour combining IIIF (Cookbook + Bodleian + Laocoön WKT <code>navPlace</code>), 3D GLB (Egyptian Museum Cairo coffin + Bloomsbury camera), AV + WebVTT, CSV Roman Forum log, and CIDOC-CRM Linked Art with full custody timeline.</td></tr><tr><td><code>&#39;iiif&#39;</code></td><td><a href="../index.html?preset=iiif">Open <code>?preset=iiif</code></a></td><td>IIIF Presentation 3.0 multi-canvas manifest with <code>navDate</code> and GeoJSON <code>navPlace</code> Point &amp; Polygon footprints.</td></tr><tr><td><code>&#39;iiifWkt&#39;</code></td><td><a href="../index.html?preset=iiif-wkt">Open <code>?preset=iiif-wkt</code></a></td><td>Live Laocoön IIIF v3 manifest demonstrating WKT <code>POLYGON</code> and <code>POINT</code> <code>navPlace</code> parsing across Getty Center &amp; National Gallery of Art.</td></tr><tr><td><code>&#39;linkedArt&#39;</code></td><td><a href="../index.html?preset=linked-art">Open <code>?preset=linked-art</code></a></td><td>Linked Art JSON-LD collection demonstrating WKT geometry parsing and automatic routing to 3D GLB, IIIF, and Linked Art views.</td></tr><tr><td><code>&#39;earlyMonasteries&#39;</code></td><td><a href="../index.html?preset=early-monasteries">Open <code>?preset=early-monasteries</code></a></td><td><strong>72-place Early Monasteries (350–855 CE · Peripleo / Locolligo Linked Places GeoJSON)</strong>: curated gazetteer across Britain &amp; north-western Europe (Leif Isaksen, CC-BY 4.0) demonstrating <code>&gt;=year</code> dates, Getty AAT types, <code>seeAlso</code> links, temporal timeline clustering, and MapLibre GPU point clustering. Standalone GeoJSON: <code>./examples/early-monasteries-linkedplaces.geojson</code>.</td></tr><tr><td><code>&#39;csv&#39;</code></td><td><a href="../index.html?preset=csv">Open <code>?preset=csv</code></a></td><td>Tabular CSV dataset with quoted commas and automatic extension-based media routing.</td></tr><tr><td><code>&#39;json&#39;</code></td><td><a href="../index.html?preset=json">Open <code>?preset=json</code></a></td><td>Direct normalized <code>{ title, items: TimelineItem[] }</code> wrapper example.</td></tr></tbody></table></div>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./bidirectional-event-bus.html"><span class="pager-dir">← Previous</span><span class="pager-title">Bidirectional Event Bus</span></a><a class="pager-link next" href="./profiling-application-memory-webgl.html"><span class="pager-dir">Next →</span><span class="pager-title">Profiling Application Memory &amp; WebGL</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

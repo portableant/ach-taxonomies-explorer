@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bidirectional Event Bus — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="All zones synchronize through two custom window events defined in src/events.ts with strict loop prevention:" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html" aria-current="page">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Bidirectional Event Bus</h1>
+        
+        <p>All zones synchronize through two custom <code>window</code> events defined in <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/events.ts" target="_blank" rel="noreferrer">src/events.ts</a> with strict loop prevention:</p>
+<h3 id="chronomanifestselect"><code>chronomanifest:select</code><a class="heading-anchor" href="#chronomanifestselect" aria-label="Link to chronomanifest:select">#</a></h3>
+<p>Carries <code>{ item: TimelineItem, source: &#39;timeline&#39; | &#39;scrub&#39; | &#39;map&#39; | &#39;stage&#39; | &#39;av&#39; }</code>:</p>
+<ul><li><code>source !== &#39;map&#39;</code> → MapLibre executes <code>map.flyTo(...)</code> and opens the item popup.</li><li><code>source === &#39;map&#39;</code> → Sliding timeline smoothly centers on the selected card (<code>viewport.scrollTo({ behavior: &#39;smooth&#39; })</code>) without calling <code>map.flyTo</code> again.</li><li><code>source === &#39;scrub&#39;</code> → Updates the polymorphic media stage and map without re-triggering programmatic timeline scrolling.</li></ul>
+<div class="code-block"><div class="code-header"><span class="code-lang">ts</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy ts code snippet">Copy</button></div><pre tabindex="0"><code class="language-ts">import { emitChronoSelect, onChronoSelect } from &#39;./src&#39;;
+
+// Subscribe to selections from outside ChronoManifest
+const unsubscribe = onChronoSelect(({ item, source }) =&gt; {
+  console.log(&#39;Active record:&#39;, item.title, &#39;via&#39;, source);
+});
+
+// Programmatically select an item
+emitChronoSelect(myTimelineItem, &#39;stage&#39;);</code></pre></div>
+<h3 id="chronomanifestav-progress"><code>chronomanifest:av-progress</code><a class="heading-anchor" href="#chronomanifestav-progress" aria-label="Link to chronomanifest:av-progress">#</a></h3>
+<p>Emitted by <code>AvStagePane</code> on <code>&lt;audio&gt;</code>/<code>&lt;video&gt;</code> <code>timeupdate</code> with <code>{ itemId, currentTime, duration, progress }</code> (<code>0..1</code>), advancing the timeline playhead proportionally across the item&#39;s duration bar without interrupting media playback.</p>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./parsing-data-ingestion-adapters.html"><span class="pager-dir">← Previous</span><span class="pager-title">Parsing &amp; Data Ingestion Adapters</span></a><a class="pager-link next" href="./built-in-sample-presets.html"><span class="pager-dir">Next →</span><span class="pager-title">Built-in Sample Presets</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      <aside class="toc" aria-label="On this page"><div class="sidebar-label">On This Page</div><ul class="toc-list"><li class="toc-item depth-3"><a href="#chronomanifestselect">chronomanifest:select</a></li><li class="toc-item depth-3"><a href="#chronomanifestav-progress">chronomanifest:av-progress</a></li></ul></aside>
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

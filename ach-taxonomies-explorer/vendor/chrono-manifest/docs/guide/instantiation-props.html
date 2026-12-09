@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instantiation &amp; Props — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html" aria-current="page">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Instantiation &amp; Props (ChronoManifestProps)</h1>
+        
+        <p>Import <code>ChronoManifest</code> (or <code>App</code>) from <code>src/index.ts</code> and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (<strong>Ingest Data</strong> modal, sample presets, <strong>Manifest &amp; Provenance</strong> drawer, map controls, and timeline scrubbing) remain available regardless of how data is passed at startup.</p>
+<h3 id="props-reference">Props Reference<a class="heading-anchor" href="#props-reference" aria-label="Link to Props Reference">#</a></h3>
+<p>When installed from npm (<code>@micropasts/chrono-manifest</code>), <code>&lt;ChronoManifest /&gt;</code> ships with <strong>zero hardcoded demo datasets</strong> and starts with a minimal empty state (<code>EMPTY_DATASET</code>) ready to be driven by your <code>initialData</code> / <code>initialUrl</code> props or the interactive Ingestion Modal. The standalone demo (<code>npm run dev</code> / <code>npm run build:docs</code>) passes its curated showcase, Historic England, British Museum, and 21-entry Museum/PAS Atlas presets via props in <code>src/main.tsx</code>.</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Prop</th><th scope="col">Type</th><th scope="col">Default</th><th scope="col">Description</th></tr></thead><tbody><tr><td><code>initialData</code></td><td><code>InitialDataInput</code></td><td><code>EMPTY_DATASET</code></td><td>Initial dataset in any supported format: a ready <code>ChronoDataset</code>, <code>TimelineItem[]</code>, IIIF Presentation 2/3 Manifest object, Linked Art JSON-LD object/array, or raw CSV/JSON string. Normalized synchronously before first render.</td></tr><tr><td><code>initialUrl</code></td><td><code>string</code></td><td><code>undefined</code></td><td>Remote CORS-enabled URL (IIIF Manifest, Linked Art JSON-LD, CSV, or JSON) to fetch and ingest on mount. Displays a non-blocking loading banner while fetching.</td></tr><tr><td><code>formatHint</code></td><td><code>&#39;auto&#39; | &#39;iiif&#39; | &#39;linked-art&#39; | &#39;linked-places&#39; | &#39;csv&#39; | &#39;json&#39;</code></td><td><code>&#39;auto&#39;</code></td><td>Explicit format hint for <code>initialData</code> or <code>initialUrl</code>. Leave as <code>&#39;auto&#39;</code> for automatic detection.</td></tr><tr><td><code>title</code></td><td><code>string</code></td><td>Dataset title</td><td>Overrides the dataset title shown in the top header bar.</td></tr><tr><td><code>subtitle</code></td><td><code>string</code></td><td>Dataset subtitle</td><td>Overrides the dataset subtitle shown in the top header bar.</td></tr><tr><td><code>initialItemId</code></td><td><code>string</code></td><td>First item in dataset</td><td>ID of the <code>TimelineItem</code> to select and focus on startup.</td></tr><tr><td><code>initialFilter</code></td><td><code>MediaType | &#39;all&#39;</code></td><td><code>&#39;all&#39;</code></td><td>Initial media-type filter pill (<code>&#39;all&#39;</code>, <code>&#39;iiif&#39;</code>, <code>&#39;3d&#39;</code>, <code>&#39;av&#39;</code>, <code>&#39;map&#39;</code>, <code>&#39;linked-art&#39;</code>).</td></tr><tr><td><code>initialDrawerOpen</code></td><td><code>boolean</code></td><td><code>false</code></td><td>Opens the slide-over Manifest &amp; Provenance Summary Drawer on mount when <code>true</code>.</td></tr><tr><td><code>initialTheme</code></td><td><code>&#39;dark&#39; | &#39;light&#39;</code></td><td>Saved <code>localStorage</code> or <code>&#39;dark&#39;</code></td><td>Sets the initial Light/Dark color theme for ChronoManifest and all embedded viewers.</td></tr><tr><td><code>theme</code></td><td><code>&#39;dark&#39; | &#39;light&#39;</code></td><td><code>undefined</code></td><td>Optional controlled/reactive theme prop. Updating it immediately syncs ChronoManifest and all embedded viewers.</td></tr><tr><td><code>accent</code></td><td><code>ChronoAccent</code> (<code>&#39;indigo&#39; | &#39;emerald&#39; | &#39;amber&#39; | &#39;rose&#39; | &#39;sky&#39; | &#39;violet&#39; | &#39;teal&#39; | &#39;slate&#39;</code> or any CSS color)</td><td><code>&#39;indigo&#39;</code></td><td>Re-themes primary buttons, playhead, focus rings, popups, and the MapLibre trajectory line via scoped Tailwind v4 <code>--color-indigo-*</code> &amp; <code>--chrono-accent-*</code> CSS variables.</td></tr><tr><td><code>themeTokens</code></td><td><code>ChronoThemeTokens</code></td><td><code>undefined</code></td><td>Fine-grained design tokens (<code>accent</code>, <code>accentStrong</code>, <code>accentSoft</code>, <code>fontSans</code>, <code>fontMono</code>, <code>surfaceBg</code>, <code>panelBg</code>, <code>borderColor</code>, <code>radius</code>, <code>cssVars</code>).</td></tr><tr><td><code>customCss</code></td><td><code>string</code></td><td><code>undefined</code></td><td>Scoped CSS string injected inside <code>.chrono-manifest-root</code> (or the ShadowRoot when using <code>&lt;chrono-manifest&gt;</code>).</td></tr><tr><td><code>presets</code></td><td><code>ChronoPresetOption[]</code></td><td><code>[]</code></td><td>Optional custom preset cards shown in a <strong>Presets</strong> tab inside the Ingestion Modal (omitted when empty).</td></tr><tr><td><code>pasteSamples</code></td><td><code>Array&lt;{ label: string; content: string }&gt;</code></td><td><code>[]</code></td><td>Optional quick-fill sample buttons shown in the <strong>Paste Set</strong> tab of the Ingestion Modal.</td></tr><tr><td><code>sampleUrls</code></td><td><code>Array&lt;{ label: string; url: string }&gt;</code></td><td><code>[]</code></td><td>Optional quick-test URL shortcuts shown in the <strong>Fetch URL</strong> tab of the Ingestion Modal.</td></tr><tr><td><code>logo</code></td><td><code>ChronoLogoConfig | null</code></td><td><code>null</code></td><td>Optional brand logo <code>{ src, alt, href, width, height }</code> displayed inside the 3D GLB viewer TopBar.</td></tr><tr><td><code>fullViewport</code></td><td><code>boolean</code></td><td><code>true</code></td><td>Uses <code>h-dvh w-screen</code> when <code>true</code>. Set <code>false</code> to fill a sized parent container (<code>h-full w-full min-h-[540px]</code>) when embedding inside a host page.</td></tr><tr><td><code>syncDocumentTheme</code></td><td><code>boolean</code></td><td><code>false</code></td><td>When <code>true</code>, also toggles <code>.dark</code> on <code>document.documentElement</code>. Defaults to <code>false</code> so embedded instances never alter the host page&#39;s theme.</td></tr><tr><td><code>showIngest</code></td><td><code>boolean</code></td><td><code>true</code></td><td>Shows or hides the <strong>Ingest Data</strong> button, empty-state ingest CTA, and modal. Set <code>false</code> for read-only / curated embeds.</td></tr><tr><td><code>disableIngest</code></td><td><code>boolean</code></td><td><code>false</code></td><td>Convenience opt-out prop that disables all <strong>Ingest Data</strong> UI (overrides <code>showIngest</code>, useful as <code>&lt;ChronoManifest initialData={data} disableIngest /&gt;</code>).</td></tr><tr><td><code>showExport</code></td><td><code>boolean</code></td><td><code>true</code></td><td>Shows or hides the <strong>Export JSON</strong> button in the top header bar.</td></tr><tr><td><code>showThemeToggle</code></td><td><code>boolean</code></td><td><code>true</code></td><td>Shows or hides the Light/Dark theme toggle button in the top header bar.</td></tr><tr><td><code>className</code> / <code>style</code></td><td><code>string</code> / <code>React.CSSProperties</code></td><td><code>undefined</code></td><td>Custom styling applied to the outer <code>.chrono-manifest-root</code> container.</td></tr><tr><td><code>onSelectItem</code></td><td><code>(item: TimelineItem, source: SelectSource) =&gt; void</code></td><td><code>undefined</code></td><td>Fired whenever an item is selected from <code>&#39;timeline&#39;</code>, <code>&#39;scrub&#39;</code>, <code>&#39;map&#39;</code>, <code>&#39;stage&#39;</code>, or <code>&#39;av&#39;</code>.</td></tr><tr><td><code>onDatasetChange</code></td><td><code>(dataset: ChronoDataset) =&gt; void</code></td><td><code>undefined</code></td><td>Fired whenever a dataset is loaded via props or the interactive Ingestion Modal.</td></tr><tr><td><code>onThemeChange</code></td><td><code>(theme: AppTheme) =&gt; void</code></td><td><code>undefined</code></td><td>Fired whenever the user toggles between <code>&#39;dark&#39;</code> and <code>&#39;light&#39;</code> theme (useful for syncing <code>?theme=</code> deep links).</td></tr><tr><td><code>onError</code></td><td><code>(error: Error) =&gt; void</code></td><td><code>undefined</code></td><td>Fired if <code>initialData</code> parsing or <code>initialUrl</code> fetching fails (also shown as a dismissible banner).</td></tr></tbody></table></div>
+<h3 id="react-usage-examples">React Usage Examples<a class="heading-anchor" href="#react-usage-examples" aria-label="Link to React Usage Examples">#</a></h3>
+<h4 id="1-passing-pre-loaded-data-any-supported-format">1. Passing Pre-Loaded Data (Any Supported Format)<a class="heading-anchor" href="#1-passing-pre-loaded-data-any-supported-format" aria-label="Link to 1. Passing Pre-Loaded Data (Any Supported Format)">#</a></h4>
+<div class="code-block"><div class="code-header"><span class="code-lang">tsx</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy tsx code snippet">Copy</button></div><pre tabindex="0"><code class="language-tsx">import { ChronoManifest } from &#39;@micropasts/chrono-manifest&#39;;
+import &#39;@micropasts/chrono-manifest/style.css&#39;;
+
+export function ArchiveApp({ myData }: { myData: unknown }) {
+  return (
+    &lt;ChronoManifest
+      initialData={myData} // ChronoDataset | TimelineItem[] | IIIF Manifest | Linked Art JSON-LD | CSV string
+      title=&quot;Mediterranean Survey Archive&quot;
+      subtitle=&quot;1858 – 1946 Synchronized Dossier&quot;
+      initialItemId=&quot;item-cairo-3d-coffin&quot;
+      initialTheme=&quot;dark&quot;
+      onSelectItem={(item, source) =&gt; {
+        console.log(`Selected ${item.id} from ${source}`);
+      }}
+      onDatasetChange={(dataset) =&gt; {
+        console.log(`Loaded ${dataset.items.length} records`);
+      }}
+      onError={(err) =&gt; console.error(&#39;Ingestion failed:&#39;, err)}
+    /&gt;
+  );
+}</code></pre></div>
+<h4 id="2-bootstrapping-from-a-remote-url">2. Bootstrapping from a Remote URL<a class="heading-anchor" href="#2-bootstrapping-from-a-remote-url" aria-label="Link to 2. Bootstrapping from a Remote URL">#</a></h4>
+<div class="code-block"><div class="code-header"><span class="code-lang">tsx</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy tsx code snippet">Copy</button></div><pre tabindex="0"><code class="language-tsx">import { ChronoManifest } from &#39;@micropasts/chrono-manifest&#39;;
+import &#39;@micropasts/chrono-manifest/style.css&#39;;
+
+export function RemoteManifestApp() {
+  return (
+    &lt;ChronoManifest
+      initialUrl=&quot;https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/manifest.json&quot;
+      formatHint=&quot;iiif&quot;
+      initialTheme=&quot;light&quot;
+    /&gt;
+  );
+}</code></pre></div>
+<h4 id="3-read-only-curated-mode-disabling-ingest-data">3. Read-Only / Curated Mode (Disabling Ingest Data)<a class="heading-anchor" href="#3-read-only-curated-mode-disabling-ingest-data" aria-label="Link to 3. Read-Only / Curated Mode (Disabling Ingest Data)">#</a></h4>
+<p>When publishing a curated museum exhibition, research dossier, or embedded timeline via npm, pass <code>disableIngest</code> (or <code>showIngest={false}</code>) to remove the <strong>Ingest Data</strong> header button, empty-state ingest CTA, and ingestion modal completely:</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">tsx</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy tsx code snippet">Copy</button></div><pre tabindex="0"><code class="language-tsx">import { ChronoManifest } from &#39;@micropasts/chrono-manifest&#39;;
+import &#39;@micropasts/chrono-manifest/style.css&#39;;
+
+export function CuratedExhibition({ dataUrl }: { dataUrl: string }) {
+  return (
+    &lt;ChronoManifest
+      initialUrl={dataUrl}
+      disableIngest
+      showExport={false}
+      fullViewport={false}
+    /&gt;
+  );
+}</code></pre></div>
+<h4 id="4-customizing-theme-accent-colors-css-tokens">4. Customizing Theme, Accent Colors &amp; CSS Tokens<a class="heading-anchor" href="#4-customizing-theme-accent-colors-css-tokens" aria-label="Link to 4. Customizing Theme, Accent Colors &amp; CSS Tokens">#</a></h4>
+<p>Pass <code>accent</code> (any of the 8 built-in WCAG-tested presets or any brand hex/CSS color), <code>themeTokens</code>, <code>customCss</code>, or override <code>--chrono-*</code> CSS custom properties directly on <code>.chrono-manifest-root</code> (or <code>&lt;chrono-manifest&gt;</code>):</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">tsx</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy tsx code snippet">Copy</button></div><pre tabindex="0"><code class="language-tsx">import { ChronoManifest } from &#39;@micropasts/chrono-manifest&#39;;
+import &#39;@micropasts/chrono-manifest/style.css&#39;;
+
+export function BrandedExhibition({ dataUrl }: { dataUrl: string }) {
+  return (
+    &lt;ChronoManifest
+      initialUrl={dataUrl}
+      theme=&quot;light&quot;
+      accent=&quot;#8b1e3f&quot; // Or &#39;emerald&#39; | &#39;amber&#39; | &#39;rose&#39; | &#39;sky&#39; | &#39;violet&#39; | &#39;teal&#39; | &#39;slate&#39;
+      themeTokens={{
+        fontSans: &#39;&quot;Source Sans 3&quot;, system-ui, sans-serif&#39;,
+        fontMono: &#39;&quot;JetBrains Mono&quot;, monospace&#39;,
+        radius: &#39;0.5rem&#39;,
+      }}
+      customCss=&quot;.chrono-manifest-root header { border-bottom-width: 2px; }&quot;
+      disableIngest
+      fullViewport={false}
+    /&gt;
+  );
+}</code></pre></div>
+<h4 id="5-shadow-dom-web-component-micropastschrono-manifestweb-component">5. Shadow DOM Web Component (<code>@micropasts/chrono-manifest/web-component</code>)<a class="heading-anchor" href="#5-shadow-dom-web-component-micropastschrono-manifestweb-component" aria-label="Link to 5. Shadow DOM Web Component (@micropasts/chrono-manifest/web-component)">#</a></h4>
+<p>For CMS embeds, legacy pages, or host sites with aggressive global CSS, import the self-contained Shadow DOM custom element. It encapsulates the single-layer stylesheet inside an open ShadowRoot (no separate CSS import needed), hoists Tailwind v4 <code>@property</code> declarations once into <code>document.head</code>, and emits composed CustomEvents (<code>chrono-select</code>, <code>chrono-dataset-change</code>, <code>chrono-theme-change</code>, <code>chrono-error</code>):</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">html</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy html code snippet">Copy</button></div><pre tabindex="0"><code class="language-html">&lt;script type=&quot;module&quot;&gt;
+  import &#39;@micropasts/chrono-manifest/web-component&#39;;
+
+  const el = document.querySelector(&#39;chrono-manifest&#39;);
+  el.styles = &#39;.chrono-manifest-root { letter-spacing: 0.01em; }&#39;;
+  el.addEventListener(&#39;chrono-select&#39;, (e) =&gt; {
+    console.log(&#39;Selected item:&#39;, e.detail.item.title);
+  });
+&lt;/script&gt;
+
+&lt;chrono-manifest
+  style=&quot;height: 680px;&quot;
+  initial-url=&quot;https://micropasts.github.io/chrono-manifest/examples/historic-england-heritage.chronomanifest.json&quot;
+  theme=&quot;light&quot;
+  accent=&quot;emerald&quot;
+  font-sans=&quot;&#39;Georgia&#39;, serif&quot;
+  disable-ingest
+&gt;&lt;/chrono-manifest&gt;</code></pre></div>
+<h4 id="6-deep-linking-standalone-self-hosted-setup-url-query-parameters-global-config">6. Deep Linking &amp; Standalone / Self-Hosted Setup (URL Query Parameters &amp; Global Config)<a class="heading-anchor" href="#6-deep-linking-standalone-self-hosted-setup-url-query-parameters-global-config" aria-label="Link to 6. Deep Linking &amp; Standalone / Self-Hosted Setup (URL Query Parameters &amp; Global Config)">#</a></h4>
+<p>When hosted statically (for example on GitHub Pages via <code>docs/</code>), <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/main.tsx" target="_blank" rel="noreferrer">src/main.tsx</a> and <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/demo/deepLink.ts" target="_blank" rel="noreferrer">src/demo/deepLink.ts</a> read URL query parameters (or hash parameters such as <code>#preset=british-museum&amp;item=bm-03-rosetta-stone-iiif&amp;theme=light</code>) and <code>window.__CHRONOMANIFEST_CONFIG__</code>, forward them as <code>ChronoManifestProps</code>, and keep the browser URL live-synced via <code>history.replaceState</code> as users switch presets, select records, or toggle Light/Dark mode. A one-click <strong>Share</strong> button in the header copies the active deep link (including <code>?theme=light|dark</code>) straight to the clipboard.</p>
+<ul><li><strong>Query parameters:</strong><ul><li><code>?preset=&lt;slug&gt;</code> (or <code>?timeline=&lt;slug&gt;</code>) → loads a built-in example timeline as <code>initialData</code> (accepts kebab-case, camelCase, or short aliases: <code>historic-england</code> / <code>he</code>, <code>british-museum</code> / <code>bm</code>, <code>museum-atlas</code> / <code>pas</code>, <code>early-monasteries</code> / <code>linked-places</code> / <code>lp</code>, <code>showcase</code>, <code>iiif</code>, <code>iiif-wkt</code>, <code>linked-art</code>, <code>csv</code>, <code>json</code>)</li><li><code>?manifest=&lt;url&gt;</code> (or <code>?url=&lt;url&gt;</code> or <code>?data=&lt;url&gt;</code>) → <code>initialUrl</code> (loads any remote JSON, GeoJSON, IIIF Manifest, Linked Art JSON-LD, Linked Places GeoJSON, or CSV)</li><li><code>?item=&lt;id&gt;</code> → <code>initialItemId</code> (jumps straight to a specific record on load)</li><li><code>?format=iiif|linked-art|linked-places|csv|json</code> → <code>formatHint</code></li><li><code>?title=...</code> / <code>?subtitle=...</code> → <code>title</code> / <code>subtitle</code></li><li><code>?filter=all|iiif|3d|av|map|linked-art</code> → <code>initialFilter</code></li><li><code>?drawer=1|true</code> → opens the Manifest &amp; Provenance drawer on startup (<code>initialDrawerOpen: true</code>)</li><li><code>?theme=light|dark</code> → <code>initialTheme</code></li><li><code>?accent=&lt;preset-or-color&gt;</code> → <code>accent</code> (e.g. <code>?accent=emerald</code> or <code>?accent=%238b1e3f</code>)</li><li><code>?ingest=0|false</code> or <code>?disableIngest=1|true</code> → disables the <strong>Ingest Data</strong> button and modal (<code>showIngest: false</code> / <code>disableIngest: true</code>)</li><li><code>?export=0|false</code> → hides the <strong>Export JSON</strong> button (<code>showExport: false</code>)</li><li><code>?themeToggle=0|false</code> → hides the Light/Dark theme toggle (<code>showThemeToggle: false</code>)</li><li><code>?tour=0|1</code> → suppresses or forces the interactive Driver.js walkthrough tour (suppressed automatically on deep-linked URLs unless <code>?tour=1</code>)</li></ul></li></ul>
+<p><strong>Example deep links:</strong></p>
+<ul><li><a href="../index.html?preset=historic-england">Historic England Timeline (1882–2026)</a></li><li><a href="../index.html?preset=historic-england&amp;item=he-04-raf-stonehenge-aerial-iiif">Historic England — 1945 RAF Stonehenge Aerial IIIF</a></li><li><a href="../index.html?preset=british-museum&amp;ingest=0">British Museum Timeline (1753–2017, read-only)</a></li><li><a href="../index.html?preset=british-museum&amp;item=bm-03-rosetta-stone-iiif">British Museum — Rosetta Stone IIIF</a></li><li><a href="../index.html?preset=museum-atlas">Museum 3D, IIIF, MicroPasts &amp; PAS Atlas</a></li><li><a href="../index.html?preset=early-monasteries">Early Monasteries — Peripleo Linked Places GeoJSON (350–855 CE)</a></li></ul>
+<ul><li><strong>Global config before script execution (lock down your own hosted deployment in <code>index.html</code>):</strong></li></ul>
+<div class="code-block"><div class="code-header"><span class="code-lang">html</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy html code snippet">Copy</button></div><pre tabindex="0"><code class="language-html">  &lt;script&gt;
+    window.__CHRONOMANIFEST_CONFIG__ = {
+      initialUrl: &#39;./examples/british-museum-history.chronomanifest.json&#39;,
+      title: &#39;The British Museum — Curated Timeline&#39;,
+      initialTheme: &#39;dark&#39;,
+      disableIngest: true,
+      showExport: false,
+    };
+  &lt;/script&gt;</code></pre></div>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./installation-quick-start.html"><span class="pager-dir">← Previous</span><span class="pager-title">Installation &amp; Quick Start</span></a><a class="pager-link next" href="./building-a-multi-modal-timeline.html"><span class="pager-dir">Next →</span><span class="pager-title">Building a Multi-Modal Timeline</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      <aside class="toc" aria-label="On this page"><div class="sidebar-label">On This Page</div><ul class="toc-list"><li class="toc-item depth-3"><a href="#props-reference">Props Reference</a></li><li class="toc-item depth-3"><a href="#react-usage-examples">React Usage Examples</a></li><li class="toc-item depth-4"><a href="#1-passing-pre-loaded-data-any-supported-format">1. Passing Pre-Loaded Data (Any Supported Format)</a></li><li class="toc-item depth-4"><a href="#2-bootstrapping-from-a-remote-url">2. Bootstrapping from a Remote URL</a></li><li class="toc-item depth-4"><a href="#3-read-only-curated-mode-disabling-ingest-data">3. Read-Only / Curated Mode (Disabling Ingest Data)</a></li><li class="toc-item depth-4"><a href="#4-customizing-theme-accent-colors-css-tokens">4. Customizing Theme, Accent Colors &amp; CSS Tokens</a></li><li class="toc-item depth-4"><a href="#5-shadow-dom-web-component-micropastschrono-manifestweb-component">5. Shadow DOM Web Component (@micropasts/chrono-manifest/web-component)</a></li><li class="toc-item depth-4"><a href="#6-deep-linking-standalone-self-hosted-setup-url-query-parameters-global-config">6. Deep Linking &amp; Standalone / Self-Hosted Setup (URL Query Parameters &amp; Global Config)</a></li></ul></aside>
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

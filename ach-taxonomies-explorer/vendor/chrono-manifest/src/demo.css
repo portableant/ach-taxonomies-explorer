@@ -1,0 +1,164 @@
+/* Standalone page shell styling used only by the dev server and GitHub Pages demo (not included in the npm library CSS). */
+html,
+body,
+#root {
+  height: 100%;
+  height: 100dvh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html.dark,
+html.dark body,
+html.dark #root {
+  background-color: #020617;
+  color: #f1f5f9;
+}
+
+/* Driver.js demo tour popover theming (Light + Dark mode aligned with ChronoManifest) */
+.driver-popover.chrono-driver-popover {
+  max-width: 360px;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #0f172a;
+  padding: 16px 18px;
+  box-shadow: 0 20px 48px rgba(15, 23, 42, 0.22);
+  font-family: inherit;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #0f172a;
+  padding-right: 22px;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-description {
+  margin-top: 6px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #475569;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-progress-text {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-footer {
+  margin-top: 14px;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-navigation-btns {
+  gap: 6px;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-prev-btn,
+.driver-popover.chrono-driver-popover .driver-popover-next-btn {
+  border-radius: 8px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  text-shadow: none;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-prev-btn {
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #334155;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-prev-btn:hover {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-next-btn {
+  border: 1px solid #4f46e5;
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-next-btn:hover {
+  background-color: #4338ca;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-close-btn {
+  color: #64748b;
+  top: 10px;
+  right: 10px;
+}
+
+.driver-popover.chrono-driver-popover .driver-popover-close-btn:hover {
+  color: #0f172a;
+}
+
+/* Dark theme overrides */
+html.dark .driver-popover.chrono-driver-popover {
+  border-color: #334155;
+  background-color: #0f172a;
+  color: #f8fafc;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-title {
+  color: #f8fafc;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-description {
+  color: #cbd5e1;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-progress-text {
+  color: #94a3b8;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-prev-btn {
+  border-color: #334155;
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-prev-btn:hover {
+  background-color: #334155;
+  color: #ffffff;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-next-btn {
+  border-color: #6366f1;
+  background-color: #6366f1;
+  color: #ffffff;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-next-btn:hover {
+  background-color: #4f46e5;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-close-btn {
+  color: #94a3b8;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-close-btn:hover {
+  color: #ffffff;
+}
+
+html.dark .driver-popover.chrono-driver-popover .driver-popover-arrow-side-left {
+  border-left-color: #0f172a;
+}
+html.dark .driver-popover.chrono-driver-popover .driver-popover-arrow-side-right {
+  border-right-color: #0f172a;
+}
+html.dark .driver-popover.chrono-driver-popover .driver-popover-arrow-side-top {
+  border-top-color: #0f172a;
+}
+html.dark .driver-popover.chrono-driver-popover .driver-popover-arrow-side-bottom {
+  border-bottom-color: #0f172a;
+}

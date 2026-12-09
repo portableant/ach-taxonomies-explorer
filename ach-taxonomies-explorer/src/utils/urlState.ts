@@ -16,6 +16,7 @@ const VALID_VIEWS = new Set<AppView>([
   'cascade',
   'explorer',
   'graph',
+  'timeline',
   'lod',
   'pathway',
   'evidence',

@@ -1,0 +1,106 @@
+{
+  "name": "@micropasts/chrono-manifest",
+  "version": "1.0.3",
+  "type": "module",
+  "description": "Synchronized multi-modal spatio-temporal archival viewer combining MapLibre GL JS, sliding timeline, @micropasts/iiif-viewer, @micropasts/glb-model-viewer, @micropasts/linked-art-viewer, @micropasts/provenance-timeline, AV players, and multi-source heritage data ingestion.",
+  "author": "Daniel Pett",
+  "license": "MPL-2.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MicroPasts/chrono-manifest.git"
+  },
+  "homepage": "https://micropasts.github.io/chrono-manifest/",
+  "bugs": {
+    "url": "https://github.com/MicroPasts/chrono-manifest/issues"
+  },
+  "keywords": [
+    "iiif",
+    "maplibre",
+    "linked-art",
+    "cidoc-crm",
+    "3d",
+    "glb",
+    "timeline",
+    "provenance",
+    "archaeology",
+    "cultural-heritage",
+    "micropasts",
+    "portable-antiquities"
+  ],
+  "main": "./dist/chrono-manifest.js",
+  "module": "./dist/chrono-manifest.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/chrono-manifest.js"
+    },
+    "./style.css": "./dist/chrono-manifest.css",
+    "./web-component": {
+      "types": "./dist/web-component.d.ts",
+      "import": "./dist/web-component.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "browserslist": [
+    "last 2 versions",
+    "not dead"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:lib",
+    "build:lib": "tsc -p tsconfig.build.json && vite build --config vite.lib.config.ts && vite build --config vite.web-component.config.ts",
+    "docs:sync": "node scripts/build-docs-pages.mjs",
+    "build:docs": "tsc && vite build --base=./ --outDir docs --emptyOutDir && node scripts/build-docs-pages.mjs && touch docs/.nojekyll",
+    "preview": "vite preview",
+    "preview:docs": "vite preview --outDir docs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "profile:memory": "node scripts/profile-memory-webgl.mjs",
+    "prepublishOnly": "npm test && npm run build:lib"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "dependencies": {
+    "@micropasts/glb-model-viewer": "^1.0.35",
+    "@micropasts/iiif-viewer": "^1.0.24",
+    "@micropasts/linked-art-viewer": "^1.0.9",
+    "@micropasts/provenance-timeline": "^1.0.3",
+    "lucide-react": "^0.511.0",
+    "maplibre-gl": "^5.0.0 || ^6.7.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/vite": "^4.1.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "axe-core": "^4.14.1",
+    "driver.js": "^1.14.0",
+    "jsdom": "^26.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^5.1.2"
+  }
+}

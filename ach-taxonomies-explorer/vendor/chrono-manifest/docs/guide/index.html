@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChronoManifest (@micropasts/chrono-manifest) — Documentation</title>
+    <meta name="description" content="A synchronized, multi-modal spatio-temporal archival viewer built with React, TypeScript, Tailwind CSS v4, MapLibre GL JS (OpenFreeMap API-key-free vector tiles), and the MicroPasts cultural heritage viewer ecosystem (@micropasts/iiif-viewer, @micropasts/glb-model-viewer, @micropasts/linked-art-viewer, and @micropasts/provenance-timeline)." />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html" aria-current="page">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">Documentation</div>
+        <h1>ChronoManifest (@micropasts/chrono-manifest)</h1>
+        <div class="section-cards" aria-label="Documentation sections"><a class="section-card" href="./architecture.html"><span class="section-card-title">Architecture</span><span class="section-card-desc">ChronoManifest separates pure data-ingestion adapters, a loop-safe bidirectional event bus, and synchronized React/Web-Component viewer panes so heterogeneous cultural heritage for</span></a><a class="section-card" href="./installation-quick-start.html"><span class="section-card-title">Installation &amp; Quick Start</span><span class="section-card-desc">Import the component and its bundled stylesheet:</span></a><a class="section-card" href="./instantiation-props.html"><span class="section-card-title">Instantiation &amp; Props</span><span class="section-card-desc">Import ChronoManifest (or App) from src/index.ts and pass any supported dataset, remote URL, theme, filter, or lifecycle callback via props. All interactive UI tools (Ingest Data m</span></a><a class="section-card" href="./building-a-multi-modal-timeline.html"><span class="section-card-title">Building a Multi-Modal Timeline</span><span class="section-card-desc">You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o</span></a><a class="section-card" href="./normalized-data-schema.html"><span class="section-card-title">Normalized Data Schema</span><span class="section-card-desc">All adapters normalize incoming records into the canonical TypeScript types defined in src/types.ts:</span></a><a class="section-card" href="./parsing-data-ingestion-adapters.html"><span class="section-card-title">Parsing &amp; Data Ingestion Adapters</span><span class="section-card-desc">ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through &lt;ChronoManifest initialData={...} /&gt;, via the UI Ingest Dat</span></a><a class="section-card" href="./bidirectional-event-bus.html"><span class="section-card-title">Bidirectional Event Bus</span><span class="section-card-desc">All zones synchronize through two custom window events defined in src/events.ts with strict loop prevention:</span></a><a class="section-card" href="./built-in-sample-presets.html"><span class="section-card-title">Built-in Sample Presets</span><span class="section-card-desc">Available in the Ingest Data → Sample Presets modal or programmatically via loadPresetDataset(key) from src/data/presets.ts:</span></a><a class="section-card" href="./profiling-application-memory-webgl.html"><span class="section-card-title">Profiling Application Memory &amp; WebGL</span><span class="section-card-desc">ChronoManifest includes an automated Chromium + Chrome DevTools Protocol (CDP) profiler at scripts/profile-memory-webgl.mjs that instruments both application memory (retained JS he</span></a><a class="section-card" href="./deploying-to-github-pages.html"><span class="section-card-title">Deploying to GitHub Pages</span><span class="section-card-desc">1. Build the static bundle and synced documentation pages into docs/:
+   ``bash
+   npm run build:docs
+   `
+   This outputs the interactive example at docs/index.html (with relative</span></a></div>
+        <p>A synchronized, multi-modal spatio-temporal archival viewer built with React, TypeScript, Tailwind CSS v4, MapLibre GL JS (OpenFreeMap API-key-free vector tiles), and the MicroPasts cultural heritage viewer ecosystem (<code>@micropasts/iiif-viewer</code>, <code>@micropasts/glb-model-viewer</code>, <code>@micropasts/linked-art-viewer</code>, and <code>@micropasts/provenance-timeline</code>).</p>
+<p>ChronoManifest ingests heterogeneous cultural heritage datasets—<strong>IIIF Presentation 2.0/3.0 Manifests</strong> (including GeoJSON &amp; WKT <code>navPlace</code>), <strong>Linked Art JSON-LD (CIDOC-CRM)</strong>, <strong>CSV tabular registries</strong>, and <strong>Normalized JSON</strong>—into a unified <code>TimelineItem</code> schema and synchronizes every view via a loop-safe custom event bus.</p>
+<figure class="doc-figure"><img src="../images/chrono-manifest-demo.png" alt="ChronoManifest synchronized multi-modal archival viewer showing a Linked Art CIDOC-CRM graph, MapLibre GL JS spatial stage, and BCE–CE sliding timeline" loading="lazy" /><figcaption>ChronoManifest synchronized multi-modal archival viewer showing a Linked Art CIDOC-CRM graph, MapLibre GL JS spatial stage, and BCE–CE sliding timeline</figcaption></figure>
+<h2 id="features">Features<a class="heading-anchor" href="#features" aria-label="Link to Features">#</a></h2>
+<ul><li><strong>Three Synchronized Workspace Zones:</strong><ul><li><strong>Top Header Bar:</strong> Application title, active dataset subtitle, live modality badge (<code>IIIF</code> | <code>3D</code> | <code>AV</code> | <code>CSV</code> | <code>LINKED-ART</code>), Light/Dark theme toggle, Dataset Ingestion Modal trigger, and slide-over Manifest &amp; Provenance Summary Drawer toggle.</li><li><strong>Polymorphic Media Stage (Left/Center):</strong> Dynamically mounts or switches renderers based on <code>item.media.type</code>:<ul><li><code>iiif</code> → <strong><code>@micropasts/iiif-viewer</code></strong> with deep-zoom OpenSeadragon tiles, canvas URI + <code>#xywh=</code> spatial target navigation, and live manifest metadata extraction.</li><li><code>3d</code> → <strong><code>@micropasts/glb-model-viewer</code></strong> Shadow-DOM web component with camera presets (<code>Top</code>, <code>Isometric</code>, <code>Detail</code>), wireframe &amp; lighting toggles, scale calibration, desktop rail controls, and paradata.</li><li><code>linked-art</code> → <strong><code>@micropasts/linked-art-viewer</code></strong> (interactive D3 CIDOC-CRM network graph, collapsible tree, raw JSON, RDF N-Quads) paired with <strong><code>@micropasts/provenance-timeline</code></strong> (chain-of-custody timeline &amp; provenance gap detection) and a structured summary card.</li><li><code>av</code> → HTML5 <code>&lt;video&gt;</code> / <code>&lt;audio&gt;</code> player with WebVTT <code>&lt;track&gt;</code> captions, <code>#t=start,end</code> fragment seeking, interactive transcript cues, and proportional timeline playhead synchronization.</li><li><code>map</code> / CSV → Structured archival metadata card with coordinates, polygon footprint readout, rights, and attribute table.</li></ul></li><li><strong>Spatial Map Stage (Right):</strong> MapLibre GL JS powered by API-key-free <strong>OpenFreeMap</strong> vector basemaps (<code>Dark</code>, <code>Positron</code>, <code>Liberty</code>), 2.5D pitch toggle (<code>55°</code> vs <code>0°</code>), full-stage fullscreen toggle, fit-trajectory control, chronological <code>LineString</code> trajectory, clickable <code>Polygon</code> footprints, custom color-coded DOM markers, and adaptive light/dark popups.</li><li><strong>Bottom Sliding Timeline:</strong> Prev / Auto-Play Guided Tour / Next transport controls, media-type filter pills with live counts, zoom scale controls (<code>50%</code>–<code>400%</code>), fixed center indigo playhead needle, dynamic decade/year ruler ticks, <code>start</code>–<code>end</code> duration bars (with AV progress overlay), and staggered event cards with pointer drag-to-scroll inertia physics.</li></ul></li><li><strong>Synchronized Light &amp; Dark Theme:</strong> Class-based Tailwind CSS v4 theming (<code>localStorage</code> persisted) that propagates automatically to MapLibre basemaps, popups, <code>@micropasts/iiif-viewer</code>, <code>@micropasts/glb-model-viewer</code>, <code>@micropasts/linked-art-viewer</code>, and <code>@micropasts/provenance-timeline</code>.</li><li><strong>Provenance Drawer for All Linked Art Records:</strong> Even when a Linked Art record routes its primary stage to <code>3d</code>, <code>iiif</code>, or <code>av</code>, the slide-over Provenance Drawer embeds its <code>@micropasts/provenance-timeline</code> chain of custody and a one-click <code>@micropasts/linked-art-viewer</code> graph modal.</li></ul>
+<hr />
+        <nav class="pager" aria-label="Pagination"><a class="pager-link next" href="./architecture.html"><span class="pager-dir">Next →</span><span class="pager-title">Architecture</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      <aside class="toc" aria-label="On this page"><div class="sidebar-label">On This Page</div><ul class="toc-list"><li class="toc-item depth-2"><a href="#features">Features</a></li></ul></aside>
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

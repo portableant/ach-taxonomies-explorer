@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Architecture — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="ChronoManifest separates pure data-ingestion adapters, a loop-safe bidirectional event bus, and synchronized React/Web-Component viewer panes so heterogeneous cultural heritage for" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html" aria-current="page">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Architecture</h1>
+        
+        <p>ChronoManifest separates pure data-ingestion adapters, a loop-safe bidirectional event bus, and synchronized React/Web-Component viewer panes so heterogeneous cultural heritage formats stay in lockstep across space, time, and modality:</p>
+<div class="mermaid-wrap"><pre class="mermaid">flowchart TB
+  subgraph Sources[&quot;Cultural Heritage Data Sources&quot;]
+    S1[&quot;IIIF Presentation 2/3 (GeoJSON &amp; WKT navPlace)&quot;]
+    S2[&quot;Linked Art JSON-LD (CIDOC-CRM)&quot;]
+    S3[&quot;CSV Tabular Registries&quot;]
+    S4[&quot;Normalized JSON &amp; Single Items&quot;]
+  end
+
+  subgraph Ingestion[&quot;Adapters &amp; Normalization (src/adapters)&quot;]
+    ING[&quot;ingestPayload() / ingestFromUrl() / resolveInitialDataset()&quot;]
+    DS[&quot;Normalized ChronoDataset (TimelineItem[])&quot;]
+    EXP[&quot;Export JSON (serializeTimelineJSON / downloadTimelineJSON)&quot;]
+  end
+
+  subgraph Bus[&quot;Synchronization &amp; Accessibility Core&quot;]
+    EV[&quot;Window Event Bus (chronomanifest:select &amp; chronomanifest:av-progress)&quot;]
+    TH[&quot;Scoped Theme State (Light / Dark) &amp; A11y (Tooltip, useFocusTrap, Live Regions)&quot;]
+  end
+
+  subgraph UI[&quot;ChronoManifest Workspace Zones&quot;]
+    HDR[&quot;Top Header Bar (Theme, Ingest Modal, Export JSON, Provenance Toggle)&quot;]
+    subgraph Stage[&quot;Polymorphic Media Stage&quot;]
+      V1[&quot;@micropasts/iiif-viewer (Deep-Zoom &amp; #xywh)&quot;]
+      V2[&quot;@micropasts/glb-model-viewer (Shadow-DOM 3D GLB)&quot;]
+      V3[&quot;@micropasts/linked-art-viewer &amp; @micropasts/provenance-timeline&quot;]
+      V4[&quot;HTML5 Audio / Video + WebVTT Captions&quot;]
+      V5[&quot;Structured Archival Metadata Card&quot;]
+    end
+    MAP[&quot;Spatial Map Stage (MapLibre GL JS + OpenFreeMap 2.5D, Footprints &amp; Markers)&quot;]
+    TL[&quot;Sliding Chronological Timeline (BCE-CE Ruler, Duration Bars, Filters &amp; Scrub)&quot;]
+    DRW[&quot;Slide-Over Manifest &amp; Provenance Drawer (Rights, WKT navPlace, Custody Timeline)&quot;]
+  end
+
+  S1 --&gt; ING
+  S2 --&gt; ING
+  S3 --&gt; ING
+  S4 --&gt; ING
+  ING --&gt; DS
+  DS --&gt; EXP
+  DS --&gt; UI
+
+  Stage &lt;--&gt; EV
+  MAP &lt;--&gt; EV
+  TL &lt;--&gt; EV
+  HDR --&gt; DRW
+  TH -.-&gt; Stage
+  TH -.-&gt; MAP
+  TH -.-&gt; DRW</pre></div>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./index.html"><span class="pager-dir">← Previous</span><span class="pager-title">Overview &amp; Features</span></a><a class="pager-link next" href="./installation-quick-start.html"><span class="pager-dir">Next →</span><span class="pager-title">Installation &amp; Quick Start</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      
+    </div>
+
+    <script src="./docs.js"></script>
+    <script type="module">
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+      const isDark = document.documentElement.classList.contains('dark');
+      mermaid.initialize({ startOnLoad: true, theme: isDark ? 'dark' : 'default', securityLevel: 'loose' });
+    </script>
+  </body>
+</html>

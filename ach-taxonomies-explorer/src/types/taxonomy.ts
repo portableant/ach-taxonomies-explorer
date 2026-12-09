@@ -220,7 +220,14 @@ export interface AchTaxonomyData {
 
 export type CascadeStageId = 'stocks' | 'activities' | 'services' | 'benefits';
 
-export type AppView = 'cascade' | 'explorer' | 'graph' | 'lod' | 'pathway' | 'evidence';
+export type AppView =
+  | 'cascade'
+  | 'explorer'
+  | 'graph'
+  | 'timeline'
+  | 'lod'
+  | 'pathway'
+  | 'evidence';
 
 export interface CaseStudyLinks {
   caseStudyId: string;

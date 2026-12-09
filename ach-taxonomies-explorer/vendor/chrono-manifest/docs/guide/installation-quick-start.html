@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Installation &amp; Quick Start — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="Import the component and its bundled stylesheet:" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html" aria-current="page">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Installation &amp; Quick Start</h1>
+        
+        <h3 id="install-as-an-npm-package-react-18-19">Install as an npm Package (React 18 / 19)<a class="heading-anchor" href="#install-as-an-npm-package-react-18-19" aria-label="Link to Install as an npm Package (React 18 / 19)">#</a></h3>
+<div class="code-block"><div class="code-header"><span class="code-lang">bash</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy bash code snippet">Copy</button></div><pre tabindex="0"><code class="language-bash">npm install @micropasts/chrono-manifest</code></pre></div>
+<p>Import the component and its bundled stylesheet:</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">tsx</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy tsx code snippet">Copy</button></div><pre tabindex="0"><code class="language-tsx">import { ChronoManifest } from &#39;@micropasts/chrono-manifest&#39;;
+import &#39;@micropasts/chrono-manifest/style.css&#39;;
+
+export default function App() {
+  return &lt;ChronoManifest /&gt;;
+}</code></pre></div>
+<blockquote><p><strong>Zero-config Vite integration:</strong> <code>@micropasts/chrono-manifest/style.css</code> compiles <code>@micropasts/linked-art-viewer</code> and <code>@micropasts/provenance-timeline</code> into a single canonical Tailwind v4 <code>@layer utilities</code> block (no CSS post-processing required), and <code>SpatialMap</code> lazily configures a same-origin Blob worker URL for MapLibre GL v6 automatically whenever <code>maplibregl.getWorkerUrl()</code> is unset (so you do not need <code>?worker&amp;url</code>, <code>worker: { format: &#39;es&#39; }</code>, or <code>optimizeDeps.exclude</code>). If your site enforces a strict CSP without <code>blob:</code> workers, call <code>maplibregl.setWorkerUrl(...)</code> before mounting <code>&lt;ChronoManifest /&gt;</code> and ChronoManifest will preserve it.</p></blockquote>
+<h3 id="local-development-build-scripts">Local Development &amp; Build Scripts<a class="heading-anchor" href="#local-development-build-scripts" aria-label="Link to Local Development &amp; Build Scripts">#</a></h3>
+<div class="code-block"><div class="code-header"><span class="code-lang">bash</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy bash code snippet">Copy</button></div><pre tabindex="0"><code class="language-bash"># Install dependencies
+npm install
+
+# Start local Vite dev server (http://127.0.0.1:5173/)
+npm run dev
+
+# Run unit, accessibility &amp; packaging tests (Vitest + axe-core)
+npm test
+
+# Run real Chromium E2E tests (Playwright — deep links, theming, ingestion &amp; Shadow DOM)
+npm run test:e2e
+
+# Build publishable npm library bundle (dist/chrono-manifest.js, .css, maplibre-worker-source.js, web-component.js &amp; .d.ts)
+npm run build
+
+# Sync multi-page documentation site (docs/guide/) from README.md
+npm run docs:sync
+
+# Build static GitHub Pages bundle + synced docs/guide/ into docs/ (with relative paths + .nojekyll)
+npm run build:docs
+
+# Preview the GitHub Pages static build locally
+npm run preview:docs</code></pre></div>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./architecture.html"><span class="pager-dir">← Previous</span><span class="pager-title">Architecture</span></a><a class="pager-link next" href="./instantiation-props.html"><span class="pager-dir">Next →</span><span class="pager-title">Instantiation &amp; Props</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      <aside class="toc" aria-label="On this page"><div class="sidebar-label">On This Page</div><ul class="toc-list"><li class="toc-item depth-3"><a href="#install-as-an-npm-package-react-18-19">Install as an npm Package (React 18 / 19)</a></li><li class="toc-item depth-3"><a href="#local-development-build-scripts">Local Development &amp; Build Scripts</a></li></ul></aside>
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

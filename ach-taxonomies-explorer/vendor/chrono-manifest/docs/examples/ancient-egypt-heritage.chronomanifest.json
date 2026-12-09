@@ -1,0 +1,1625 @@
+{
+  "id": "ancient-egypt-heritage-timeline",
+  "title": "Ancient & Historical Egypt — Nile Valley, Museums & Linked Heritage (3100 BCE–2025)",
+  "subtitle": "40 Curated Entries · 3D GLB · Live IIIF · Getty Linked Art · Nomisma Ptolemaic · UNESCO & Video",
+  "format": "mixed",
+  "items": [
+    {
+      "id": "egy-01-narmer-palette-linked-art",
+      "title": "The Narmer Palette (Hierakonpolis / Egyptian Museum CG 14716 · Linked Art)",
+      "displayDate": "3100 BCE",
+      "start": -159993705600000,
+      "summary": "Siltstone ceremonial palette excavated at Hierakonpolis (Nekhen) by James Quibell and Frederick Green in 1897–1898, bearing some of the earliest Egyptian hieroglyphs and symbolizing the unification of Upper and Lower Egypt.",
+      "location": {
+        "lng": 32.7794,
+        "lat": 25.0969,
+        "zoom": 13.5,
+        "pitch": 55,
+        "bearing": -18
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Narmer_Palette",
+        "rights": "Egyptian Museum, Cairo / CIDOC-CRM Linked Art Summary",
+        "requiredStatement": "Hierakonpolis Excavation (1898) · Egyptian Museum CG 14716"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://micropasts.org/linked-art/egypt/narmer-palette-cg14716",
+        "type": "HumanMadeObject",
+        "_label": "The Narmer Palette (CG 14716 / JE 32169)",
+        "identified_by": [
+          {
+            "type": "Name",
+            "content": "Narmer Palette (Great Hierakonpolis Palette)"
+          },
+          {
+            "type": "Identifier",
+            "content": "CG 14716 / JE 32169"
+          }
+        ],
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300195555",
+            "type": "Type",
+            "_label": "Cosmetic / Ceremonial Palette"
+          }
+        ],
+        "made_of": [
+          {
+            "id": "http://vocab.getty.edu/aat/300011641",
+            "type": "Material",
+            "_label": "Siltstone (Greywacke)"
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Early Dynastic Royal Workshop (Dynasty 0 / 1st Dynasty)",
+          "timespan": {
+            "begin_of_the_begin": "-003150-01-01T00:00:00Z",
+            "end_of_the_end": "-003050-12-31T23:59:59Z"
+          },
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Hierakonpolis (Nekhen), Upper Egypt",
+              "defined_by": "POINT(32.7794 25.0969)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Excavation of the Main Deposit at Hierakonpolis by Quibell & Green, 1898",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Archaeological Excavation"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "1898-01-01T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Group",
+                "_label": "Temple of Horus, Nekhen"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Egyptian Antiquities Service / Egyptian Museum, Cairo"
+              }
+            ]
+          }
+        ],
+        "current_owner": [
+          {
+            "type": "Group",
+            "_label": "Egyptian Museum, Cairo (Tahrir Square)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-02-abydos-umm-el-qaab",
+      "title": "Royal Necropolis of Umm el-Qa'ab, Abydos (1st–2nd Dynasty)",
+      "displayDate": "3100 BCE – 2686 BCE",
+      "start": -159993705600000,
+      "end": -146929161600000,
+      "summary": "Burial ground of Egypt's earliest kings (including Scorpion I, Narmer, Den, and Khasekhemwy), where Tomb U-j yielded the world's oldest known phonetic hieroglyphic ivory tags (c. 3200 BCE).",
+      "location": {
+        "lng": 31.9089,
+        "lat": 26.1753,
+        "zoom": 13.5,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Umm_el-Qa%27ab",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Pleiades Gazetteer & Wikipedia"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Early Dynastic Period",
+        "source": "Pleiades Gazetteer & Wikipedia",
+        "dynasty": "Dynasties 0–II",
+        "region": "Upper Egypt (Sohag)",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Umm_el-Qa%27ab"
+          },
+          {
+            "type": "Pleiades",
+            "identifier": "https://pleiades.stoa.org/places/756512"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-03-step-pyramid-djoser",
+      "title": "Step Pyramid of Djoser at Saqqara (Architect Imhotep)",
+      "displayDate": "2670 BCE – 2650 BCE",
+      "start": -146424240000000,
+      "end": -145793088000000,
+      "summary": "Designed by vizier and architect Imhotep for Pharaoh Djoser (3rd Dynasty), the six-tiered limestone Step Pyramid at Saqqara is the earliest colossal cut-stone monument in human history.",
+      "location": {
+        "lng": 31.2165,
+        "lat": 29.8713,
+        "zoom": 14.5,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://whc.unesco.org/en/list/86/",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UNESCO World Heritage (Memphis & its Necropolis)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Old Kingdom (3rd Dynasty)",
+        "source": "UNESCO World Heritage (Memphis & its Necropolis)",
+        "architect": "Imhotep",
+        "monument": "62.5 m Limestone Step Pyramid",
+        "links": [
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/86/"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-04-dahshur-sneferu",
+      "title": "Bent & Red Pyramids of Sneferu at Dahshur (4th Dynasty)",
+      "displayDate": "2600 BCE – 2575 BCE",
+      "start": -144215251200000,
+      "end": -143426332800000,
+      "summary": "Pharaoh Sneferu's royal builders pioneered the transition from stepped to smooth-sided true pyramids at Dahshur, adjusting the Bent Pyramid's slope mid-construction before perfecting the 105-metre Red Pyramid.",
+      "location": {
+        "lng": 31.2061,
+        "lat": 29.8087,
+        "zoom": 13.8,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red_Pyramid",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UNESCO World Heritage & Wikipedia"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Old Kingdom (4th Dynasty)",
+        "source": "UNESCO World Heritage & Wikipedia",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Red_Pyramid"
+          },
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/86/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-05-great-pyramid-giza-video",
+      "title": "Great Pyramid of Khufu at Giza — Engineering & Logistics (TED-Ed Video)",
+      "displayDate": "2580 BCE – 2560 BCE",
+      "start": -143584185600000,
+      "end": -142953033600000,
+      "summary": "Built for Pharaoh Khufu (4th Dynasty) using ~2.3 million limestone and Aswan granite blocks, documented in the contemporary Diary of Merer papyri excavated at the Red Sea port of Wadi al-Jarf.",
+      "location": {
+        "lng": 31.1342,
+        "lat": 29.9792,
+        "zoom": 14.8,
+        "pitch": 55,
+        "bearing": -20
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=fJBlEPOj4Fk",
+        "rights": "TED-Ed Educational Video",
+        "requiredStatement": "TED-Ed — How did they build the Great Pyramid of Giza?"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "TED-Ed (YouTube)",
+        "monument": "Great Pyramid of Khufu"
+      }
+    },
+    {
+      "id": "egy-06-great-sphinx-khafre",
+      "title": "Great Sphinx & Valley Temple of Khafre (Giza Plateau)",
+      "displayDate": "2558 BCE – 2532 BCE",
+      "start": -142889875200000,
+      "end": -142069420800000,
+      "summary": "Carved directly from the Mokattam limestone bedrock flanking Khafre's causeway, the 73-metre Great Sphinx was later venerated in the New Kingdom as Horemakhet (\"Horus in the Horizon\").",
+      "location": {
+        "lng": 31.1376,
+        "lat": 29.9753,
+        "zoom": 15.2,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UNESCO World Heritage & Wikipedia"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Old Kingdom (4th Dynasty)",
+        "source": "UNESCO World Heritage & Wikipedia",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+          },
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/86/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-07-pyramid-texts-unas",
+      "title": "Pyramid Texts of Unas at Saqqara (Oldest Royal Funerary Corpus)",
+      "displayDate": "2375 BCE – 2345 BCE",
+      "start": -137114899200000,
+      "end": -136168214400000,
+      "summary": "The subterranean chambers of Pharaoh Unas (final ruler of the 5th Dynasty) preserve the earliest monumental corpus of Egyptian religious spells carved in blue-pigmented hieroglyphs.",
+      "location": {
+        "lng": 31.2149,
+        "lat": 29.8685,
+        "zoom": 15,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pyramid_Texts",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Wikipedia & Egyptology Archive"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Old Kingdom (5th Dynasty)",
+        "source": "Wikipedia & Egyptology Archive",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Pyramid_Texts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-08-karnak-middle-kingdom",
+      "title": "Precinct of Amun-Ra at Karnak (Thebes / Waset)",
+      "displayDate": "2055 BCE – 100 BCE",
+      "start": -127016726400000,
+      "end": -65322892800000,
+      "summary": "Expanded over two millennia from Senusret I's White Chapel through Thutmose III, Seti I, and Ramesses II's Great Hypostyle Hall (134 colossal sandstone columns), Karnak is the largest religious complex of antiquity.",
+      "location": {
+        "lng": 32.6573,
+        "lat": 25.7188,
+        "zoom": 14.8,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://whc.unesco.org/en/list/87/",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UNESCO World Heritage (Ancient Thebes)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Middle to Ptolemaic Kingdom",
+        "source": "UNESCO World Heritage (Ancient Thebes)",
+        "links": [
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/87/"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Karnak"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-09-el-lahun-kahun-petrie",
+      "title": "Pyramid Town of El-Lahun (Kahun) & Middle Kingdom Papyri",
+      "displayDate": "1897 BCE – 1878 BCE",
+      "start": -122030755200000,
+      "end": -121431139200000,
+      "summary": "Planned workers' town founded by Senusret II near the Fayum entrance; excavated by Flinders Petrie in 1889, yielding the Kahun Gynaecological, Mathematical, and Veterinary Papyri (now in the Petrie Museum, UCL).",
+      "location": {
+        "lng": 30.9711,
+        "lat": 29.2361,
+        "zoom": 13.5,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/El-Lahun",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UCL Petrie Museum & Trismegistos Context"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Middle Kingdom (12th Dynasty)",
+        "source": "UCL Petrie Museum & Trismegistos Context",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/El-Lahun"
+          },
+          {
+            "type": "Wikipedia (Papyri)",
+            "identifier": "https://en.wikipedia.org/wiki/Kahun_Papyri"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-10-valley-of-the-kings",
+      "title": "Valley of the Kings (Wadi el-Muluk / KV Royal Necropolis)",
+      "displayDate": "1539 BCE – 1075 BCE",
+      "start": -110733264000000,
+      "end": -96090883200000,
+      "summary": "Rock-cut royal burial valley on the west bank of Thebes housing 65+ numbered tombs (KV1–KV65) from Thutmose I and Seti I to Tutankhamun and Ramesses VI, richly painted with the Amduat and Book of Gates.",
+      "location": {
+        "lng": 32.6014,
+        "lat": 25.7402,
+        "zoom": 14.8,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Theban Mapping Project & UNESCO"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "New Kingdom (18th–20th Dynasties)",
+        "source": "Theban Mapping Project & UNESCO",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+          },
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/87/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-11-hatshepsut-sphinx-glb",
+      "title": "Sphinx of Pharaoh Hatshepsut — Deir el-Bahari (MicroPasts 3D GLB)",
+      "displayDate": "1473 BCE – 1458 BCE",
+      "start": -108650592000000,
+      "end": -108177206400000,
+      "summary": "Indurated limestone royal sphinx of Queen-Pharaoh Hatshepsut from her terraced mortuary temple Djeser-Djeseru at Deir el-Bahari. Interactive calibrated 3D photogrammetry mesh from MicroPasts.",
+      "location": {
+        "lng": 32.6065,
+        "lat": 25.7383,
+        "zoom": 15.2,
+        "pitch": 55,
+        "bearing": -25
+      },
+      "media": {
+        "type": "3d",
+        "sourceUrl": "https://raw.githubusercontent.com/MicroPasts/glb-viewer/main/demo/public/models/hatshepsut.glb",
+        "rights": "CC0 / MicroPasts Open 3D Heritage Demo",
+        "requiredStatement": "MicroPasts 3D Photogrammetry · Sphinx of Hatshepsut",
+        "mimeType": "model/gltf-binary"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "artifactId": "MP-GLB-HATSHEPSUT",
+        "knownMaxDimensionMm": 520,
+        "paradata": {
+          "title": "Head & Shoulders of a Sphinx of Hatshepsut",
+          "recordId": "MP-GLB-HATSHEPSUT",
+          "objectMetadata": [
+            {
+              "label": "Period",
+              "value": "New Kingdom, 18th Dynasty (1473–1458 BCE)"
+            },
+            {
+              "label": "Material",
+              "value": "Indurated Limestone"
+            },
+            {
+              "label": "Site",
+              "value": "Deir el-Bahari, West Bank of Thebes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "egy-12-hatshepsut-temple-video",
+      "title": "Mortuary Temple & Kneeling Statue of Hatshepsut (Smarthistory Video)",
+      "displayDate": "1470 BCE",
+      "start": -108555897600000,
+      "summary": "Smarthistory curatorial discussion of Hatshepsut's royal iconography, Punt expedition reliefs, and colonnaded mortuary temple designed by Senenmut against the cliffs of Deir el-Bahari.",
+      "location": {
+        "lng": 32.6068,
+        "lat": 25.7381,
+        "zoom": 15.4,
+        "pitch": 55,
+        "bearing": -18
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=pZOUV_rTyj0",
+        "rights": "CC-BY-NC-SA Smarthistory",
+        "requiredStatement": "Smarthistory — Mortuary Temple of Hatshepsut"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "Smarthistory (YouTube)",
+        "ruler": "Hatshepsut (18th Dynasty)"
+      }
+    },
+    {
+      "id": "egy-13-luxor-temple-amenhotep",
+      "title": "Luxor Temple (Ipet Resyt) & Avenue of Sphinxes",
+      "displayDate": "1390 BCE – 1250 BCE",
+      "start": -106031376000000,
+      "end": -101613398400000,
+      "summary": "Built largely by Amenhotep III and expanded by Tutankhamun and Ramesses II, Luxor Temple was the focus of the annual Opet Festival linking Amun of Karnak with royal ka rejuvenation.",
+      "location": {
+        "lng": 32.6391,
+        "lat": 25.6995,
+        "zoom": 15.2,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Luxor_Temple",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UNESCO World Heritage (Ancient Thebes)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "New Kingdom (18th–19th Dynasties)",
+        "source": "UNESCO World Heritage (Ancient Thebes)",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Luxor_Temple"
+          },
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/87/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-14-amarna-akhetaten",
+      "title": "Akhetaten (Tell el-Amarna) & the Amarna Diplomatic Letters",
+      "displayDate": "1353 BCE – 1336 BCE",
+      "start": -104863766400000,
+      "end": -104327308800000,
+      "summary": "Short-lived solar capital built in Middle Egypt by Pharaoh Akhenaten and Queen Nefertiti; its archive of 382 Akkadian cuneiform clay tablets records 14th-century BCE diplomacy with Babylon, Mitanni, and Hatti.",
+      "location": {
+        "lng": 30.898,
+        "lat": 27.646,
+        "zoom": 13,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Amarna",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Amarna Project & Wikipedia"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "New Kingdom (Amarna Period)",
+        "source": "Amarna Project & Wikipedia",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Amarna"
+          },
+          {
+            "type": "Wikipedia (Letters)",
+            "identifier": "https://en.wikipedia.org/wiki/Amarna_letters"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-15-nefertiti-bust-video",
+      "title": "Thutmose, Bust of Queen Nefertiti (Amarna · Smarthistory Video)",
+      "displayDate": "1345 BCE",
+      "start": -104611305600000,
+      "summary": "Discovered in the workshop of royal sculptor Thutmose at Amarna in 1912, the stucco-coated limestone bust of Nefertiti exemplifies the revolutionary naturalism of Amarna court art.",
+      "location": {
+        "lng": 30.901,
+        "lat": 27.644,
+        "zoom": 13.8,
+        "pitch": 52,
+        "bearing": 10
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=cZuYdIRAIAs",
+        "rights": "CC-BY-NC-SA Smarthistory",
+        "requiredStatement": "Smarthistory — Thutmose, Bust of Nefertiti"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "Smarthistory (YouTube)",
+        "sculptor": "Thutmose (Amarna)"
+      }
+    },
+    {
+      "id": "egy-16-tutankhamun-kv62-linked-art",
+      "title": "Tomb of Tutankhamun (KV62) & Royal Funerary Assemblage (Linked Art)",
+      "displayDate": "1332 BCE – 1323 BCE",
+      "start": -104201078400000,
+      "end": -103916995200000,
+      "summary": "Virtually intact 18th Dynasty royal burial of Pharaoh Tutankhamun containing 5,398 objects, unearthed by Howard Carter and Lord Carnarvon in November 1922 and conserved over a decade before transfer to Cairo and the Grand Egyptian Museum.",
+      "location": {
+        "lng": 32.6014,
+        "lat": 25.7402,
+        "zoom": 15.6,
+        "pitch": 55,
+        "bearing": 12
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://en.wikipedia.org/wiki/KV62",
+        "rights": "Grand Egyptian Museum / Griffith Institute Context",
+        "requiredStatement": "KV62 Tutankhamun Assemblage · CIDOC-CRM Provenance"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://micropasts.org/linked-art/egypt/kv62-tutankhamun",
+        "type": "HumanMadeObject",
+        "_label": "Funerary Assemblage of Pharaoh Tutankhamun (KV62)",
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300005926",
+            "type": "Type",
+            "_label": "Royal Burial Assemblage (5,398 Objects)"
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Royal Theban & Memphite Workshops (Late 18th Dynasty)",
+          "timespan": {
+            "begin_of_the_begin": "-001332-01-01T00:00:00Z",
+            "end_of_the_end": "-001323-12-31T23:59:59Z"
+          },
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Valley of the Kings (KV62), Luxor",
+              "defined_by": "POINT(32.6014 25.7402)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Discovery of KV62 by Howard Carter & Lord Carnarvon, 4 Nov 1922",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Archaeological Discovery"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "1922-11-04T00:00:00Z",
+              "end_of_the_end": "1932-02-01T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Pharaoh Tutankhamun (Nebkheperure)"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Egyptian Museum, Cairo (Complete Retention in Egypt)"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Transfer of Complete 5,000+ Object Collection to Grand Egyptian Museum",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Institutional Transfer"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "2019-01-01T00:00:00Z",
+              "end_of_the_end": "2025-11-01T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Group",
+                "_label": "Egyptian Museum, Tahrir Square"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Grand Egyptian Museum (GEM), Giza"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-17-hunefer-book-of-dead-video",
+      "title": "Last Judgement of Hunefer — Book of the Dead Papyrus (Smarthistory Video)",
+      "displayDate": "1275 BCE",
+      "start": -102402316800000,
+      "summary": "Smarthistory close-reading of the painted 19th Dynasty papyrus of royal scribe Hunefer (British Museum EA9901), depicting Anubis weighing Hunefer's heart against the feather of Ma'at before Thoth and Osiris.",
+      "location": {
+        "lng": 32.61,
+        "lat": 25.73,
+        "zoom": 13.5,
+        "pitch": 52,
+        "bearing": -10
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=WceVwMdN0eE",
+        "rights": "CC-BY-NC-SA Smarthistory",
+        "requiredStatement": "Smarthistory — Last Judgement of Hunefer (BM EA9901)"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "Smarthistory (YouTube)",
+        "museumNumber": "BM EA9901"
+      }
+    },
+    {
+      "id": "egy-18-abu-simbel-ramesses-ii",
+      "title": "Great Rock-Cut Temples of Ramesses II & Nefertari at Abu Simbel",
+      "displayDate": "1264 BCE – 1244 BCE",
+      "start": -102055248000000,
+      "end": -101424096000000,
+      "summary": "Carved into Nubian sandstone cliffs by Ramesses II (19th Dynasty) to commemorate the Battle of Kadesh and align solar illumination twice yearly onto the inner sanctuary statues.",
+      "location": {
+        "lng": 31.6258,
+        "lat": 22.3372,
+        "zoom": 14.5,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://whc.unesco.org/en/list/88/",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UNESCO World Heritage (Nubian Monuments)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "New Kingdom (19th Dynasty)",
+        "source": "UNESCO World Heritage (Nubian Monuments)",
+        "links": [
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/88/"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Abu_Simbel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-19-medinet-habu-ramesses-iii",
+      "title": "Mortuary Temple of Ramesses III at Medinet Habu (Sea Peoples Reliefs)",
+      "displayDate": "1186 BCE – 1155 BCE",
+      "start": -99593712000000,
+      "end": -98615404800000,
+      "summary": "Fortified 20th Dynasty temple complex on the Theban west bank preserving the monumental naval battle reliefs documenting Egypt's repulse of the Late Bronze Age Sea Peoples.",
+      "location": {
+        "lng": 32.6008,
+        "lat": 25.7196,
+        "zoom": 15,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Medinet_Habu",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Oriental Institute / Wikipedia"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "New Kingdom (20th Dynasty)",
+        "source": "Oriental Institute / Wikipedia",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Medinet_Habu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-20-tanis-royal-necropolis",
+      "title": "Royal Necropolis of Tanis (Silver Pharaoh Psusennes I)",
+      "displayDate": "1047 BCE – 945 BCE",
+      "start": -95207270400000,
+      "end": -91988524800000,
+      "summary": "Eastern Nile Delta capital of the 21st–22nd Dynasties; Pierre Montet's 1939–1940 excavations discovered the intact royal tomb of Psusennes I with solid silver anthropoid coffin and gold funerary mask.",
+      "location": {
+        "lng": 31.8803,
+        "lat": 30.9769,
+        "zoom": 13.5,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tanis",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Wikipedia & Pleiades Gazetteer"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Third Intermediate Period (21st Dynasty)",
+        "source": "Wikipedia & Pleiades Gazetteer",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Tanis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-21-cairo-cartonnage-coffin-glb",
+      "title": "Garlanded Egyptian Cartonnage & Coffin Base (Egyptian Museum Cairo · 3D GLB)",
+      "displayDate": "950 BCE – 750 BCE",
+      "start": -92146291200000,
+      "end": -85834857600000,
+      "summary": "Third Intermediate Period painted linen cartonnage mummy case with floral garland and wooden coffin base held at the Egyptian Museum, Cairo. High-resolution photogrammetry model hosted on museologi.st.",
+      "location": {
+        "lng": 31.2336,
+        "lat": 30.0478,
+        "zoom": 15.8,
+        "pitch": 55,
+        "bearing": -20
+      },
+      "media": {
+        "type": "3d",
+        "sourceUrl": "https://museologi.st/static/d68462e1ea1bd220c1537e6ea913297b/garlanded_cartonnage_with_coffin_base.glb",
+        "rights": "Egyptian Museum, Cairo / Museologist 3D Archive",
+        "requiredStatement": "3D Photogrammetry · Egyptian Museum, Cairo (museologi.st)",
+        "mimeType": "model/gltf-binary"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "artifactId": "EMC-3D-COFFIN-CARTONNAGE",
+        "knownMaxDimensionMm": 1850,
+        "paradata": {
+          "title": "Garlanded Cartonnage with Coffin Base",
+          "recordId": "EMC-3D-COFFIN-CARTONNAGE",
+          "objectMetadata": [
+            {
+              "label": "Institution",
+              "value": "Egyptian Museum, Cairo"
+            },
+            {
+              "label": "Period",
+              "value": "Third Intermediate Period (950–750 BCE)"
+            },
+            {
+              "label": "Material",
+              "value": "Painted linen cartonnage, gesso, wood"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "egy-22-naucratis-nomisma",
+      "title": "Naucratis — Greek Emporion & Early Nile Delta Coinage (Nomisma)",
+      "displayDate": "620 BCE – 332 BCE",
+      "start": -81732499200000,
+      "end": -72644083200000,
+      "summary": "Granted to Ionian and East Greek merchants under the 26th (Saite) Dynasty, Naucratis connected Egypt to Aegean silver bullion networks and appears as a verified ancient mint in Nomisma.org.",
+      "location": {
+        "lng": 30.591777,
+        "lat": 30.90071,
+        "zoom": 13,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/naucratis",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Nomisma.org & British Museum Naucratis Project"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Late Period (26th Dynasty)",
+        "source": "Nomisma.org & British Museum Naucratis Project",
+        "links": [
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/naucratis"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Naucratis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-23-memphis-mint-nomisma",
+      "title": "Memphis Mint — Late Period Imitation Owls & Sabakes Tetradrachms (Nomisma)",
+      "displayDate": "400 BCE – 332 BCE",
+      "start": -74790000000000,
+      "end": -72644083200000,
+      "summary": "Ancient royal capital of Lower Egypt; during the 4th century BCE Memphis struck Egyptian-standard gold staters (Nectanebo II) and silver Athenian-style tetradrachms prior to Alexander's arrival.",
+      "location": {
+        "lng": 31.250917,
+        "lat": 29.844667,
+        "zoom": 13.2,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/memphis",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Nomisma.org (Memphis Mint)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Late Period (30th Dynasty / Satrapal)",
+        "source": "Nomisma.org (Memphis Mint)",
+        "links": [
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/memphis"
+          },
+          {
+            "type": "Nomisma Tetradrachm",
+            "identifier": "http://nomisma.org/id/tetradrachm"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-24-scarab-ea74-glb",
+      "title": "Colossal Diorite Scarab of Khepri (BM EA74 · MicroPasts 3D GLB)",
+      "displayDate": "350 BCE – 300 BCE",
+      "start": -73212076800000,
+      "end": -71634240000000,
+      "summary": "Monumental 1.5-metre dark diorite scarab sculpture representing the solar god Khepri (Late Period / early Ptolemaic, British Museum EA74), digitized with full photogrammetric calibration by MicroPasts.",
+      "location": {
+        "lng": 31.3075,
+        "lat": 30.1294,
+        "zoom": 13.5,
+        "pitch": 55,
+        "bearing": 10
+      },
+      "media": {
+        "type": "3d",
+        "sourceUrl": "https://raw.githubusercontent.com/MicroPasts/glb-viewer/main/demo/public/models/scarab.glb",
+        "rights": "CC-BY 4.0 MicroPasts / British Museum",
+        "requiredStatement": "The British Museum (EA74) · MicroPasts 3D Photogrammetry",
+        "mimeType": "model/gltf-binary"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "artifactId": "EA74",
+        "knownMaxDimensionMm": 1535,
+        "paradata": {
+          "title": "Colossal Diorite Scarab (EA74)",
+          "recordId": "EA74",
+          "objectMetadata": [
+            {
+              "label": "Museum",
+              "value": "The British Museum (EA74)"
+            },
+            {
+              "label": "Material",
+              "value": "Diorite"
+            },
+            {
+              "label": "Production",
+              "value": "Late Period / Early Ptolemaic (c. 350–300 BCE)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "egy-25-ptolemy-i-alexandria-nomisma",
+      "title": "Ptolemy I Soter — Founding of the Alexandria Mint & Closed Currency System (Nomisma)",
+      "displayDate": "323 BCE – 283 BCE",
+      "start": -72360000000000,
+      "end": -71097782400000,
+      "summary": "Macedonian general under Alexander the Great who founded the Ptolemaic Kingdom, established the Museum & Library of Alexandria, and created Egypt's closed-standard Ptolemaic silver tetradrachm system.",
+      "location": {
+        "lng": 29.909773,
+        "lat": 31.201435,
+        "zoom": 13,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/ptolemy_i",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Nomisma.org (Ptolemy I & Alexandria Mint)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Ptolemaic Kingdom",
+        "source": "Nomisma.org (Ptolemy I & Alexandria Mint)",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/ptolemy_i"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/alexandreia_egypt"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Ptolemy_I_Soter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-26-ptolemy-ii-arsinoe-ii-nomisma",
+      "title": "Ptolemy II Philadelphus & Arsinoe II — Gold Mnaieia & Pharos Lighthouse (Nomisma)",
+      "displayDate": "283 BCE – 246 BCE",
+      "start": -71097782400000,
+      "end": -69930172800000,
+      "summary": "Completed the Pharos Lighthouse of Alexandria, commissioned the Septuagint translation, and struck celebrated heavy gold octodrachms (mnaieia) honoring Queen Arsinoe II.",
+      "location": {
+        "lng": 29.8856,
+        "lat": 31.2139,
+        "zoom": 13.5,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/ptolemy_ii",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Nomisma.org (Ptolemy II & Arsinoe II)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Ptolemaic Kingdom",
+        "source": "Nomisma.org (Ptolemy II & Arsinoe II)",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/ptolemy_ii"
+          },
+          {
+            "type": "Nomisma Queen",
+            "identifier": "http://nomisma.org/id/arsinoe_ii"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Ptolemy_II_Philadelphus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-27-edfu-temple-horus",
+      "title": "Temple of Horus at Edfu (Ptolemy III – Ptolemy XII)",
+      "displayDate": "237 BCE – 57 BCE",
+      "start": -69646176000000,
+      "end": -63965980800000,
+      "summary": "Begun by Ptolemy III Euergetes in 237 BCE, the sandstone Temple of Horus at Edfu is the best-preserved cult temple in Egypt, preserving complete Ptolemaic ritual calendars and cosmological wall texts.",
+      "location": {
+        "lng": 32.8734,
+        "lat": 24.9779,
+        "zoom": 15,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/ptolemy_iii",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Nomisma (Ptolemy III) & Wikipedia"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Ptolemaic Kingdom",
+        "source": "Nomisma (Ptolemy III) & Wikipedia",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/ptolemy_iii"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-28-rosetta-stone-iiif",
+      "title": "The Rosetta Stone (EA24 · Decree of Ptolemy V, 196 BCE) — MicroPasts IIIF",
+      "displayDate": "196 BCE",
+      "start": -68352422400000,
+      "summary": "Granodiorite trilingual stela promulgating the Decree of Memphis on behalf of Ptolemy V Epiphanes in Hieroglyphic, Demotic, and Ancient Greek scripts; unearthed at Fort Julien near Rashid (Rosetta) in 1799.",
+      "location": {
+        "lng": 30.4164,
+        "lat": 31.4044,
+        "zoom": 13.8,
+        "pitch": 55,
+        "bearing": -20
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://micropasts.github.io/iiif-viewer/examples/rosetta-stone-manifest.json",
+        "rights": "CC-BY-NC-SA 4.0 British Museum / MicroPasts",
+        "requiredStatement": "The British Museum (EA24) · MicroPasts IIIF Manifest"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "manifestLabel": "The Rosetta Stone (EA24)",
+        "nomismaAuthority": "http://nomisma.org/id/ptolemy_v",
+        "findspot": "Fort Julien, Rashid (Rosetta), Egypt"
+      }
+    },
+    {
+      "id": "egy-29-cleopatra-vii-nomisma",
+      "title": "Cleopatra VII Philopator — Final Pharaoh of Ptolemaic Egypt (Nomisma)",
+      "displayDate": "51 BCE – 30 BCE",
+      "start": -63776592000000,
+      "end": -63113904000000,
+      "summary": "Polyglot diplomat and last active sovereign of the Ptolemaic Kingdom, Cleopatra VII struck bronze and silver portrait coins across Alexandria, Cyprus, and Antioch prior to Roman annexation after Actium.",
+      "location": {
+        "lng": 29.9187,
+        "lat": 31.2001,
+        "zoom": 13.2,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "http://nomisma.org/id/cleopatra_vii",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Nomisma.org (Cleopatra VII)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Late Ptolemaic Kingdom",
+        "source": "Nomisma.org (Cleopatra VII)",
+        "links": [
+          {
+            "type": "Nomisma Authority",
+            "identifier": "http://nomisma.org/id/cleopatra_vii"
+          },
+          {
+            "type": "Nomisma Mint",
+            "identifier": "http://nomisma.org/id/alexandreia_egypt"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Cleopatra"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-30-oxyrhynchus-papyri",
+      "title": "Oxyrhynchus (El-Bahnasa) — Half a Million Greco-Roman Papyri",
+      "displayDate": "1 CE – 640 CE",
+      "start": -62135596800000,
+      "end": -41970787200000,
+      "summary": "Excavated from 1896 by Bernard Grenfell and Arthur Hunt for the Egypt Exploration Society, Oxyrhynchus's rubbish mounds preserved over 500,000 papyrus fragments of Sappho, Menander, Euclid, tax receipts, and early Christian gospels.",
+      "location": {
+        "lng": 30.6544,
+        "lat": 28.5361,
+        "zoom": 13,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Egypt Exploration Society, Trismegistos & Bodleian"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Roman & Byzantine Egypt",
+        "source": "Egypt Exploration Society, Trismegistos & Bodleian",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri"
+          },
+          {
+            "type": "Trismegistos",
+            "identifier": "https://www.trismegistos.org/geo/detail.php?tm=1524"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-31-mummy-herakleides-getty-linked-art",
+      "title": "Mummy of Herakleides (91.AP.6 · Roman Egypt) — Live Getty Linked Art",
+      "displayDate": "120 CE – 140 CE",
+      "start": -58380393600000,
+      "end": -57749241600000,
+      "summary": "Intact Romano-Egyptian red-shroud portrait mummy uniting an encaustic Fayum-style wooden portrait of a young man named Herakleides with painted Osiris/Anubis iconography and a mummified ibis revealed by CT scanning. Live Getty Linked Art JSON-LD.",
+      "location": {
+        "lng": 30.8428,
+        "lat": 29.3084,
+        "zoom": 11.8,
+        "pitch": 52,
+        "bearing": -14
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://data.getty.edu/museum/collection/object/963b259c-f509-4c1a-a13a-25ef1551bd93",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum Linked Art API (91.AP.6)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art"
+      }
+    },
+    {
+      "id": "egy-32-mummy-herakleides-getty-iiif",
+      "title": "Mummy of Herakleides (91.AP.6) — Live Getty IIIF High-Resolution Viewer",
+      "displayDate": "130 CE",
+      "start": -58064774400000,
+      "summary": "Companion live Getty IIIF Presentation manifest for the Mummy of Herakleides, enabling deep-zoom examination of the encaustic brushwork, gilding, and painted funerary deities.",
+      "location": {
+        "lng": 30.85,
+        "lat": 29.312,
+        "zoom": 12.2,
+        "pitch": 52,
+        "bearing": -8
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/2/760b21c5-3c83-454a-a4bd-9ca7a7c9d700",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum IIIF (91.AP.6)"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "manifestLabel": "Mummy of Herakleides"
+      }
+    },
+    {
+      "id": "egy-33-philae-last-hieroglyph",
+      "title": "Temple of Isis at Philae — Final Dated Hieroglyphic Inscription (394 CE)",
+      "displayDate": "394 CE",
+      "start": -49733740800000,
+      "summary": "The Graffito of Esmet-Akhom carved at the Gate of Hadrian on Philae Island on 24 August 394 CE is the latest known dated Egyptian hieroglyphic inscription (followed by the final Demotic graffito in 452 CE).",
+      "location": {
+        "lng": 32.8842,
+        "lat": 24.0256,
+        "zoom": 15,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Graffito_of_Esmet-Akhom",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UNESCO Nubian Monuments & Wikipedia"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Late Roman Egypt",
+        "source": "UNESCO Nubian Monuments & Wikipedia",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Graffito_of_Esmet-Akhom"
+          },
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/88/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-34-saint-catherine-sinai",
+      "title": "Saint Catherine's Monastery, Sinai (Emperor Justinian I)",
+      "displayDate": "548 CE – 565 CE",
+      "start": -44874000000000,
+      "end": -44337456000000,
+      "summary": "Founded at the foot of Mount Sinai in the 6th century CE, Saint Catherine's holds the world's oldest continually operating monastic library and priceless Early Christian encaustic icons echoing Fayum painting techniques.",
+      "location": {
+        "lng": 33.976,
+        "lat": 28.5559,
+        "zoom": 13.8,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://whc.unesco.org/en/list/954/",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "UNESCO World Heritage (Saint Catherine Area)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Byzantine Egypt",
+        "source": "UNESCO World Heritage (Saint Catherine Area)",
+        "links": [
+          {
+            "type": "UNESCO",
+            "identifier": "https://whc.unesco.org/en/list/954/"
+          },
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-35-book-of-curiosities-fatimid-iiif",
+      "title": "The Book of Curiosities (Fatimid Egypt · Bodleian MS. Arab. c. 90 IIIF)",
+      "displayDate": "1020 CE – 1200 CE",
+      "start": -29979158400000,
+      "end": -24298876800000,
+      "summary": "Composed in Fatimid Cairo (c. 1020–1050) and preserved in a c. 1200 Egyptian manuscript at the Bodleian Library, Oxford, containing extraordinary maps of the Nile Valley, Alexandria, and the Mediterranean.",
+      "location": {
+        "lng": 31.2627,
+        "lat": 30.0459,
+        "zoom": 13.2,
+        "pitch": 52,
+        "bearing": -12
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/748a9d50-5a3a-440e-ab9d-567dd68b6abb.json",
+        "rights": "Bodleian Libraries, University of Oxford",
+        "requiredStatement": "Bodleian Library MS. Arab. c. 90 — Fatimid Egypt IIIF"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "manifestLabel": "Book of Curiosities (Fatimid Cairo)"
+      }
+    },
+    {
+      "id": "egy-36-description-de-legypte",
+      "title": "Description de l'Égypte — Scientific Survey of the Nile Valley",
+      "displayDate": "1798 – 1809",
+      "start": -5427734400000,
+      "end": -5080665600000,
+      "summary": "Over 160 French savants and draughtsmen surveyed Egypt's monuments from Alexandria to Philae, producing the monumental folio plates that catalyzed modern Egyptology and documented monuments later lost or altered.",
+      "location": {
+        "lng": 31.2357,
+        "lat": 30.0444,
+        "zoom": 12.2,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Description_de_l%27%C3%89gypte",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Wikipedia & BnF Gallica Context"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "Birth of Modern Egyptology",
+        "source": "Wikipedia & BnF Gallica Context",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Description_de_l%27%C3%89gypte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-37-rosetta-decipherment-video",
+      "title": "Decipherment of Hieroglyphs (Champollion 1822) — British Museum Video",
+      "displayDate": "1822-09-27",
+      "start": -4647196800000,
+      "summary": "On 27 September 1822 Jean-François Champollion announced the phonetic and ideographic key to Egyptian hieroglyphs in his Lettre à M. Dacier. British Museum curator Ilona Regulski explains what the Rosetta Stone actually says.",
+      "location": {
+        "lng": -0.1269,
+        "lat": 51.5194,
+        "zoom": 14.8,
+        "pitch": 52,
+        "bearing": 8
+      },
+      "media": {
+        "type": "av",
+        "sourceUrl": "https://www.youtube.com/watch?v=klJBwnBHET8",
+        "rights": "The British Museum",
+        "requiredStatement": "The British Museum — The Rosetta Stone (Ilona Regulski)"
+      },
+      "raw": {
+        "__sourceFormat": "json",
+        "provider": "The British Museum (YouTube)",
+        "milestone": "Champollion Lettre à M. Dacier (1822)"
+      }
+    },
+    {
+      "id": "egy-38-flinders-petrie-ucl-linked-art",
+      "title": "Sir William Matthew Flinders Petrie — Sequence Dating & UCL Petrie Museum",
+      "displayDate": "1880 – 1913",
+      "start": -2840140800000,
+      "end": -1767312000000,
+      "summary": "Pioneered stratigraphic excavation, seriation (\"sequence dating\") at Naqada, and systematic field recording across Giza, Tanis, Hawara, Lahun, and Amarna; his 80,000-object teaching collection founded UCL's Petrie Museum.",
+      "location": {
+        "lng": -0.1333,
+        "lat": 51.5236,
+        "zoom": 15.2,
+        "pitch": 52,
+        "bearing": -10
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Petrie_Museum_of_Egyptian_Archaeology",
+        "rights": "UCL Culture / Petrie Museum Context",
+        "requiredStatement": "Petrie Museum of Egyptian Archaeology (UCL) · Linked Art"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://micropasts.org/linked-art/egypt/petrie-museum-ucl",
+        "type": "HumanMadeObject",
+        "_label": "Flinders Petrie Egyptian Archaeological Teaching Collection (UCL)",
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300025976",
+            "type": "Type",
+            "_label": "University Archaeological Collection (~80,000 objects)"
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Stratigraphic Fieldwork across Giza, Hawara, Lahun, Naqada & Amarna",
+          "timespan": {
+            "begin_of_the_begin": "1880-01-01T00:00:00Z",
+            "end_of_the_end": "1913-12-31T23:59:59Z"
+          },
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Petrie Museum of Egyptian Archaeology, UCL, London",
+              "defined_by": "POINT(-0.1333 51.5236)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Amelia Edwards Bequest & Edwards Professorship at UCL, 1892",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Founding Bequest"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "1892-04-15T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Amelia Edwards"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "University College London (UCL)"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Acquisition of Petrie's Personal Collection by UCL, 1913",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Museum Acquisition"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "1913-01-01T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Sir W. M. Flinders Petrie"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Petrie Museum of Egyptian Archaeology, UCL"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-39-unesco-nubia-rescue-linked-art",
+      "title": "UNESCO International Campaign to Save the Monuments of Nubia (Abu Simbel & Philae)",
+      "displayDate": "1960 – 1980",
+      "start": -309830400000,
+      "end": 321494400000,
+      "summary": "Facing inundation by Lake Nasser after construction of the Aswan High Dam, over 50 nations collaborated with Egypt and Sudan to saw Abu Simbel into 1,036 megalithic blocks, relocate Philae to Agilkia Island, and inspire the 1972 UNESCO World Heritage Convention.",
+      "location": {
+        "lng": 31.6258,
+        "lat": 22.3372,
+        "zoom": 13.8,
+        "pitch": 55,
+        "bearing": -14
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://whc.unesco.org/en/list/88/",
+        "rights": "UNESCO World Heritage Centre",
+        "requiredStatement": "UNESCO Nubian Salvage Campaign (1960–1980)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://micropasts.org/linked-art/egypt/unesco-nubia-campaign",
+        "type": "HumanMadeObject",
+        "_label": "Relocated Nubian Temple Complexes (Abu Simbel & Philae)",
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300007595",
+            "type": "Type",
+            "_label": "UNESCO Salvage Engineering Programme"
+          }
+        ],
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Relocation of Abu Simbel Temples 65 m above Lake Nasser (1964–1968)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Heritage Conservation Engineering"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "1964-01-01T00:00:00Z",
+              "end_of_the_end": "1968-09-22T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Group",
+                "_label": "Original Nubian Riverbank Cliff"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Artificial Concrete Dome Plateau (UNESCO / Egypt)"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Dismantling & Re-erection of Philae Temples on Agilkia Island (1972–1980)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "UNESCO World Heritage Inscription"
+              }
+            ],
+            "timespan": {
+              "begin_of_the_begin": "1972-01-01T00:00:00Z",
+              "end_of_the_end": "1980-03-10T00:00:00Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Group",
+                "_label": "Submerged Philae Island"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Agilkia Island UNESCO World Heritage Site"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "egy-40-grand-egyptian-museum",
+      "title": "The Grand Egyptian Museum (GEM) at the Giza Plateau",
+      "displayDate": "2024 – 2025",
+      "start": 1704067200000,
+      "end": 1735689600000,
+      "summary": "Overlooking the Giza Pyramids two kilometres away, the Grand Egyptian Museum unites over 100,000 artefacts — including the entire Tutankhamun collection and Khufu's reconstructed Solar Barque — alongside a world-class conservation centre.",
+      "location": {
+        "lng": 31.1194,
+        "lat": 29.9942,
+        "zoom": 14.8,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "media": {
+        "type": "map",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
+        "rights": "CC-BY-SA 4.0 / CC0 Open Heritage Authorities (Nomisma, Pleiades, UNESCO, Trismegistos, Wikipedia)",
+        "requiredStatement": "Grand Egyptian Museum & Wikipedia"
+      },
+      "raw": {
+        "__sourceFormat": "linked-places",
+        "period": "21st Century Heritage Conservation",
+        "source": "Grand Egyptian Museum & Wikipedia",
+        "links": [
+          {
+            "type": "Wikipedia",
+            "identifier": "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum"
+          }
+        ]
+      }
+    }
+  ]
+}

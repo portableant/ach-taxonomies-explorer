@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parsing &amp; Data Ingestion Adapters — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="ChronoManifest includes modular, pure-TypeScript adapters in src/adapters/ that can be used either automatically through &lt;ChronoManifest initialData={...} /&gt;, via the UI Ingest Dat" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html" aria-current="page">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Parsing &amp; Data Ingestion Adapters</h1>
+        
+        <p>ChronoManifest includes modular, pure-TypeScript adapters in <code>src/adapters/</code> that can be used either automatically through <code>&lt;ChronoManifest initialData={...} /&gt;</code>, via the UI <strong>Ingest Data</strong> modal, or programmatically in your own code.</p>
+<h3 id="programmatic-ingestion-api">Programmatic Ingestion API<a class="heading-anchor" href="#programmatic-ingestion-api" aria-label="Link to Programmatic Ingestion API">#</a></h3>
+<div class="code-block"><div class="code-header"><span class="code-lang">ts</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy ts code snippet">Copy</button></div><pre tabindex="0"><code class="language-ts">import {
+  ingestPayload,
+  ingestFromUrl,
+  resolveInitialDataset,
+  parseIIIF,
+  parseLinkedArt,
+  parseCSV,
+  parseNormalizedJSON,
+  parseFlexibleDate,
+} from &#39;./src&#39;;
+
+// Auto-detects IIIF, Linked Art JSON-LD, CSV text, or Normalized JSON
+const dataset = ingestPayload(rawInput, {
+  formatHint: &#39;auto&#39;, // &#39;auto&#39; | &#39;iiif&#39; | &#39;linked-art&#39; | &#39;csv&#39; | &#39;json&#39;
+  title: &#39;Optional Dataset Title&#39;,
+  sourceUrl: &#39;https://example.org/source.json&#39;,
+});
+
+// Fetch a remote CORS-enabled URL and normalize automatically
+const remoteDataset = await ingestFromUrl(
+  &#39;https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/manifest.json&#39;,
+);</code></pre></div>
+<h3 id="1-iiif-presentation-20-30-manifests-parseiiif">1. IIIF Presentation 2.0 &amp; 3.0 Manifests (<code>parseIIIF</code>)<a class="heading-anchor" href="#1-iiif-presentation-20-30-manifests-parseiiif" aria-label="Link to 1. IIIF Presentation 2.0 &amp; 3.0 Manifests (parseIIIF)">#</a></h3>
+<p>Implemented in <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/adapters/iiif.ts" target="_blank" rel="noreferrer">src/adapters/iiif.ts</a>.</p>
+<ul><li><strong>Detection:</strong> Matches <code>type</code> / <code>@type</code> (<code>Manifest</code>, <code>sc:Manifest</code>, <code>Collection</code>, <code>sc:Collection</code>) or <code>@context</code> containing <code>iiif.io/api/presentation</code>.</li><li><strong>Canvas Mapping:</strong> Maps each Canvas (<code>items[]</code> in v3, <code>sequences[0].canvases[]</code> in v2) to a <code>TimelineItem</code> with <code>media.type = &#39;iiif&#39;</code> and <code>media.targetId = canvas.id</code> (or W3C <code>#xywh=</code> annotation target when present). Falls back to a single manifest-level item if no canvases exist.</li><li><strong>Dates:</strong> Extracts canvas-level or manifest-level <code>navDate</code>, falling back to <code>metadata</code> entries whose label matches date keywords (<code>date</code>, <code>created</code>, <code>year</code>, <code>period</code>, <code>excavated</code>, etc.).</li><li><strong>Spatial (<code>navPlace</code> — GeoJSON &amp; WKT):</strong> Uses <code>extractNavPlaceSpatial()</code> (<a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/adapters/utils.ts" target="_blank" rel="noreferrer">src/adapters/utils.ts</a>) to extract <code>location</code> and polygon <code>footprint</code> from:<ul><li>Standard IIIF <code>navPlace</code> GeoJSON <code>FeatureCollection</code>, <code>Feature</code>, <code>Point</code>, <code>Polygon</code>, <code>MultiPolygon</code>, or <code>LineString</code>.</li><li><strong>WKT <code>navPlace</code></strong> as a direct WKT string (<code>&quot;POINT(lng lat)&quot;</code> / <code>&quot;POLYGON((...))&quot;</code>), or via <code>navPlace.wkt</code>, <code>navPlace.defined_by</code>, <code>navPlace.properties.wkt</code>, or <code>features[].defined_by</code> / <code>features[].properties.wkt</code>.</li></ul></li></ul>
+<div class="code-block"><div class="code-header"><span class="code-lang">json</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy json code snippet">Copy</button></div><pre tabindex="0"><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;http://iiif.io/api/extension/navplace/context.json&quot;,
+    &quot;http://iiif.io/api/presentation/3/context.json&quot;
+  ],
+  &quot;id&quot;: &quot;https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/manifest.json&quot;,
+  &quot;type&quot;: &quot;Manifest&quot;,
+  &quot;label&quot;: { &quot;en&quot;: [&quot;Laocoön — IIIF v3 with WKT navPlace&quot;] },
+  &quot;navDate&quot;: &quot;1946-01-15T00:00:00Z&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/canvas/1&quot;,
+      &quot;type&quot;: &quot;Canvas&quot;,
+      &quot;label&quot;: { &quot;en&quot;: [&quot;Front of Bronze (Getty Center)&quot;] },
+      &quot;navPlace&quot;: {
+        &quot;type&quot;: &quot;Feature&quot;,
+        &quot;defined_by&quot;: &quot;POLYGON((-118.4756 34.0769, -118.4735 34.0769, -118.4735 34.0784, -118.4756 34.0784, -118.4756 34.0769))&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/canvas/2&quot;,
+      &quot;type&quot;: &quot;Canvas&quot;,
+      &quot;label&quot;: { &quot;en&quot;: [&quot;El Greco Painting (National Gallery of Art)&quot;] },
+      &quot;navPlace&quot;: &quot;POINT(-77.0199025 38.8920717)&quot;
+    }
+  ]
+}</code></pre></div>
+<h3 id="2-linked-art-json-ld-cidoc-crm-parselinkedart">2. Linked Art JSON-LD / CIDOC-CRM (<code>parseLinkedArt</code>)<a class="heading-anchor" href="#2-linked-art-json-ld-cidoc-crm-parselinkedart" aria-label="Link to 2. Linked Art JSON-LD / CIDOC-CRM (parseLinkedArt)">#</a></h3>
+<p>Implemented in <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/adapters/linkedArt.ts" target="_blank" rel="noreferrer">src/adapters/linkedArt.ts</a>.</p>
+<ul><li><strong>Detection:</strong> Matches <code>&quot;@context&quot;</code> containing <code>linked.art</code> or CIDOC-CRM types (<code>HumanMadeObject</code>, <code>Activity</code>, <code>DigitalObject</code>, <code>Place</code>, <code>VisualItem</code>, <code>LinguisticObject</code>, <code>Production</code>, <code>Encounter</code>, <code>Set</code>, <code>Event</code>). Accepts a single object, an array of objects, <code>orderedItems</code>, or <code>@graph</code>.</li><li><strong>Title:</strong> Extracts from <code>_label</code>, falling back to <code>identified_by</code> entries with <code>type === &quot;Name&quot;</code>.</li><li><strong>Temporal:</strong> Extracts <code>start</code> and <code>end</code> from <code>produced_by.timespan</code>, <code>created_by.timespan</code>, <code>encountered_by.timespan</code>, or top-level <code>timespan</code> (<code>begin_of_the_begin</code>, <code>end_of_the_end</code>).</li><li><strong>Spatial:</strong> Extracts <code>location</code> and polygon <code>footprint</code> from <code>took_place_at</code>, <code>produced_by.took_place_at</code>, or <code>current_location</code>, parsing WKT <code>defined_by</code> (<code>POINT(lng lat)</code> / <code>POLYGON((...))</code>) or GeoJSON <code>geometry</code>.</li><li><strong>Automatic Media Routing:</strong> Inspects <code>representation</code>, <code>digitally_shown_by</code>, <code>subject_of</code>, and <code>access_point</code>:<ul><li><code>conforms_to</code> includes <code>iiif.io/api/presentation</code> → <code>media.type = &#39;iiif&#39;</code> (<code>@micropasts/iiif-viewer</code>)</li><li><code>format</code> is <code>model/gltf-binary</code> / <code>model/gltf+json</code> or URL ends in <code>.glb</code>/<code>.gltf</code> → <code>media.type = &#39;3d&#39;</code> (<code>@micropasts/glb-model-viewer</code>)</li><li><code>format</code> starts with <code>audio/</code> or <code>video/</code> (or media file extension) → <code>media.type = &#39;av&#39;</code> (HTML5 AV player)</li><li>Otherwise → <code>media.type = &#39;linked-art&#39;</code> (<code>@micropasts/linked-art-viewer</code> + <code>@micropasts/provenance-timeline</code>)</li></ul></li><li><strong>Provenance &amp; Graph Fields:</strong> Including <code>carried_out_by</code>, <code>made_of</code>, <code>dimension</code>, <code>changed_ownership_through</code> (<code>Acquisition</code> events with <code>transferred_title_from</code> / <code>transferred_title_to</code>), and <code>current_owner</code> populates both the D3 network graph and the custody gap timeline automatically.</li></ul>
+<div class="code-block"><div class="code-header"><span class="code-lang">json</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy json code snippet">Copy</button></div><pre tabindex="0"><code class="language-json">{
+  &quot;@context&quot;: &quot;https://linked.art/ns/v1/linked-art.json&quot;,
+  &quot;id&quot;: &quot;https://linked.art/example/object/acropolis-epigraphic-fragment.json&quot;,
+  &quot;type&quot;: &quot;HumanMadeObject&quot;,
+  &quot;_label&quot;: &quot;Acropolis Epigraphic Fragment&quot;,
+  &quot;produced_by&quot;: {
+    &quot;type&quot;: &quot;Production&quot;,
+    &quot;timespan&quot;: {
+      &quot;type&quot;: &quot;TimeSpan&quot;,
+      &quot;begin_of_the_begin&quot;: &quot;1874-06-10T00:00:00Z&quot;,
+      &quot;end_of_the_end&quot;: &quot;1879-09-22T23:59:59Z&quot;
+    },
+    &quot;carried_out_by&quot;: [{ &quot;type&quot;: &quot;Group&quot;, &quot;_label&quot;: &quot;Archaeological Society of Athens&quot; }],
+    &quot;took_place_at&quot;: [
+      { &quot;type&quot;: &quot;Place&quot;, &quot;_label&quot;: &quot;Acropolis of Athens&quot;, &quot;defined_by&quot;: &quot;POINT(23.7257 37.9715)&quot; }
+    ]
+  },
+  &quot;changed_ownership_through&quot;: [
+    {
+      &quot;type&quot;: &quot;Acquisition&quot;,
+      &quot;_label&quot;: &quot;Bequest to Epigraphical Museum, 1908&quot;,
+      &quot;classified_as&quot;: [{ &quot;type&quot;: &quot;Type&quot;, &quot;_label&quot;: &quot;Gift&quot; }],
+      &quot;timespan&quot;: { &quot;begin_of_the_begin&quot;: &quot;1908-11-02T00:00:00Z&quot; },
+      &quot;transferred_title_from&quot;: [{ &quot;type&quot;: &quot;Person&quot;, &quot;_label&quot;: &quot;Unknown&quot; }],
+      &quot;transferred_title_to&quot;: [{ &quot;type&quot;: &quot;Group&quot;, &quot;_label&quot;: &quot;Epigraphical Museum, Athens&quot; }]
+    }
+  ],
+  &quot;current_owner&quot;: [{ &quot;type&quot;: &quot;Group&quot;, &quot;_label&quot;: &quot;Epigraphical Museum, Athens&quot; }]
+}</code></pre></div>
+<h3 id="3-csv-tabular-data-parsecsv">3. CSV Tabular Data (<code>parseCSV</code>)<a class="heading-anchor" href="#3-csv-tabular-data-parsecsv" aria-label="Link to 3. CSV Tabular Data (parseCSV)">#</a></h3>
+<p>Implemented in <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/adapters/csv.ts" target="_blank" rel="noreferrer">src/adapters/csv.ts</a> using an RFC-4180 compliant parser that handles UTF-8 BOM, quoted fields containing commas/newlines, and escaped <code>&quot;&quot;</code> quotes.</p>
+<h4 id="supported-columns-case-insensitive">Supported Columns (Case-Insensitive)<a class="heading-anchor" href="#supported-columns-case-insensitive" aria-label="Link to Supported Columns (Case-Insensitive)">#</a></h4>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Field</th><th scope="col">Accepted Header Aliases</th></tr></thead><tbody><tr><td><code>id</code></td><td><code>id</code>, <code>identifier</code></td></tr><tr><td><code>title</code></td><td><code>title</code>, <code>name</code>, <code>label</code></td></tr><tr><td><code>start</code></td><td><code>start</code>, <code>date</code>, <code>startdate</code>, <code>year</code>, <code>navdate</code></td></tr><tr><td><code>end</code></td><td><code>end</code>, <code>enddate</code></td></tr><tr><td><code>displayDate</code></td><td><code>displaydate</code>, <code>datelabel</code></td></tr><tr><td><code>lat</code> / <code>lng</code></td><td><code>lat</code>, <code>latitude</code> / <code>lng</code>, <code>lon</code>, <code>long</code>, <code>longitude</code></td></tr><tr><td>Camera</td><td><code>zoom</code>, <code>pitch</code>, <code>bearing</code></td></tr><tr><td><code>media.type</code></td><td><code>type</code>, <code>mediatype</code>, <code>format</code> (optional — inferred from URL extension if omitted)</td></tr><tr><td><code>media.sourceUrl</code></td><td><code>sourceurl</code>, <code>url</code>, <code>mediaurl</code>, <code>manifest</code>, <code>src</code></td></tr><tr><td><code>media.targetId</code></td><td><code>targetid</code>, <code>canvas</code>, <code>target</code>, <code>region</code></td></tr><tr><td><code>summary</code></td><td><code>summary</code>, <code>description</code>, <code>notes</code></td></tr><tr><td><code>footprint</code></td><td><code>footprint</code>, <code>polygon</code>, <code>wkt</code> (accepts WKT <code>POLYGON((...))</code> or JSON <code>[[lng,lat],...]</code>)</td></tr><tr><td>Attribution</td><td><code>rights</code>, <code>license</code>, <code>requiredstatement</code>, <code>attribution</code>, <code>credit</code></td></tr></tbody></table></div>
+<h4 id="automatic-media-inference-when-type-is-blank">Automatic Media Inference (when <code>type</code> is blank)<a class="heading-anchor" href="#automatic-media-inference-when-type-is-blank" aria-label="Link to Automatic Media Inference (when type is blank)">#</a></h4>
+<ul><li><code>.glb</code> / <code>.gltf</code> → <code>&#39;3d&#39;</code></li><li><code>.mp3</code>, <code>.wav</code>, <code>.ogg</code>, <code>.m4a</code>, <code>.flac</code>, <code>.mp4</code>, <code>.webm</code>, <code>.mov</code>, <code>.m3u8</code> → <code>&#39;av&#39;</code></li><li>URL contains <code>iiif</code>, ends with <code>/manifest</code>, <code>manifest.json</code>, or <code>.json</code> → <code>&#39;iiif&#39;</code></li><li>Otherwise → <code>&#39;map&#39;</code> (tagged <code>raw.__sourceFormat = &#39;csv&#39;</code> so the header displays the <code>CSV</code> badge)</li></ul>
+<div class="code-block"><div class="code-header"><span class="code-lang">csv</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy csv code snippet">Copy</button></div><pre tabindex="0"><code class="language-csv">id,title,start,end,lat,lng,type,sourceUrl,summary
+csv-1,&quot;Hadrian&#39;s Wall — Housesteads Survey&quot;,1884-06-01,1888-10-15,55.0131,-2.3312,map,urn:survey:housesteads,&quot;Excavation ledger of granaries, barracks, and Milecastle 37.&quot;
+csv-2,&quot;Bodleian Folio (Inferred IIIF)&quot;,1898-03-12,,51.7540,-1.2544,,https://iiif.bodleian.ox.ac.uk/iiif/manifest/e32a277e-91e2-4a6d-8ba6-cc4bad230410.json,&quot;Manifest URL inferred as IIIF.&quot;
+csv-3,&quot;Egyptian Coffin (Inferred 3D)&quot;,1915-07-04,1919-09-01,30.0478,31.2336,,https://museologi.st/static/d68462e1ea1bd220c1537e6ea913297b/garlanded_cartonnage_with_coffin_base.glb,&quot;GLB URL inferred as 3D.&quot;</code></pre></div>
+<h3 id="4-linked-places-geojson-parselinkedplaces-peripleo-locolligo">4. Linked Places GeoJSON (<code>parseLinkedPlaces</code> / Peripleo &amp; Locolligo)<a class="heading-anchor" href="#4-linked-places-geojson-parselinkedplaces-peripleo-locolligo" aria-label="Link to 4. Linked Places GeoJSON (parseLinkedPlaces / Peripleo &amp; Locolligo)">#</a></h3>
+<p>Implemented in <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/adapters/linkedPlaces.ts" target="_blank" rel="noreferrer">src/adapters/linkedPlaces.ts</a>.</p>
+<p>Supports both <strong>Peripleo / Locolligo</strong> Linked Places GeoJSON (<code>@context: &quot;...linkedplaces.jsonld&quot;</code>, <code>indexing</code> Schema.org Dataset metadata, <code>properties.when: &quot;&gt;=730&quot;</code>, <code>types[]</code>, <code>links[]</code>, nullable <code>geometry</code>) and <strong>Linked Places 1.1</strong> (<code>when.timespans[]</code>, <code>names[]</code>, <code>geometries[]</code>, <code>depictions[]</code>):</p>
+<ul><li>Undated features anchor cleanly inside the collection&#39;s <code>indexing.temporalCoverage</code> (or median dated year) instead of distorting the timeline span.</li><li><strong>Dense Gazetteer Performance (&gt; 40 / &gt; 60 places):</strong> When loading large Linked Places collections (e.g. 72–500+ sites), <code>SlidingTimeline</code> automatically enables <strong>viewport virtualization</strong> and <strong>temporal cluster stacking</strong> (<code>+N</code> click-to-cycle badges, expanding as you zoom in), while <code>SpatialMap</code> switches to <strong>MapLibre GL WebGL point clustering</strong> with click-to-zoom clusters and a single highlighted active marker (omitting spiderweb trajectory lines).</li></ul>
+<h3 id="5-normalized-json-parsenormalizedjson-flexible-date-parsing">5. Normalized JSON (<code>parseNormalizedJSON</code>) &amp; Flexible Date Parsing<a class="heading-anchor" href="#5-normalized-json-parsenormalizedjson-flexible-date-parsing" aria-label="Link to 5. Normalized JSON (parseNormalizedJSON) &amp; Flexible Date Parsing">#</a></h3>
+<p>Implemented in <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/adapters/index.ts" target="_blank" rel="noreferrer">src/adapters/index.ts</a> and <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/adapters/utils.ts" target="_blank" rel="noreferrer">src/adapters/utils.ts</a>.</p>
+<p>Accepts either a bare <code>TimelineItem[]</code> array or a <code>{ title, subtitle?, items: TimelineItem[] }</code> wrapper. <code>parseFlexibleDate()</code> accepts:</p>
+<ul><li>Unix millisecond timestamps (<code>-2556057600000</code>)</li><li>ISO-8601 dates (<code>&quot;1889-04-04&quot;</code>, <code>&quot;1874-06-10T00:00:00Z&quot;</code>) and negative ISO years (<code>&quot;-0450-01-01&quot;</code>)</li><li>Plain years (<code>1892</code>, <code>&quot;1892&quot;</code>) and Peripleo/Linked Places qualifiers (<code>&quot;&gt;=730&quot;</code>, <code>&quot;&lt;=800&quot;</code>, <code>&quot;~680&quot;</code>, <code>&quot;350/855&quot;</code>)</li><li>Year ranges (<code>&quot;1889 – 1894&quot;</code>, <code>&quot;1889-1894&quot;</code>, <code>&quot;-500/-200&quot;</code>)</li><li>BCE dates (<code>&quot;450 BCE&quot;</code>, <code>&quot;c. 1200 BC&quot;</code>)</li></ul>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./normalized-data-schema.html"><span class="pager-dir">← Previous</span><span class="pager-title">Normalized Data Schema</span></a><a class="pager-link next" href="./bidirectional-event-bus.html"><span class="pager-dir">Next →</span><span class="pager-title">Bidirectional Event Bus</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      <aside class="toc" aria-label="On this page"><div class="sidebar-label">On This Page</div><ul class="toc-list"><li class="toc-item depth-3"><a href="#programmatic-ingestion-api">Programmatic Ingestion API</a></li><li class="toc-item depth-3"><a href="#1-iiif-presentation-20-30-manifests-parseiiif">1. IIIF Presentation 2.0 &amp; 3.0 Manifests (parseIIIF)</a></li><li class="toc-item depth-3"><a href="#2-linked-art-json-ld-cidoc-crm-parselinkedart">2. Linked Art JSON-LD / CIDOC-CRM (parseLinkedArt)</a></li><li class="toc-item depth-3"><a href="#3-csv-tabular-data-parsecsv">3. CSV Tabular Data (parseCSV)</a></li><li class="toc-item depth-4"><a href="#supported-columns-case-insensitive">Supported Columns (Case-Insensitive)</a></li><li class="toc-item depth-4"><a href="#automatic-media-inference-when-type-is-blank">Automatic Media Inference (when type is blank)</a></li><li class="toc-item depth-3"><a href="#4-linked-places-geojson-parselinkedplaces-peripleo-locolligo">4. Linked Places GeoJSON (parseLinkedPlaces / Peripleo &amp; Locolligo)</a></li><li class="toc-item depth-3"><a href="#5-normalized-json-parsenormalizedjson-flexible-date-parsing">5. Normalized JSON (parseNormalizedJSON) &amp; Flexible Date Parsing</a></li></ul></aside>
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

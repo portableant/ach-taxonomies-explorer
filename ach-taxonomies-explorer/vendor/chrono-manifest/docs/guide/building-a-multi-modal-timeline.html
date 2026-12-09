@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Building a Multi-Modal Timeline — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="You do not have to stick to a single format per timeline. ChronoManifest is designed to combine IIIF Manifests, 3D .glb models, Linked Art JSON-LD, AV streams, and CSV/Map points o" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html" aria-current="page">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Building a Multi-Modal Timeline (Mixed Resource Types)</h1>
+        
+        <p>You do <strong>not</strong> have to stick to a single format per timeline. ChronoManifest is designed to combine <strong>IIIF Manifests</strong>, <strong>3D <code>.glb</code> models</strong>, <strong>Linked Art JSON-LD</strong>, <strong>AV streams</strong>, and <strong>CSV/Map points</strong> on the same synchronized timeline and map. There are three ways to assemble a mixed timeline:</p>
+<h3 id="method-a-paste-a-mixed-set-of-resources-at-once">Method A — Paste a Mixed Set of Resources at Once<a class="heading-anchor" href="#method-a-paste-a-mixed-set-of-resources-at-once" aria-label="Link to Method A — Paste a Mixed Set of Resources at Once">#</a></h3>
+<p>Open <strong>Ingest Data → Paste Set</strong> (or pass the same payload to <code>&lt;ChronoManifest initialData={...} /&gt;</code>) using any of these three multi-modal formats:</p>
+<h4 id="1-paste-a-mixed-normalized-json-set-full-control">1. Paste a Mixed Normalized JSON Set (Full Control)<a class="heading-anchor" href="#1-paste-a-mixed-normalized-json-set-full-control" aria-label="Link to 1. Paste a Mixed Normalized JSON Set (Full Control)">#</a></h4>
+<p>Each entry in <code>items</code> can have a different <code>media.type</code> (<code>iiif</code>, <code>3d</code>, <code>av</code>, <code>linked-art</code>, <code>map</code>), and <code>start</code>/<code>end</code> accept ISO strings, years, ranges, BCE dates, or Unix ms timestamps:</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">json</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy json code snippet">Copy</button></div><pre tabindex="0"><code class="language-json">{
+  &quot;title&quot;: &quot;Mixed Expedition Dossier&quot;,
+  &quot;subtitle&quot;: &quot;IIIF + 3D GLB + Linked Art + AV + Map&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;folio-1&quot;,
+      &quot;title&quot;: &quot;Bodleian Kalighat Painting (IIIF)&quot;,
+      &quot;start&quot;: &quot;1875-01-01&quot;,
+      &quot;location&quot;: { &quot;lng&quot;: -1.2544, &quot;lat&quot;: 51.7540, &quot;zoom&quot;: 15 },
+      &quot;media&quot;: {
+        &quot;type&quot;: &quot;iiif&quot;,
+        &quot;sourceUrl&quot;: &quot;https://iiif.bodleian.ox.ac.uk/iiif/manifest/e32a277e-91e2-4a6d-8ba6-cc4bad230410.json&quot;,
+        &quot;targetId&quot;: &quot;https://iiif.bodleian.ox.ac.uk/iiif/canvas/e58b8c60-005c-4c41-a22f-07d49cb25ede.json&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;coffin-3d&quot;,
+      &quot;title&quot;: &quot;Garlanded Egyptian Coffin (3D GLB)&quot;,
+      &quot;start&quot;: &quot;1889-04-04&quot;,
+      &quot;end&quot;: &quot;1894-09-18&quot;,
+      &quot;location&quot;: { &quot;lng&quot;: 31.2336, &quot;lat&quot;: 30.0478, &quot;zoom&quot;: 16 },
+      &quot;media&quot;: {
+        &quot;type&quot;: &quot;3d&quot;,
+        &quot;sourceUrl&quot;: &quot;https://museologi.st/static/d68462e1ea1bd220c1537e6ea913297b/garlanded_cartonnage_with_coffin_base.glb&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;acropolis-crm&quot;,
+      &quot;title&quot;: &quot;Acropolis Inscription (Linked Art)&quot;,
+      &quot;start&quot;: &quot;1902&quot;,
+      &quot;location&quot;: { &quot;lng&quot;: 23.7257, &quot;lat&quot;: 37.9715 },
+      &quot;media&quot;: {
+        &quot;type&quot;: &quot;linked-art&quot;,
+        &quot;sourceUrl&quot;: &quot;https://linked.art/example/object/acropolis.json&quot;
+      },
+      &quot;raw&quot;: {
+        &quot;@context&quot;: &quot;https://linked.art/ns/v1/linked-art.json&quot;,
+        &quot;type&quot;: &quot;HumanMadeObject&quot;,
+        &quot;_label&quot;: &quot;Acropolis Inscription&quot;,
+        &quot;current_owner&quot;: [{ &quot;type&quot;: &quot;Group&quot;, &quot;_label&quot;: &quot;Epigraphical Museum, Athens&quot; }]
+      }
+    },
+    {
+      &quot;id&quot;: &quot;field-video&quot;,
+      &quot;title&quot;: &quot;Salisbury Field Footage (AV)&quot;,
+      &quot;start&quot;: &quot;1934-09-01&quot;,
+      &quot;end&quot;: &quot;1938-11-30&quot;,
+      &quot;location&quot;: { &quot;lng&quot;: -1.8262, &quot;lat&quot;: 51.1789 },
+      &quot;media&quot;: {
+        &quot;type&quot;: &quot;av&quot;,
+        &quot;sourceUrl&quot;: &quot;https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4&quot;,
+        &quot;targetId&quot;: &quot;#t=0,5&quot;
+      }
+    }
+  ]
+}</code></pre></div>
+<h4 id="2-paste-a-mixed-csv-set-fastest-for-spreadsheets">2. Paste a Mixed CSV Set (Fastest for Spreadsheets)<a class="heading-anchor" href="#2-paste-a-mixed-csv-set-fastest-for-spreadsheets" aria-label="Link to 2. Paste a Mixed CSV Set (Fastest for Spreadsheets)">#</a></h4>
+<p>Leave the <code>type</code> column blank to auto-detect each row&#39;s viewer from its URL extension (<code>.json</code> / manifest → <strong>IIIF</strong>, <code>.glb</code>/<code>.gltf</code> → <strong>3D</strong>, <code>.mp4</code>/<code>.mp3</code> → <strong>AV</strong>, otherwise <strong>Map/CSV</strong>):</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">csv</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy csv code snippet">Copy</button></div><pre tabindex="0"><code class="language-csv">id,title,start,end,lat,lng,type,sourceUrl,summary
+1,&quot;Housesteads Fort Survey&quot;,1884-06-01,1888-10-15,55.0131,-2.3312,map,urn:survey:housesteads,&quot;Tabular site point.&quot;
+2,&quot;Bodleian Painted Folio&quot;,1898-03-12,,51.7540,-1.2544,,https://iiif.bodleian.ox.ac.uk/iiif/manifest/e32a277e-91e2-4a6d-8ba6-cc4bad230410.json,&quot;Auto-routed to IIIF viewer.&quot;
+3,&quot;Cairo Garlanded Coffin&quot;,1915-07-04,1919-09-01,30.0478,31.2336,,https://museologi.st/static/d68462e1ea1bd220c1537e6ea913297b/garlanded_cartonnage_with_coffin_base.glb,&quot;Auto-routed to 3D GLB viewer.&quot;
+4,&quot;Avebury Field Footage&quot;,1928-08-19,1932-05-01,51.4286,-1.8542,,https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4,&quot;Auto-routed to AV player.&quot;</code></pre></div>
+<h4 id="3-paste-a-mixed-linked-art-json-ld-array">3. Paste a Mixed Linked Art JSON-LD Array<a class="heading-anchor" href="#3-paste-a-mixed-linked-art-json-ld-array" aria-label="Link to 3. Paste a Mixed Linked Art JSON-LD Array">#</a></h4>
+<p>Paste a JSON array <code>[ { ... }, { ... } ]</code> of Linked Art entities. ChronoManifest automatically routes each object to <code>@micropasts/iiif-viewer</code>, <code>@micropasts/glb-model-viewer</code>, HTML5 AV, or <code>@micropasts/linked-art-viewer</code> + <code>@micropasts/provenance-timeline</code> based on its <code>representation</code> / <code>digitally_shown_by</code> block.</p>
+<h3 id="method-b-add-resources-one-by-one-in-the-interface">Method B — Add Resources One by One in the Interface<a class="heading-anchor" href="#method-b-add-resources-one-by-one-in-the-interface" aria-label="Link to Method B — Add Resources One by One in the Interface">#</a></h3>
+<p>Use the <strong>Ingest Data</strong> button in the top header bar to assemble a timeline incrementally:</p>
+<ol><li><strong>Using the <code>Replace</code> / <code>Append</code> Toggle (Paste Set, Fetch URL, or Upload):</strong><ul><li>Load your first resource (e.g., fetch an IIIF Manifest URL with <strong>Replace</strong> selected).</li><li>Open <strong>Ingest Data</strong> again, switch the mode pill in the modal tab bar from <strong>Replace</strong> to <strong>Append</strong>, and paste a Linked Art JSON-LD record, fetch a second IIIF manifest URL, or upload a CSV file.</li><li>ChronoManifest merges the incoming records with the active timeline, deduplicates IDs automatically, re-sorts all items chronologically by <code>start</code>, updates the map trajectory, and focuses the newly appended item.</li></ul></li><li><strong>Using the <code>Add Item</code> Form (Single Resource Builder — including Remote Video &amp; WebVTT):</strong><ul><li>Click <strong>Ingest Data → Add Item</strong> (defaults to <strong>Append</strong> mode).</li><li>Enter <strong>Title</strong>, <strong>Resource Type</strong> (or leave on <em>Auto-detect from URL</em>), <strong>Resource URL</strong> (IIIF manifest, <code>.glb</code>, remote video/audio <code>.mp4</code>/<code>.webm</code>/<code>.mov</code>/<code>.ogv</code>/<code>.m4v</code>/<code>.mp3</code>, or Linked Art URI), optional <strong>Target / Fragment</strong> (<code>#xywh=...</code> or <code>#t=0,10</code>), <strong>Start / End Date</strong>, <strong>Latitude / Longitude</strong> or <strong>WKT <code>navPlace</code> / <code>POLYGON((...))</code></strong>, and <strong>Summary</strong>.</li><li><strong>Video / Audio &amp; WebVTT Captions:</strong> Whenever <strong>Audio / Video (AV)</strong> is selected—or automatically inferred from a remote video/audio URL—an extra fieldset appears with:<ul><li><strong>Media Format / MIME Type</strong> (optional override for extensionless remote video/audio endpoints, e.g. <code>video/mp4</code>, <code>video/webm</code>, <code>video/ogg</code>, <code>audio/mpeg</code>),</li><li><strong>Poster Image URL</strong> (<code>posterUrl</code>),</li><li><strong>Remote WebVTT Captions URL</strong> (<code>vttUrl</code>, automatically fetched into the interactive synchronized transcript panel when CORS permits), and</li><li><strong>Inline WebVTT Content</strong> (<code>vttContent</code>) with a <strong>Load <code>.vtt</code> file</strong> picker. Pasted cues (including SRT comma timestamps) are automatically normalized with a <code>WEBVTT</code> header via <code>normalizeWebVtt()</code> and rendered as a same-origin <code>blob:</code> track so remote videos without CORS headers still play cleanly with captions.</li></ul></li><li>Click <strong>Add Item to Timeline</strong> and repeat for each additional resource.</li></ul></li></ol>
+<h3 id="method-c-combine-multiple-formats-programmatically-in-code">Method C — Combine Multiple Formats Programmatically in Code<a class="heading-anchor" href="#method-c-combine-multiple-formats-programmatically-in-code" aria-label="Link to Method C — Combine Multiple Formats Programmatically in Code">#</a></h3>
+<p>Compose outputs from any combination of adapters and pass the merged <code>ChronoDataset</code> into <code>&lt;ChronoManifest initialData={...} /&gt;</code>:</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">tsx</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy tsx code snippet">Copy</button></div><pre tabindex="0"><code class="language-tsx">import {
+  ChronoManifest,
+  ingestFromUrl,
+  parseCSV,
+  parseIIIF,
+  parseLinkedArt,
+  type ChronoDataset,
+  type TimelineItem,
+} from &#39;./src&#39;;
+
+async function buildCombinedDataset(
+  iiifJson: Record&lt;string, any&gt;,
+  linkedArtJson: unknown,
+  csvText: string,
+): Promise&lt;ChronoDataset&gt; {
+  const fromIiif = parseIIIF(iiifJson);
+  const fromLinkedArt = parseLinkedArt(linkedArtJson);
+  const fromCsv = parseCSV(csvText);
+  const fromRemoteUrl = await ingestFromUrl(
+    &#39;https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/manifest.json&#39;,
+  );
+
+  const single3dItem: TimelineItem = {
+    id: &#39;cairo-coffin-3d&#39;,
+    title: &#39;Garlanded Egyptian Coffin&#39;,
+    displayDate: &#39;1889 – 1894&#39;,
+    start: Date.UTC(1889, 3, 4),
+    end: Date.UTC(1894, 9, 18),
+    location: { lng: 31.2336, lat: 30.0478, zoom: 16, pitch: 55 },
+    media: {
+      type: &#39;3d&#39;,
+      sourceUrl:
+        &#39;https://museologi.st/static/d68462e1ea1bd220c1537e6ea913297b/garlanded_cartonnage_with_coffin_base.glb&#39;,
+    },
+  };
+
+  const items = [
+    ...fromIiif.items,
+    ...fromLinkedArt.items,
+    ...fromCsv.items,
+    ...fromRemoteUrl.items,
+    single3dItem,
+  ].sort((a, b) =&gt; a.start - b.start);
+
+  return {
+    id: &#39;combined-archive&#39;,
+    title: &#39;Combined Multi-Modal Archive&#39;,
+    subtitle: `${items.length} synchronized records`,
+    format: &#39;mixed&#39;,
+    items,
+  };
+}</code></pre></div>
+<h3 id="exporting-your-timeline-to-json">Exporting Your Timeline to JSON<a class="heading-anchor" href="#exporting-your-timeline-to-json" aria-label="Link to Exporting Your Timeline to JSON">#</a></h3>
+<p>Once you have assembled a timeline (via presets, pasted sets, URLs, or adding items one by one), you can export it as a clean, re-ingestible Normalized <code>ChronoDataset</code> JSON file:</p>
+<ul><li><strong>In the UI:</strong> Click <strong>Export JSON</strong> in the top header bar to download <code>&lt;dataset-title&gt;.chronomanifest.json</code>.</li><li><strong>Programmatically:</strong></li></ul>
+<div class="code-block"><div class="code-header"><span class="code-lang">ts</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy ts code snippet">Copy</button></div><pre tabindex="0"><code class="language-ts">  import {
+    serializeTimelineJSON,
+    downloadTimelineJSON,
+    buildExportableDataset,
+  } from &#39;./src&#39;;
+
+  // Returns a clean, pretty-printed JSON string (strips internal __rawManifest caches)
+  const jsonText = serializeTimelineJSON(dataset, {
+    pretty: true,       // default: true
+    includeRaw: true,   // default: true (set false for minimal TimelineItem[] output)
+  });
+
+  // Triggers a browser download and returns the serialized JSON string
+  downloadTimelineJSON(dataset, {
+    filename: &#39;my-expedition.chronomanifest.json&#39;,
+  });</code></pre></div>
+<p>Exported files round-trip directly back into <strong>Ingest Data → Paste Set / Upload</strong> or <code>&lt;ChronoManifest initialData={...} /&gt;</code>.</p>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./instantiation-props.html"><span class="pager-dir">← Previous</span><span class="pager-title">Instantiation &amp; Props</span></a><a class="pager-link next" href="./normalized-data-schema.html"><span class="pager-dir">Next →</span><span class="pager-title">Normalized Data Schema</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      <aside class="toc" aria-label="On this page"><div class="sidebar-label">On This Page</div><ul class="toc-list"><li class="toc-item depth-3"><a href="#method-a-paste-a-mixed-set-of-resources-at-once">Method A — Paste a Mixed Set of Resources at Once</a></li><li class="toc-item depth-4"><a href="#1-paste-a-mixed-normalized-json-set-full-control">1. Paste a Mixed Normalized JSON Set (Full Control)</a></li><li class="toc-item depth-4"><a href="#2-paste-a-mixed-csv-set-fastest-for-spreadsheets">2. Paste a Mixed CSV Set (Fastest for Spreadsheets)</a></li><li class="toc-item depth-4"><a href="#3-paste-a-mixed-linked-art-json-ld-array">3. Paste a Mixed Linked Art JSON-LD Array</a></li><li class="toc-item depth-3"><a href="#method-b-add-resources-one-by-one-in-the-interface">Method B — Add Resources One by One in the Interface</a></li><li class="toc-item depth-3"><a href="#method-c-combine-multiple-formats-programmatically-in-code">Method C — Combine Multiple Formats Programmatically in Code</a></li><li class="toc-item depth-3"><a href="#exporting-your-timeline-to-json">Exporting Your Timeline to JSON</a></li></ul></aside>
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

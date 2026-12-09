@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deploying to GitHub Pages — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="1. Build the static bundle and synced documentation pages into docs/:
+   ``bash
+   npm run build:docs
+   `
+   This outputs the interactive example at docs/index.html (with relative" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html" aria-current="page">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Deploying to GitHub Pages</h1>
+        
+        <ol><li>Build the static bundle and synced documentation pages into <code>docs/</code>:</li></ol>
+<div class="code-block"><div class="code-header"><span class="code-lang">bash</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy bash code snippet">Copy</button></div><pre tabindex="0"><code class="language-bash">   npm run build:docs</code></pre></div>
+<p>This outputs the interactive example at <code>docs/index.html</code> (with relative-path <code>./assets/...</code>, split vendor chunks, deduplicated MapLibre worker and Draco decoders, and zero Rollup/Vite warnings), the multi-page documentation site generated from <code>README.md</code> at <code>docs/guide/</code> (with repo-relative source links automatically resolved to GitHub), and <code>docs/.nojekyll</code>.</p>
+<ol><li><strong>Automatic README → Docs Synchronization:</strong><ul><li><strong>During local development (<code>npm run dev</code>):</strong> Vite automatically watches <code>README.md</code>, regenerates <code>docs/guide/</code> on every save, and serves the documentation live at <code>/guide/index.html</code>.</li><li><strong>On demand:</strong> Run <code>npm run docs:sync</code> anytime to regenerate <code>docs/guide/</code> from <code>README.md</code> without rebuilding the Vite bundle.</li><li><strong>On GitHub (<code>main</code> pushes):</strong> <code>.github/workflows/sync-docs.yml</code> automatically runs <code>npm run docs:sync</code> whenever <code>README.md</code> is updated and commits any changed pages under <code>docs/guide/</code>.</li></ul></li><li>Commit and push <code>docs/</code>.</li><li>In your GitHub repository go to <strong>Settings → Pages → Build and deployment</strong>, set <strong>Source</strong> to <strong>Deploy from a branch</strong>, and select your branch + <strong><code>/docs</code></strong>.</li></ol>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./profiling-application-memory-webgl.html"><span class="pager-dir">← Previous</span><span class="pager-title">Profiling Application Memory &amp; WebGL</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

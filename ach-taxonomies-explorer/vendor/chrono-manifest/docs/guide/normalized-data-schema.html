@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Normalized Data Schema — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="All adapters normalize incoming records into the canonical TypeScript types defined in src/types.ts:" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html" aria-current="page">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Normalized Data Schema (TimelineItem &amp; ChronoDataset)</h1>
+        
+        <p>All adapters normalize incoming records into the canonical TypeScript types defined in <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/src/types.ts" target="_blank" rel="noreferrer">src/types.ts</a>:</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">ts</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy ts code snippet">Copy</button></div><pre tabindex="0"><code class="language-ts">export type MediaType = &#39;iiif&#39; | &#39;3d&#39; | &#39;av&#39; | &#39;map&#39; | &#39;linked-art&#39;;
+
+export interface TimelineItem {
+  id: string;
+  title: string;
+  displayDate: string;          // Human-readable date or range (e.g., &quot;1889 – 1894&quot;)
+  start: number;                // Unix timestamp in milliseconds
+  end?: number;                 // Optional end timestamp (ms) for timeline duration bars
+  summary?: string;
+  location?: {
+    lng: number;                // WGS84 longitude
+    lat: number;                // WGS84 latitude
+    zoom?: number;
+    pitch?: number;
+    bearing?: number;
+  };
+  footprint?: number[][];       // Optional GeoJSON Polygon ring [[lng, lat], ...]
+  media: {
+    type: MediaType;
+    sourceUrl: string;          // IIIF Manifest URL, .glb/.gltf URL, AV URL, or Linked Art URI
+    targetId?: string;          // IIIF Canvas ID, #xywh=x,y,w,h region, or #t=start,end fragment
+    rights?: string;
+    requiredStatement?: string;
+    vttUrl?: string;            // Optional WebVTT caption URL for AV items
+    vttContent?: string;        // Optional inline WebVTT text for AV items
+    posterUrl?: string;         // Optional video poster image URL
+    mimeType?: string;          // Optional MIME hint (e.g., &#39;audio/mpeg&#39;, &#39;video/mp4&#39;)
+  };
+  raw?: Record&lt;string, any&gt;;    // Original source payload (used by Provenance Drawer, 3D paradata, and Linked Art viewers)
+}
+
+export interface ChronoDataset {
+  id: string;
+  title: string;
+  subtitle: string;
+  format: &#39;mixed&#39; | &#39;iiif&#39; | &#39;linked-art&#39; | &#39;csv&#39; | &#39;json&#39;;
+  items: TimelineItem[];
+}</code></pre></div>
+<h3 id="special-raw-media-conventions">Special <code>raw</code> &amp; <code>media</code> Conventions<a class="heading-anchor" href="#special-raw-media-conventions" aria-label="Link to Special raw &amp; media Conventions">#</a></h3>
+<ul><li><strong>3D Paradata &amp; Scale Calibration (<code>media.type === &#39;3d&#39;</code>):</strong><ul><li><code>raw.knownMaxDimensionMm</code> (<code>number</code>): Calibrates physical scale in <code>@micropasts/glb-model-viewer</code>.</li><li><code>raw.paradata</code>: Structured <code>Paradata</code> object (<code>title</code>, <code>recordId</code>, <code>objectMetadata</code>, <code>labNotes</code>, etc.) displayed in the 3D viewer&#39;s paradata drawer.</li></ul></li><li><strong>IIIF Spatial Targeting (<code>media.type === &#39;iiif&#39;</code>):</strong><ul><li><code>media.targetId</code>: Pass a Canvas URI (e.g., <code>https://.../canvas/1</code>) or append <code>#xywh=x,y,w,h</code> to focus directly on a region inside <code>@micropasts/iiif-viewer</code>.</li></ul></li><li><strong>AV Fragments &amp; Captions (<code>media.type === &#39;av&#39;</code>):</strong><ul><li><code>media.targetId</code>: <code>#t=start,end</code> seeks the HTML5 media element to <code>start</code> seconds on load.</li><li><code>media.vttContent</code> or <code>media.vttUrl</code>: Attaches synchronized <code>&lt;track kind=&quot;captions&quot; /&gt;</code> cues and renders an interactive clickable transcript.</li></ul></li></ul>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./building-a-multi-modal-timeline.html"><span class="pager-dir">← Previous</span><span class="pager-title">Building a Multi-Modal Timeline</span></a><a class="pager-link next" href="./parsing-data-ingestion-adapters.html"><span class="pager-dir">Next →</span><span class="pager-title">Parsing &amp; Data Ingestion Adapters</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      <aside class="toc" aria-label="On this page"><div class="sidebar-label">On This Page</div><ul class="toc-list"><li class="toc-item depth-3"><a href="#special-raw-media-conventions">Special raw &amp; media Conventions</a></li></ul></aside>
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>

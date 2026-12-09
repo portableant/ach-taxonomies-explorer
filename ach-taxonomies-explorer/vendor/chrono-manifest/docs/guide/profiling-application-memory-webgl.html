@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profiling Application Memory &amp; WebGL — ChronoManifest (@micropasts/chrono-manifest) Docs</title>
+    <meta name="description" content="ChronoManifest includes an automated Chromium + Chrome DevTools Protocol (CDP) profiler at scripts/profile-memory-webgl.mjs that instruments both application memory (retained JS he" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="./docs.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('chronomanifest:theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation content</a>
+    <div id="docs-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="docs-menu-toggle"
+          type="button"
+          class="btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation navigation"
+        >
+          Menu
+        </button>
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">CM</span>
+          <span>ChronoManifest</span>
+          <span class="brand-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <label class="sr-only" for="docs-search-input">Search documentation</label>
+          <input
+            id="docs-search-input"
+            type="search"
+            class="search-input"
+            placeholder="Search docs (press /)…"
+            autocomplete="off"
+          />
+          <div id="docs-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button id="docs-theme-toggle" type="button" class="btn" aria-pressed="true">Light</button>
+        <a class="btn btn-primary" href="../index.html">Launch Live Demo</a>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="docs-sidebar" class="sidebar" aria-label="Documentation sections">
+        <div class="sidebar-label">Guide</div>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Overview &amp; Features</a></li>
+<li><a class="nav-link" href="./architecture.html">Architecture</a></li>
+<li><a class="nav-link" href="./installation-quick-start.html">Installation &amp; Quick Start</a></li>
+<li><a class="nav-link" href="./instantiation-props.html">Instantiation &amp; Props</a></li>
+<li><a class="nav-link" href="./building-a-multi-modal-timeline.html">Building a Multi-Modal Timeline</a></li>
+<li><a class="nav-link" href="./normalized-data-schema.html">Normalized Data Schema</a></li>
+<li><a class="nav-link" href="./parsing-data-ingestion-adapters.html">Parsing &amp; Data Ingestion Adapters</a></li>
+<li><a class="nav-link" href="./bidirectional-event-bus.html">Bidirectional Event Bus</a></li>
+<li><a class="nav-link" href="./built-in-sample-presets.html">Built-in Sample Presets</a></li>
+<li><a class="nav-link" href="./profiling-application-memory-webgl.html" aria-current="page">Profiling Application Memory &amp; WebGL</a></li>
+<li><a class="nav-link" href="./deploying-to-github-pages.html">Deploying to GitHub Pages</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="content">
+        <div class="page-eyebrow">ChronoManifest Guide</div>
+        <h1>Profiling Application Memory &amp; WebGL</h1>
+        
+        <p>ChronoManifest includes an automated Chromium + Chrome DevTools Protocol (CDP) profiler at <a href="https://github.com/MicroPasts/chrono-manifest/blob/main/scripts/profile-memory-webgl.mjs" target="_blank" rel="noreferrer">scripts/profile-memory-webgl.mjs</a> that instruments both <strong>application memory</strong> (retained JS heap after forced GC, DOM nodes, event listeners, unrevoked Blob URLs) and <strong>WebGL1/WebGL2 GPU resources</strong> (active/lost contexts per viewer, buffers, textures, programs, VAOs, framebuffers, estimated GPU MB, and idle draw calls/sec) across 10 realistic checkpoints — including dense Linked Places clustering, 3D GLB model swaps, basemap/theme churn, drawer/modal cycles, and Shadow DOM <code>&lt;chrono-manifest&gt;</code> mount/unmount cycles:</p>
+<div class="code-block"><div class="code-header"><span class="code-lang">bash</span><button type="button" class="copy-btn" data-copy-code aria-label="Copy bash code snippet">Copy</button></div><pre tabindex="0"><code class="language-bash"># Deterministic offline-safe run (stubbed map style + synthetic textured .glb)
+npm run profile:memory
+
+# Profile against live remote OpenFreeMap tiles, British Museum GLBs &amp; IIIF manifests
+npm run profile:memory -- --live
+
+# Save full structured JSON telemetry for regression comparisons
+npm run profile:memory -- --out profile-report.json</code></pre></div>
+        <nav class="pager" aria-label="Pagination"><a class="pager-link prev" href="./built-in-sample-presets.html"><span class="pager-dir">← Previous</span><span class="pager-title">Built-in Sample Presets</span></a><a class="pager-link next" href="./deploying-to-github-pages.html"><span class="pager-dir">Next →</span><span class="pager-title">Deploying to GitHub Pages</span></a></nav>
+        <footer class="docs-footer">
+          <span>Synced automatically from <code>README.md</code> · <code>@micropasts/chrono-manifest</code></span>
+          <a href="../index.html">Open Interactive Example →</a>
+        </footer>
+      </main>
+
+      
+    </div>
+
+    <script src="./docs.js"></script>
+  </body>
+</html>
