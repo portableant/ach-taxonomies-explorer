@@ -218,6 +218,11 @@ export function App() {
 
       {/* Sticky Editorial Header */}
       <header className="sticky top-0 z-30 border-b border-stone-200 bg-white/95 backdrop-blur-xs">
+        {/* 4-Stage CHC Heritage Colour Ribbon */}
+        <div
+          aria-hidden="true"
+          className="h-1 w-full bg-gradient-to-r from-slate-900 via-amber-600 via-teal-600 to-emerald-700"
+        />
         {/* Masthead */}
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 pt-3.5 pb-2.5 sm:px-6 lg:px-8">
           <button

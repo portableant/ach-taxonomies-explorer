@@ -17,7 +17,9 @@ import {
   formatBenefitSubdomain,
   taxonomyData,
 } from '../data/taxonomy';
+import { CASE_STUDY_MEDIA } from '../data/caseStudyMedia';
 import { ConceptualVisuals } from './ConceptualVisuals';
+import { PlacePhoto } from './PlacePhoto';
 import { parseHashState, writeHashParams } from '../utils/urlState';
 import type { AppView, CascadeStageId } from '../types/taxonomy';
 
@@ -56,10 +58,10 @@ export function CascadeModelView({ onNavigate }: CascadeModelViewProps) {
 
   return (
     <div className="space-y-8">
-      {/* Editorial Hero */}
+      {/* Editorial Hero with Warm Heritage Colour Palette */}
       <section
         aria-labelledby="cascade-hero-title"
-        className="rounded-2xl border border-stone-200 bg-white p-6 shadow-xs sm:p-8"
+        className="overflow-hidden rounded-2xl border border-stone-200 bg-gradient-to-br from-white via-amber-50/35 to-teal-50/40 p-6 shadow-xs sm:p-8"
       >
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl space-y-3">
@@ -175,12 +177,14 @@ export function CascadeModelView({ onNavigate }: CascadeModelViewProps) {
                   aria-selected={isSelected}
                   aria-controls={`stage-panel-${stage.id}`}
                   onClick={() => setSelectedStageId(stage.id)}
-                  className={`group flex w-full flex-col justify-between rounded-xl border p-5 text-left transition ${
+                  className={`group flex w-full flex-col justify-between overflow-hidden rounded-xl border text-left transition ${
                     isSelected
                       ? `border-slate-900 bg-white shadow-md ring-2 ${stage.ringClass}/25`
-                      : 'border-stone-200 bg-white/90 hover:border-stone-300 hover:bg-white hover:shadow-xs'
+                      : 'border-stone-200 bg-white/95 hover:border-stone-300 hover:bg-white hover:shadow-xs'
                   }`}
                 >
+                  <div className={`h-1.5 w-full ${stage.accentBg}`} aria-hidden="true" />
+                  <div className="flex flex-1 flex-col justify-between p-5">
                   <div>
                     <div className="mb-3 flex items-center justify-between">
                       <span
@@ -216,6 +220,7 @@ export function CascadeModelView({ onNavigate }: CascadeModelViewProps) {
                       }`}
                       aria-hidden="true"
                     />
+                  </div>
                   </div>
                 </button>
 
@@ -498,6 +503,55 @@ export function CascadeModelView({ onNavigate }: CascadeModelViewProps) {
               )}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Featured Places Photo Gallery (Wikimedia Commons) */}
+      <section aria-labelledby="places-gallery-heading" className="space-y-3">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <div>
+            <h2 id="places-gallery-heading" className="text-xl font-semibold text-slate-900">
+              Places &amp; Organisations in the Framework
+            </h2>
+            <p className="text-sm text-slate-600">
+              Explore real UK arts, culture, and heritage places studied in Report 4.1 (Wikimedia
+              Commons photography).
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => onNavigate('pathway')}
+            className="inline-flex items-center gap-1 text-xs font-semibold text-teal-800 hover:text-teal-950 hover:underline"
+          >
+            View all 9 case studies
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {(['cs-1', 'cs-2', 'cs-6', 'cs-7'] as const).map((cid) => {
+            const cs = taxonomyData.caseStudies.find((c) => c.id === cid);
+            const media = CASE_STUDY_MEDIA[cid];
+            if (!cs || !media) return null;
+            return (
+              <button
+                key={cid}
+                type="button"
+                onClick={() => {
+                  window.location.hash = `#view=pathway&tab=cases&case=${cid}`;
+                  onNavigate('pathway');
+                }}
+                className="group overflow-hidden rounded-xl border border-stone-200 bg-white text-left shadow-xs transition hover:border-slate-900 hover:shadow-md"
+              >
+                <PlacePhoto
+                  media={media}
+                  className="h-40 w-full"
+                  overlayTitle={cs.organisation}
+                  overlaySubtitle={`${cs.location} · ${cs.sectorOrientation}`}
+                />
+              </button>
+            );
+          })}
         </div>
       </section>
 

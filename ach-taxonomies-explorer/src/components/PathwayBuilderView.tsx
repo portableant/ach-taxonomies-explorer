@@ -24,6 +24,8 @@ import {
   getAllStockSubdomains,
   taxonomyData,
 } from '../data/taxonomy';
+import { CASE_STUDY_MEDIA } from '../data/caseStudyMedia';
+import { PlacePhoto } from './PlacePhoto';
 import { parseHashState, writeHashParams } from '../utils/urlState';
 import type { PathwayDraft } from '../types/taxonomy';
 
@@ -399,9 +401,10 @@ export function PathwayBuilderView() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {filteredCaseStudies.map((cs) => {
               const isSelected = cs.id === selectedCase.id;
+              const media = CASE_STUDY_MEDIA[cs.id];
               return (
                 <button
                   key={cs.id}
@@ -410,37 +413,53 @@ export function PathwayBuilderView() {
                     setSelectedCaseId(cs.id);
                     setActiveStepIndex(0);
                   }}
-                  className={`rounded-xl border p-4 text-left transition ${
+                  className={`group overflow-hidden rounded-xl border text-left transition ${
                     isSelected
-                      ? 'border-slate-900 bg-white shadow-md ring-2 ring-slate-900/10'
-                      : 'border-stone-200 bg-white/80 hover:border-stone-300 hover:bg-white'
+                      ? 'border-slate-900 bg-white shadow-md ring-2 ring-slate-900/15'
+                      : 'border-stone-200 bg-white hover:border-stone-300 hover:shadow-xs'
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="rounded bg-stone-100 px-2 py-0.5 text-[10px] font-semibold text-slate-700">
-                      Case {cs.reportNumber} · {cs.sectorOrientation}
-                    </span>
-                    <span className="shrink-0 font-mono text-[11px] text-slate-400">
-                      {cs.id}
-                    </span>
+                  {media && (
+                    <PlacePhoto
+                      media={media}
+                      className="h-32 w-full"
+                      showCredit={false}
+                      overlaySubtitle={cs.location}
+                    />
+                  )}
+                  <div className="p-4">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="rounded bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-950 ring-1 ring-amber-200/70">
+                        Case {cs.reportNumber} · {cs.sectorOrientation}
+                      </span>
+                      <span className="shrink-0 font-mono text-[11px] text-slate-400">
+                        {cs.id}
+                      </span>
+                    </div>
+                    <h2 className="mt-2 text-sm font-semibold text-slate-900">
+                      {cs.organisation}
+                    </h2>
+                    <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-600">
+                      {cs.summary}
+                    </p>
                   </div>
-                  <h2 className="mt-2 text-sm font-semibold text-slate-900">
-                    {cs.organisation}
-                  </h2>
-                  <p className="mt-0.5 flex items-center gap-1 text-[11px] text-slate-500">
-                    <MapPin className="h-3 w-3 shrink-0" aria-hidden="true" />
-                    {cs.location}
-                  </p>
-                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-600">
-                    {cs.summary}
-                  </p>
                 </button>
               );
             })}
           </div>
 
-          {/* Interactive Stepper */}
-          <div className="rounded-2xl border border-stone-200 bg-white p-6 shadow-xs sm:p-8">
+          {/* Interactive Stepper with Wikimedia Commons Hero Banner */}
+          <div className="overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-xs">
+            {CASE_STUDY_MEDIA[selectedCase.id] && (
+              <PlacePhoto
+                media={CASE_STUDY_MEDIA[selectedCase.id]}
+                className="h-52 w-full sm:h-64"
+                showCredit={true}
+                overlayTitle={selectedCase.organisation}
+                overlaySubtitle={`${CASE_STUDY_MEDIA[selectedCase.id].caption} · ${selectedCase.source}`}
+              />
+            )}
+            <div className="p-6 sm:p-8">
             <div className="flex flex-wrap items-start justify-between gap-4 border-b border-stone-100 pb-5">
               <div className="max-w-2xl">
                 <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500">
@@ -623,6 +642,7 @@ export function PathwayBuilderView() {
                 </div>
               </div>
             )}
+            </div>
           </div>
         </section>
       )}

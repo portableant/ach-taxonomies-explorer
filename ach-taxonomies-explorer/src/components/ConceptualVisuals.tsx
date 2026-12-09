@@ -8,6 +8,8 @@ import {
   Layers,
   RefreshCw,
 } from 'lucide-react';
+import { CASE_STUDY_MEDIA } from '../data/caseStudyMedia';
+import { PlacePhoto } from './PlacePhoto';
 import type { AppView, CascadeStageId } from '../types/taxonomy';
 
 interface ConceptualVisualsProps {
@@ -60,6 +62,7 @@ const PERSONAS: {
 
 interface BundledAssetExample {
   id: string;
+  caseStudyId: string;
   name: string;
   summary: string;
   layers: {
@@ -73,6 +76,7 @@ interface BundledAssetExample {
 const BUNDLED_ASSETS: BundledAssetExample[] = [
   {
     id: 'cathedral',
+    caseStudyId: 'cs-2',
     name: 'Liverpool Cathedral',
     summary: 'A single historic venue acts simultaneously as a listed building, exhibition space, memorial, and living community hub.',
     layers: [
@@ -104,6 +108,7 @@ const BUNDLED_ASSETS: BundledAssetExample[] = [
   },
   {
     id: 'chiswick',
+    caseStudyId: 'cs-1',
     name: 'Chiswick House & Gardens',
     summary: 'Combines built heritage, historic landscape, statutory protection, and community volunteering stewardship.',
     layers: [
@@ -135,6 +140,7 @@ const BUNDLED_ASSETS: BundledAssetExample[] = [
   },
   {
     id: 'poetry',
+    caseStudyId: 'cs-8',
     name: 'The National Poetry Centre (Leeds)',
     summary: 'Adaptive reuse of a listed disused church paired with national/international literary networks.',
     layers: [
@@ -396,7 +402,17 @@ export function ConceptualVisuals({ onNavigate }: ConceptualVisualsProps) {
             <strong>{activeAsset.name}:</strong> {activeAsset.summary}
           </p>
 
-          <div className="mt-4 space-y-2">
+          {CASE_STUDY_MEDIA[activeAsset.caseStudyId] && (
+            <div className="mt-3 overflow-hidden rounded-xl border border-stone-200">
+              <PlacePhoto
+                media={CASE_STUDY_MEDIA[activeAsset.caseStudyId]}
+                className="h-32 w-full"
+                overlayTitle={CASE_STUDY_MEDIA[activeAsset.caseStudyId].caption}
+              />
+            </div>
+          )}
+
+          <div className="mt-3 space-y-2">
             {activeAsset.layers.map((layer) => (
               <div
                 key={layer.code}
