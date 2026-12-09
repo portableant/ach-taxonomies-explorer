@@ -34,8 +34,10 @@ const STAGE_ICONS: Record<CascadeStageId, typeof Layers> = {
 
 const CONCEPTUAL_NOTE_CARDS: { key: keyof typeof taxonomyData.conceptualNotes; title: string }[] = [
   { key: 'bundledProducts', title: 'Bundled Products (Bottom-Up)' },
+  { key: 'assetsWithinAssets', title: 'Assets Within Assets (Scale)' },
   { key: 'digitalAssets', title: 'Digital as a Descriptor' },
   { key: 'wellbeingOutcomesAndDisbenefits', title: 'Wellbeing Outcomes & Disbenefits' },
+  { key: 'decolonialAndInclusiveDesign', title: 'Decolonial & Inclusive Design' },
   { key: 'numberingNote', title: 'Report 3.1 Stock Numbering' },
 ];
 
@@ -131,7 +133,7 @@ export function CascadeModelView({ onNavigate }: CascadeModelViewProps) {
           />
           <p className="leading-relaxed">
             <strong className="font-semibold">Analytical entry point, not strict linearity:</strong>{' '}
-            {taxonomyData.conceptualNotes.nonLinearity}
+            {taxonomyData.conceptualNotes.nonLinearityAndCircularity}
           </p>
         </div>
       </section>

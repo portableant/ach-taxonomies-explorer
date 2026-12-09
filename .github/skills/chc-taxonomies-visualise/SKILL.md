@@ -3,7 +3,7 @@ Build an interactive React, TypeScript, Tailwind CSS v4, and D3 web application 
 # Instructions
 
 ## ACH Taxonomies Visualizer
-Build a static, interactive React + TypeScript + Tailwind CSS v4 + D3 application (Vite) that visualises the Arts, Culture and Heritage (ACH) Taxonomies Project (Leeson, 2026 · Schema v2.0.0) and guides practitioners, policymakers, and analysts through the Culture and Heritage Capital (CHC) Cascade Model with worked case studies, interactive visualisations, Linked Open Data exports, and research evidence.
+Build a static, interactive React + TypeScript + Tailwind CSS v4 + D3 application (Vite) that visualises the Arts, Culture and Heritage (ACH) Taxonomies Project (Leeson, 2026 · Schema v3.0.0) and guides practitioners, policymakers, and analysts through the Culture and Heritage Capital (CHC) Cascade Model with worked case studies, interactive visualisations, Linked Open Data exports, and research evidence.
 
 ## When to Use
 - Scaffolding or extending a static React/Tailwind/D3 application to explore the ACH Taxonomies framework (Stocks, Activities, Flows of Services, and Benefits / Wellbeing Outcomes).
@@ -15,7 +15,7 @@ Build a static, interactive React + TypeScript + Tailwind CSS v4 + D3 applicatio
 ## Reference Assets
 This skill includes two bundled reference files in `references/`:
 - `references/ACHTaxonomiesProjectExecutiveSummary.pdf` - The full 28-page Historic England Executive Summary (Leeson, 2026).
-- `references/taxonomy-data-schema.json` - Canonical Schema `v2.0.0` JSON dataset covering metadata (`validatedAgainst`, `schemaVersion`), `conceptualNotes`, `vocabularies` (10 controlled standards), `stocks` (Report 3.1 numbering), `activities` (with descriptions & UK SIC 2007 examples), `services` (with `types` & `measurementTools`), `benefits` (10 ONS UK MNW domains, 54 sub-domains with `indicators` and `"Other"`), 9 worked `caseStudies`, `evidenceStats` (including `nationalSurveyBreakdowns`), `valuationEvidenceExamples` (Historic England Research Report Series 20/2026), and 16 `technicalReports` entries across RQ1–RQ6.
+- `references/taxonomy-data-schema.json` - Canonical Schema `v3.0.0` JSON dataset covering metadata (`validatedAgainst`, `schemaVersion`), `conceptualNotes` (including `assetsWithinAssets`, `nonLinearityAndCircularity`, `decolonialAndInclusiveDesign`), `literatureLineage` (Report 2.2 reviewed frameworks & Report 2.4 stakeholder card-sorting examples), `vocabularies` (10 controlled standards), `stocks` (Report 3.1 numbering), `activities`, `services`, `benefits` (10 ONS UK MNW domains, 54 sub-domains with `indicators` and `"Other"`), `caseStudiesOverview` & 9 enriched `caseStudies` (Report 4.1 order with `reportNumber`, `location`, `sectorOrientation`, `summary`, `beneficiaries`, `measurementMethods`, `keyNumbers`), `evidenceStats` (including `literatureReviewWP22`, `wp2StakeholderSessions`, `caseStudySelection`, `nationalSurveyBreakdowns`), `valuationEvidenceExamples`, and 16 `technicalReports` entries across RQ1–RQ6.
 
 ## Steps
 

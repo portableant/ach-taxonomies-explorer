@@ -12,6 +12,10 @@ import {
   BookOpenCheck,
   Wand2,
   Printer,
+  MapPin,
+  Users,
+  ClipboardCheck,
+  Lightbulb,
 } from 'lucide-react';
 import {
   CASE_STUDY_LINKS,
@@ -71,7 +75,18 @@ export function PathwayBuilderView() {
       ? cid
       : taxonomyData.caseStudies[0].id;
   });
+  const [sectorFilter, setSectorFilter] = useState<'All' | 'Arts' | 'Heritage' | 'Cross-Sector'>('All');
   const [activeStepIndex, setActiveStepIndex] = useState<number>(0);
+
+  const filteredCaseStudies = useMemo(() => {
+    if (sectorFilter === 'All') return taxonomyData.caseStudies;
+    return taxonomyData.caseStudies.filter((cs) => {
+      const s = cs.sectorOrientation.toLowerCase();
+      if (sectorFilter === 'Arts') return s === 'arts';
+      if (sectorFilter === 'Heritage') return s === 'heritage';
+      return s.includes('and');
+    });
+  }, [sectorFilter]);
 
   useEffect(() => {
     writeHashParams({
@@ -192,7 +207,7 @@ export function PathwayBuilderView() {
           outcomeDirection: draft.outcomeDirection,
         },
       },
-      conceptualNote: taxonomyData.conceptualNotes.nonLinearity,
+      conceptualNote: taxonomyData.conceptualNotes.nonLinearityAndCircularity,
       sourceCitation: PRIMARY_CITATION,
     }),
     [
@@ -229,7 +244,7 @@ export function PathwayBuilderView() {
       `4. **Flow of Service:** \`${selectedService.id}\` ${selectedService.name} — ${selectedService.description}`,
       `5. **Benefit / Wellbeing Outcome (ONS UK MNW):** Domain ${selectedBenefitDomain.id} (${selectedBenefitDomain.name}) → **${formatBenefitSubdomain(selectedBenefitSubdomain)}** *(Expected direction: ${draft.outcomeDirection})*${indicatorsLine}`,
       ``,
-      `> **Methodological Note:** ${taxonomyData.conceptualNotes.nonLinearity}`,
+      `> **Methodological Note:** ${taxonomyData.conceptualNotes.nonLinearityAndCircularity}`,
       ``,
       `---`,
       `*Citation: ${PRIMARY_CITATION}*`,
@@ -342,8 +357,50 @@ export function PathwayBuilderView() {
       {/* TAB 1: WORKED CASE STUDIES */}
       {activeTab === 'cases' && (
         <section aria-label="Worked case studies walkthrough" className="space-y-6">
+          {/* Report 4.1 Cross-Cutting Lessons + Sector Filter */}
+          <div className="flex flex-col gap-4 rounded-2xl border border-stone-200 bg-white p-5 shadow-xs lg:flex-row lg:items-center lg:justify-between">
+            <details className="flex-1 text-xs">
+              <summary className="flex cursor-pointer items-center gap-2 font-semibold text-slate-900">
+                <Lightbulb className="h-4 w-4 text-amber-700" aria-hidden="true" />
+                <span>
+                  Report 4.1 Cross-Cutting Case Study Lessons (
+                  {taxonomyData.caseStudiesOverview.keyLessons.length})
+                </span>
+              </summary>
+              <ul className="mt-2.5 space-y-1.5 pl-6 text-slate-600">
+                {taxonomyData.caseStudiesOverview.keyLessons.map((lesson) => (
+                  <li key={lesson} className="list-disc leading-relaxed">
+                    {lesson}
+                  </li>
+                ))}
+              </ul>
+            </details>
+
+            <div
+              role="group"
+              aria-label="Filter case studies by sector orientation"
+              className="flex flex-wrap items-center gap-1.5"
+            >
+              {(['All', 'Arts', 'Heritage', 'Cross-Sector'] as const).map((sec) => (
+                <button
+                  key={sec}
+                  type="button"
+                  aria-pressed={sectorFilter === sec}
+                  onClick={() => setSectorFilter(sec)}
+                  className={`rounded-md border px-2.5 py-1 text-xs font-semibold transition ${
+                    sectorFilter === sec
+                      ? 'border-slate-900 bg-slate-900 text-white'
+                      : 'border-stone-200 bg-white text-slate-700 hover:bg-stone-50'
+                  }`}
+                >
+                  {sec}
+                </button>
+              ))}
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {taxonomyData.caseStudies.map((cs) => {
+            {filteredCaseStudies.map((cs) => {
               const isSelected = cs.id === selectedCase.id;
               return (
                 <button
@@ -360,8 +417,8 @@ export function PathwayBuilderView() {
                   }`}
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <span className="truncate rounded bg-stone-100 px-2 py-0.5 text-[10px] font-semibold text-slate-700">
-                      {cs.source}
+                    <span className="rounded bg-stone-100 px-2 py-0.5 text-[10px] font-semibold text-slate-700">
+                      Case {cs.reportNumber} · {cs.sectorOrientation}
                     </span>
                     <span className="shrink-0 font-mono text-[11px] text-slate-400">
                       {cs.id}
@@ -370,8 +427,12 @@ export function PathwayBuilderView() {
                   <h2 className="mt-2 text-sm font-semibold text-slate-900">
                     {cs.organisation}
                   </h2>
-                  <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-600">
-                    {cs.stock}
+                  <p className="mt-0.5 flex items-center gap-1 text-[11px] text-slate-500">
+                    <MapPin className="h-3 w-3 shrink-0" aria-hidden="true" />
+                    {cs.location}
+                  </p>
+                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-600">
+                    {cs.summary}
                   </p>
                 </button>
               );
@@ -380,14 +441,25 @@ export function PathwayBuilderView() {
 
           {/* Interactive Stepper */}
           <div className="rounded-2xl border border-stone-200 bg-white p-6 shadow-xs sm:p-8">
-            <div className="flex flex-wrap items-center justify-between gap-4 border-b border-stone-100 pb-5">
-              <div>
-                <span className="text-xs font-semibold tracking-wider text-slate-500 uppercase">
-                  {selectedCase.source}
-                </span>
-                <h3 className="mt-0.5 text-2xl font-semibold text-slate-900">
+            <div className="flex flex-wrap items-start justify-between gap-4 border-b border-stone-100 pb-5">
+              <div className="max-w-2xl">
+                <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500">
+                  <span className="rounded bg-slate-900 px-2 py-0.5 text-[10px] text-white">
+                    Case {selectedCase.reportNumber}
+                  </span>
+                  <span>{selectedCase.sectorOrientation}</span>
+                  <span aria-hidden="true">·</span>
+                  <span className="inline-flex items-center gap-1">
+                    <MapPin className="h-3 w-3" aria-hidden="true" />
+                    {selectedCase.location}
+                  </span>
+                </div>
+                <h3 className="mt-1.5 text-2xl font-semibold text-slate-900">
                   {selectedCase.organisation}
                 </h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                  {selectedCase.summary}
+                </p>
               </div>
 
               <div className="flex flex-wrap items-center gap-2">
@@ -425,6 +497,20 @@ export function PathwayBuilderView() {
                 </button>
               </div>
             </div>
+
+            {/* Key Numbers Strip */}
+            {selectedCase.keyNumbers && selectedCase.keyNumbers.length > 0 && (
+              <div className="mt-4 flex flex-wrap gap-2">
+                {selectedCase.keyNumbers.map((num) => (
+                  <span
+                    key={num}
+                    className="rounded-lg border border-teal-200 bg-teal-50/70 px-2.5 py-1 text-xs font-semibold text-teal-950"
+                  >
+                    {num}
+                  </span>
+                ))}
+              </div>
+            )}
 
             <div className="mt-6 grid grid-cols-1 gap-3 lg:grid-cols-5">
               {CASE_STUDY_STEPS.map((step, index) => {
@@ -466,6 +552,51 @@ export function PathwayBuilderView() {
                 );
               })}
             </div>
+
+            {/* Beneficiaries & Measurement Methods (v3.0.0) */}
+            {((selectedCase.beneficiaries && selectedCase.beneficiaries.length > 0) ||
+              (selectedCase.measurementMethods &&
+                selectedCase.measurementMethods.length > 0)) && (
+              <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+                {selectedCase.beneficiaries && selectedCase.beneficiaries.length > 0 && (
+                  <div className="rounded-xl border border-stone-200 bg-stone-50/70 p-4">
+                    <h4 className="flex items-center gap-1.5 text-xs font-semibold tracking-wider text-slate-700 uppercase">
+                      <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                      Beneficiaries
+                    </h4>
+                    <div className="mt-2 flex flex-wrap gap-1.5">
+                      {selectedCase.beneficiaries.map((b) => (
+                        <span
+                          key={b}
+                          className="rounded-md bg-white px-2 py-0.5 text-[11px] font-medium text-slate-700 ring-1 ring-stone-200"
+                        >
+                          {b}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+                {selectedCase.measurementMethods &&
+                  selectedCase.measurementMethods.length > 0 && (
+                    <div className="rounded-xl border border-stone-200 bg-stone-50/70 p-4">
+                      <h4 className="flex items-center gap-1.5 text-xs font-semibold tracking-wider text-slate-700 uppercase">
+                        <ClipboardCheck className="h-3.5 w-3.5" aria-hidden="true" />
+                        Evaluation &amp; Measurement Methods
+                      </h4>
+                      <div className="mt-2 flex flex-wrap gap-1.5">
+                        {selectedCase.measurementMethods.map((m) => (
+                          <span
+                            key={m}
+                            className="rounded-md bg-white px-2 py-0.5 text-[11px] font-medium text-slate-700 ring-1 ring-stone-200"
+                          >
+                            {m}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+              </div>
+            )}
 
             {selectedCaseLinks && (
               <div className="mt-6 rounded-xl border border-stone-200 bg-stone-50 p-4">

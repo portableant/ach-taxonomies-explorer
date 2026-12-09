@@ -244,7 +244,7 @@ export function App() {
             </div>
           </button>
 
-          <div className="flex items-center gap-1.5 sm:gap-2">
+          <div id="tour-utilities" className="flex items-center gap-1.5 sm:gap-2">
             <button
               type="button"
               onClick={() => setIsPaletteOpen(true)}

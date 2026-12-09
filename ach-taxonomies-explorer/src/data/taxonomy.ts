@@ -108,80 +108,89 @@ export const CASCADE_STAGES: StageDescriptor[] = [
   },
 ];
 
-// Canonical mappings for all 9 case studies (following Report 3.1 numbering)
+// Canonical mappings for all 9 case studies (v3.0.0 Report 4.1 order + Report 3.1 numbering)
 export const CASE_STUDY_LINKS: Record<string, CaseStudyLinks> = {
+  // 1.0 Chiswick House and Gardens Trust
   'cs-1': {
     caseStudyId: 'cs-1',
-    stockIds: ['1.5', '2.1', '2.2'],
-    enablingActivityIds: ['ea-4', 'ea-2'],
-    culturalActivityIds: ['ca-1'],
-    serviceIds: ['s-2'],
-    benefitDomainIds: ['5'],
-    benefitSubdomainId: '5.3',
-  },
-  'cs-2': {
-    caseStudyId: 'cs-2',
-    stockIds: ['1.5', '2.2', '2.3'],
-    enablingActivityIds: ['ea-2', 'ea-4'],
+    stockIds: ['1.2', '1.3', '1.4', '2.1', '2.2'],
+    enablingActivityIds: ['ea-1', 'ea-2', 'ea-3'],
     culturalActivityIds: ['ca-1', 'ca-2'],
-    serviceIds: ['s-3', 's-1'],
-    benefitDomainIds: ['3', '7', '10'],
-    benefitSubdomainId: '3.2',
-  },
-  'cs-3': {
-    caseStudyId: 'cs-3',
-    stockIds: ['2.1'],
-    enablingActivityIds: ['ea-4', 'ea-2'],
-    culturalActivityIds: ['ca-1'],
-    serviceIds: ['s-1'],
-    benefitDomainIds: ['1'],
-    benefitSubdomainId: '1.1',
-  },
-  'cs-4': {
-    caseStudyId: 'cs-4',
-    stockIds: ['1.4', '1.2', '2.1'],
-    enablingActivityIds: ['ea-2', 'ea-1'],
-    culturalActivityIds: ['ca-1', 'ca-2'],
-    serviceIds: ['s-1', 's-2'],
-    benefitDomainIds: ['2'],
-    benefitSubdomainId: '2.4',
-  },
-  'cs-5': {
-    caseStudyId: 'cs-5',
-    stockIds: ['1.2', '1.3', '1.4'],
-    enablingActivityIds: ['ea-1', 'ea-2'],
-    culturalActivityIds: ['ca-1', 'ca-2'],
-    serviceIds: ['s-1', 's-3', 's-2'],
-    benefitDomainIds: ['4'],
+    serviceIds: ['s-1', 's-2', 's-3', 's-4', 's-5'],
+    benefitDomainIds: ['2', '3', '4', '5', '6', '8', '9'],
     benefitSubdomainId: '4.4',
   },
+  // 2.0 Liverpool Cathedral
+  'cs-2': {
+    caseStudyId: 'cs-2',
+    stockIds: ['1.1', '1.2', '1.3', '1.4', '2.1', '2.2', '2.3'],
+    enablingActivityIds: ['ea-1', 'ea-2', 'ea-3'],
+    culturalActivityIds: ['ca-1', 'ca-2'],
+    serviceIds: ['s-1', 's-2', 's-3', 's-4', 's-5'],
+    benefitDomainIds: ['1', '2', '3', '4', '6', '9'],
+    benefitSubdomainId: '2.4',
+  },
+  // 3.0 Rhiannon Faith Company
+  'cs-3': {
+    caseStudyId: 'cs-3',
+    stockIds: ['1.4', '1.5', '2.1', '2.2', '2.3'],
+    enablingActivityIds: ['ea-4', 'ea-2', 'ea-3'],
+    culturalActivityIds: ['ca-1', 'ca-2'],
+    serviceIds: ['s-1', 's-2', 's-3', 's-5'],
+    benefitDomainIds: ['1', '2', '3', '5', '6', '7', '10'],
+    benefitSubdomainId: '3.2',
+  },
+  // 4.0 Lincoln School of Creative Arts
+  'cs-4': {
+    caseStudyId: 'cs-4',
+    stockIds: ['1.2', '1.3', '1.4', '1.5', '2.1', '2.2'],
+    enablingActivityIds: ['ea-4', 'ea-2'],
+    culturalActivityIds: ['ca-1', 'ca-2'],
+    serviceIds: ['s-1', 's-3', 's-2'],
+    benefitDomainIds: ['1', '2', '3'],
+    benefitSubdomainId: '1.1',
+  },
+  // 5.0 From the Heart Theatre Company
+  'cs-5': {
+    caseStudyId: 'cs-5',
+    stockIds: ['1.4', '1.5', '2.1', '2.2'],
+    enablingActivityIds: ['ea-4', 'ea-2', 'ea-3'],
+    culturalActivityIds: ['ca-1'],
+    serviceIds: ['s-1', 's-2', 's-3', 's-5'],
+    benefitDomainIds: ['1', '2', '5', '6', '9'],
+    benefitSubdomainId: '5.3',
+  },
+  // 6.0 Canal and River Trust
   'cs-6': {
     caseStudyId: 'cs-6',
-    stockIds: ['1.1', '2.1'],
-    enablingActivityIds: ['ea-1', 'ea-2'],
+    stockIds: ['1.1', '1.2', '1.3', '1.4', '1.6', '2.1', '2.2', '2.3'],
+    enablingActivityIds: ['ea-1', 'ea-2', 'ea-3'],
     culturalActivityIds: ['ca-1', 'ca-2'],
-    serviceIds: ['s-3', 's-1', 's-2'],
-    benefitDomainIds: ['6'],
-    benefitSubdomainId: '6.1',
-  },
-  'cs-7': {
-    caseStudyId: 'cs-7',
-    stockIds: ['1.2', '1.4', '2.2'],
-    enablingActivityIds: ['ea-1', 'ea-2'],
-    culturalActivityIds: ['ca-1', 'ca-2'],
-    serviceIds: ['s-1', 's-2', 's-4'],
-    benefitDomainIds: ['8', '2'],
-    benefitSubdomainId: '8.1',
-  },
-  'cs-8': {
-    caseStudyId: 'cs-8',
-    stockIds: ['1.3', '1.4', '1.6', '2.1'],
-    enablingActivityIds: ['ea-1', 'ea-3'],
-    culturalActivityIds: ['ca-1'],
-    serviceIds: ['s-1', 's-3', 's-5'],
-    benefitDomainIds: ['10', '3'],
+    serviceIds: ['s-1', 's-2', 's-3', 's-4', 's-5'],
+    benefitDomainIds: ['1', '2', '3', '4', '5', '6', '8', '9', '10'],
     benefitSubdomainId: '10.3',
   },
+  // 7.0 Tiger Bay and the World Foundation
+  'cs-7': {
+    caseStudyId: 'cs-7',
+    stockIds: ['1.1', '2.1', '2.2', '2.3'],
+    enablingActivityIds: ['ea-1', 'ea-2'],
+    culturalActivityIds: ['ca-1', 'ca-2'],
+    serviceIds: ['s-1', 's-2', 's-3', 's-5'],
+    benefitDomainIds: ['1', '2', '6'],
+    benefitSubdomainId: '6.1',
+  },
+  // 8.0 The National Poetry Centre
+  'cs-8': {
+    caseStudyId: 'cs-8',
+    stockIds: ['1.1', '1.2', '1.4', '2.1', '2.2', '2.3'],
+    enablingActivityIds: ['ea-1', 'ea-2', 'ea-3'],
+    culturalActivityIds: ['ca-1', 'ca-2'],
+    serviceIds: ['s-1', 's-2', 's-3', 's-4', 's-5'],
+    benefitDomainIds: ['1', '2', '3', '6', '8', '9'],
+    benefitSubdomainId: '8.1',
+  },
+  // Illustrative: Museum of Liverpool - The Hartley Hut
   'cs-9': {
     caseStudyId: 'cs-9',
     stockIds: ['1.4', '1.1'],

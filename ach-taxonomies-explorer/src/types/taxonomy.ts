@@ -8,10 +8,12 @@ export interface TaxonomyMetadata {
 
 export interface ConceptualNotes {
   bundledProducts: string;
+  assetsWithinAssets: string;
   digitalAssets: string;
-  nonLinearity: string;
+  nonLinearityAndCircularity: string;
   wellbeingOutcomesAndDisbenefits: string;
   beneficiariesAndCulturalRights: string;
+  decolonialAndInclusiveDesign: string;
   numberingNote: string;
 }
 
@@ -34,15 +36,62 @@ export interface SurveyFindings {
   nationalSurveyBreakdowns?: NationalSurveyBreakdowns;
 }
 
+export interface Wp2StakeholderSessions {
+  sessions: number;
+  participants: number;
+  organisations: number;
+  themes: string[];
+}
+
+export interface CaseStudySelectionStats {
+  expressionsOfInterest: number;
+  surveyResponses: number;
+  selected: number;
+  inPersonVisits: number;
+  onlineInterviews: number;
+}
+
+export interface LiteratureReviewWP22 {
+  databases: string[];
+  initialStocksResults: number;
+  initialFlowsResults: number;
+  closeReadingTotal: number;
+  coreRelevantPapersExNil: number;
+  additionalArtsSearchResults: number;
+  additionalRelevantPapersExNil: number;
+}
+
 export interface EvidenceStats {
   focusGroupsAndWorkshops: number;
   individualsEngaged: string;
   organisationsEngaged: string;
+  wp2StakeholderSessions?: Wp2StakeholderSessions;
   caseStudiesCount: number;
+  caseStudySelection?: CaseStudySelectionStats;
   technicalReportsCount: number;
   nationalSurveyN: number;
   internationalSurveyN: number;
+  literatureReviewWP22?: LiteratureReviewWP22;
   surveyFindings: SurveyFindings;
+}
+
+export interface ReviewedFramework {
+  name: string;
+  domain: string;
+  relevance: string;
+}
+
+export interface StakeholderCardSortingExample {
+  asset: string;
+  mappedCategories: string[];
+  lesson: string;
+}
+
+export interface LiteratureLineage {
+  source: string;
+  keyFindings: string[];
+  reviewedFrameworks: ReviewedFramework[];
+  stakeholderCardSortingExamples: StakeholderCardSortingExample[];
 }
 
 export interface VocabularyStandard {
@@ -112,15 +161,27 @@ export interface BenefitDomain {
   subdomains: BenefitSubdomain[];
 }
 
+export interface CaseStudiesOverview {
+  source: string;
+  keyLessons: string[];
+}
+
 export interface CaseStudy {
   id: string;
+  reportNumber: string;
   organisation: string;
+  location: string;
+  sectorOrientation: string;
   source: string;
+  summary: string;
   stock: string;
   enablingActivity: string;
   culturalActivity: string;
   service: string;
   benefit: string;
+  beneficiaries?: string[];
+  measurementMethods?: string[];
+  keyNumbers?: string[];
 }
 
 export interface ValuationStudy {
@@ -145,11 +206,13 @@ export interface AchTaxonomyData {
   metadata: TaxonomyMetadata;
   conceptualNotes: ConceptualNotes;
   evidenceStats: EvidenceStats;
+  literatureLineage: LiteratureLineage;
   vocabularies: VocabularyStandard[];
   stocks: StockDomain[];
   activities: ActivitiesData;
   services: ServiceCategory[];
   benefits: BenefitDomain[];
+  caseStudiesOverview: CaseStudiesOverview;
   caseStudies: CaseStudy[];
   valuationEvidenceExamples: ValuationEvidenceExamples;
   technicalReports: TechnicalReport[];

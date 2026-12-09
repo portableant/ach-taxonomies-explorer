@@ -11,6 +11,8 @@ import {
   MessageSquare,
   Scale,
   CheckCircle2,
+  BookOpen,
+  Layers,
 } from 'lucide-react';
 import {
   PROJECT_ROADMAP,
@@ -40,6 +42,7 @@ export function EvidenceLibraryView() {
 
   const {
     evidenceStats,
+    literatureLineage,
     metadata,
     technicalReports,
     valuationEvidenceExamples,
@@ -338,6 +341,210 @@ export function EvidenceLibraryView() {
                 </ul>
               </div>
             ))}
+          </div>
+        </section>
+      )}
+
+      {/* WP2.2 Literature Review Funnel, WP2 Stakeholder Sessions & Case Study Selection (v3.0.0) */}
+      {(evidenceStats.literatureReviewWP22 ||
+        evidenceStats.wp2StakeholderSessions ||
+        evidenceStats.caseStudySelection) && (
+        <section
+          aria-labelledby="methodology-heading"
+          className="grid grid-cols-1 gap-4 lg:grid-cols-3"
+        >
+          {evidenceStats.literatureReviewWP22 && (
+            <div className="rounded-2xl border border-stone-200 bg-white p-5 shadow-xs">
+              <p className="text-[11px] font-bold tracking-wider text-teal-800 uppercase">
+                Report 2.2 Literature Review Funnel
+              </p>
+              <h2
+                id="methodology-heading"
+                className="mt-1 text-base font-semibold text-slate-900"
+              >
+                Systematic Screening ({evidenceStats.literatureReviewWP22.databases.join(' & ')})
+              </h2>
+              <ul className="mt-3 space-y-1.5 text-xs text-slate-700">
+                <li className="flex justify-between">
+                  <span>Initial stocks search results</span>
+                  <strong className="font-mono">
+                    {evidenceStats.literatureReviewWP22.initialStocksResults.toLocaleString()}
+                  </strong>
+                </li>
+                <li className="flex justify-between">
+                  <span>Initial flows search results</span>
+                  <strong className="font-mono">
+                    {evidenceStats.literatureReviewWP22.initialFlowsResults.toLocaleString()}
+                  </strong>
+                </li>
+                <li className="flex justify-between">
+                  <span>Additional arts search results</span>
+                  <strong className="font-mono">
+                    {evidenceStats.literatureReviewWP22.additionalArtsSearchResults.toLocaleString()}
+                  </strong>
+                </li>
+                <li className="flex justify-between border-t border-stone-100 pt-1.5">
+                  <span>Close reading total</span>
+                  <strong className="font-mono">
+                    {evidenceStats.literatureReviewWP22.closeReadingTotal}
+                  </strong>
+                </li>
+                <li className="flex justify-between">
+                  <span>Core relevant papers (+ arts)</span>
+                  <strong className="font-mono text-teal-900">
+                    {evidenceStats.literatureReviewWP22.coreRelevantPapersExNil} (+
+                    {evidenceStats.literatureReviewWP22.additionalRelevantPapersExNil})
+                  </strong>
+                </li>
+              </ul>
+            </div>
+          )}
+
+          {evidenceStats.wp2StakeholderSessions && (
+            <div className="rounded-2xl border border-stone-200 bg-white p-5 shadow-xs">
+              <p className="text-[11px] font-bold tracking-wider text-amber-800 uppercase">
+                Report 2.4 Stakeholder Co-Design
+              </p>
+              <h3 className="mt-1 text-base font-semibold text-slate-900">
+                WP2 Thematic Workshops
+              </h3>
+              <p className="mt-1 text-xs text-slate-600">
+                <strong>{evidenceStats.wp2StakeholderSessions.sessions}</strong> sessions ·{' '}
+                <strong>{evidenceStats.wp2StakeholderSessions.participants}</strong> participants ·{' '}
+                <strong>{evidenceStats.wp2StakeholderSessions.organisations}</strong> organisations
+              </p>
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {evidenceStats.wp2StakeholderSessions.themes.map((t) => (
+                  <span
+                    key={t}
+                    className="rounded-md bg-amber-50 px-2 py-1 text-[11px] font-medium text-amber-950 ring-1 ring-amber-200/80"
+                  >
+                    {t}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {evidenceStats.caseStudySelection && (
+            <div className="rounded-2xl border border-stone-200 bg-white p-5 shadow-xs">
+              <p className="text-[11px] font-bold tracking-wider text-emerald-800 uppercase">
+                Report 4.1 Case Study Selection
+              </p>
+              <h3 className="mt-1 text-base font-semibold text-slate-900">
+                Selection &amp; Fieldwork Funnel
+              </h3>
+              <ul className="mt-3 space-y-1.5 text-xs text-slate-700">
+                <li className="flex justify-between">
+                  <span>Expressions of interest</span>
+                  <strong className="font-mono">
+                    {evidenceStats.caseStudySelection.expressionsOfInterest}
+                  </strong>
+                </li>
+                <li className="flex justify-between">
+                  <span>Survey responses</span>
+                  <strong className="font-mono">
+                    {evidenceStats.caseStudySelection.surveyResponses}
+                  </strong>
+                </li>
+                <li className="flex justify-between">
+                  <span>Selected sector case studies</span>
+                  <strong className="font-mono text-emerald-900">
+                    {evidenceStats.caseStudySelection.selected}
+                  </strong>
+                </li>
+                <li className="flex justify-between border-t border-stone-100 pt-1.5">
+                  <span>In-person visits / online interviews</span>
+                  <strong className="font-mono">
+                    {evidenceStats.caseStudySelection.inPersonVisits} /{' '}
+                    {evidenceStats.caseStudySelection.onlineInterviews}
+                  </strong>
+                </li>
+              </ul>
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* Literature Lineage & Stakeholder Card-Sorting Examples (v3.0.0) */}
+      {literatureLineage && (
+        <section
+          aria-labelledby="lineage-heading"
+          className="space-y-6 rounded-2xl border border-stone-200 bg-white p-6 shadow-xs sm:p-8"
+        >
+          <div>
+            <div className="flex items-center gap-2">
+              <BookOpen className="h-5 w-5 text-slate-800" aria-hidden="true" />
+              <h2 id="lineage-heading" className="text-xl font-semibold text-slate-900">
+                Literature Lineage &amp; Reviewed Frameworks (Report 2.2)
+              </h2>
+            </div>
+            <p className="mt-1 text-xs text-slate-600">{literatureLineage.source}</p>
+          </div>
+
+          {/* Key Findings */}
+          <div className="rounded-xl border border-stone-200 bg-stone-50/70 p-4">
+            <h3 className="text-xs font-bold tracking-wider text-slate-700 uppercase">
+              Key Literature Findings
+            </h3>
+            <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-slate-700">
+              {literatureLineage.keyFindings.map((f) => (
+                <li key={f}>• {f}</li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Reviewed Frameworks Grid */}
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
+            {literatureLineage.reviewedFrameworks.map((fw) => (
+              <article
+                key={fw.name}
+                className="rounded-xl border border-stone-200 bg-white p-4"
+              >
+                <span className="inline-block rounded bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-slate-700">
+                  {fw.domain}
+                </span>
+                <h3 className="mt-2 text-sm font-semibold text-slate-900">
+                  {fw.name}
+                </h3>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                  {fw.relevance}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          {/* Stakeholder Card-Sorting Examples */}
+          <div className="border-t border-stone-100 pt-5">
+            <div className="flex items-center gap-2">
+              <Layers className="h-4 w-4 text-amber-800" aria-hidden="true" />
+              <h3 className="text-base font-semibold text-slate-900">
+                Stakeholder Card-Sorting Examples (Why Bundled Products &amp; Post-Coordination?)
+              </h3>
+            </div>
+            <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
+              {literatureLineage.stakeholderCardSortingExamples.map((ex) => (
+                <article
+                  key={ex.asset}
+                  className="rounded-xl border border-amber-200/70 bg-amber-50/30 p-4"
+                >
+                  <h4 className="text-sm font-semibold text-slate-900">{ex.asset}</h4>
+                  <div className="mt-2 flex flex-wrap gap-1">
+                    {ex.mappedCategories.map((cat) => (
+                      <span
+                        key={cat}
+                        className="rounded bg-white px-2 py-0.5 text-[10px] font-medium text-amber-950 ring-1 ring-amber-200/80"
+                      >
+                        {cat}
+                      </span>
+                    ))}
+                  </div>
+                  <p className="mt-2 text-xs leading-relaxed text-slate-700">
+                    {ex.lesson}
+                  </p>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
       )}

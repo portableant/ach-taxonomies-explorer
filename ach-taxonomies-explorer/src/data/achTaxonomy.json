@@ -1,13 +1,16 @@
 {
   "metadata": {
-    "schemaVersion": "2.0.0",
+    "schemaVersion": "3.0.0",
     "validatedAgainst": [
       "Leeson, A. (2026). Developing Taxonomies for Arts, Culture and Heritage: Executive Summary. London: Historic England.",
+      "Bennett, E. & White, N. (2026). ACH Taxonomies Project report 2.2: Arts, Culture and Heritage within a Capitals Framework: A Literature Review. London: Historic England.",
+      "Bennett, E. (2026). ACH Taxonomies Project report 2.4: Mapping Arts, Culture, and Heritage: Stakeholder Report. London: Historic England.",
       "Brown, H., Leeson, A., Towell, P., Woodley, S., Carlisle, P., & Bennett, E. (2026). ACH Taxonomies Project report 3.1: Taking Stock: A Taxonomy of Assets for Arts, Culture and Heritage. London: Historic England.",
       "Bennett, E., & Leeson, A. (2026). ACH Taxonomies Project report 3.2: Services and Activities: Taxonomies for Arts, Culture, and Heritage. London: Historic England.",
       "Bennett, E., & Leeson, A. (2026). ACH Taxonomies Project report 3.3: A Taxonomy of Benefits for Arts, Culture and Heritage. London: Historic England.",
       "Bennett, E. (2026). ACH Taxonomies Project report 3.4: Developing the ACH Taxonomies Framework: Stakeholder Report. London: Historic England.",
-      "Colwill, T., Mahajan, D., & Sajeev, M. (2026). Unlocking the Value and Impact of Archaeology. Research Report Series 20/2026. Historic England."
+      "Rypkema, D., & Cotton, K. (2026). ACH Taxonomies Project report 4.1: Case Studies (Research Report Series 35/2026). London: Historic England.",
+      "Colwill, T., Mahajan, D., & Sajeev, M. (2026). Unlocking the Value and Impact of Archaeology (Research Report Series 20/2026). London: Historic England."
     ],
     "funding": "Culture and Heritage Capital (CHC) Programme (AH/Y000552/1), funded by AHRC (UKRI) and DCMS.",
     "hubUrl": "https://historicengland.org.uk/research/current/social-and-economic-research/culture-and-heritage-capital/achtaxonomies/",
@@ -15,20 +18,52 @@
   },
   "conceptualNotes": {
     "bundledProducts": "ACH stocks are defined as bottom-up 'bundled products' (Bhargava, 2021) combining tangible, intangible, and digital assets at a snapshot in time, using post-coordination rather than rigid pre-coordinated categories.",
+    "assetsWithinAssets": "Stakeholders and literature (Report 2.2, 2.4) highlighted scale and 'sub-assets' (e.g. an Oasis Live '25 tour vs. individual songs; Notting Hill Carnival vs. individual costumes; a tower within a mosque).",
     "digitalAssets": "Digital is NOT a separate stock category; following stakeholder consensus and ESPON HERMES, digital (e.g. scans, MP4s, born-digital scripts) is treated as a form/descriptor of an asset.",
-    "nonLinearity": "The Cascade Model (Stocks -> Activities -> Services -> Benefits) is a practical analytical simplification of a broader regenerative cycle; activities can generate new stocks (e.g. new knowledge or IP).",
-    "wellbeingOutcomesAndDisbenefits": "Benefits are better described as 'wellbeing outcomes' to objectively capture positive, negative (disbenefits), and neutral states across concurrent, experienced, and extended/cumulative timeframes (Carnwath & Brown, 2014).",
-    "beneficiariesAndCulturalRights": "A formal taxonomy of beneficiaries (e.g. UK National Accounts institutional units or NESCS Plus) and cultural rights (baseline human rights, not benefits) are noted as future research areas.",
+    "nonLinearityAndCircularity": "The Cascade Model (Stocks -> Activities -> Services -> Benefits) is a practical analytical simplification of a broader regenerative cycle; activities often enhance rather than deplete stocks, creating new knowledge, IP, or social capital.",
+    "wellbeingOutcomesAndDisbenefits": "Benefits are better described as 'wellbeing outcomes' to objectively capture positive, negative (disbenefits), and neutral states across concurrent, experienced, and extended/cumulative timeframes (Carnwath & Brown, 2014). Difficult emotions (e.g. despair at an opera, indignation at historic injustice) can still yield educational or civic benefits.",
+    "beneficiariesAndCulturalRights": "A formal taxonomy of beneficiaries (e.g. UK National Accounts institutional units or NESCS Plus) and cultural rights (baseline human rights, not benefits) are noted as future research areas, though Report 4.1 maps primary/secondary/tertiary beneficiaries per case study.",
+    "decolonialAndInclusiveDesign": "WP2 stakeholders (Report 2.4) stressed decolonial taxonomy design, inclusive phrasing (e.g. 'ICH in Scotland' rather than 'Scottish ICH'), and broad categories with diverse examples so non-traditional venues (pubs, village halls, streetscapes, health settings) do not self-exclude.",
     "numberingNote": "Domain 1 sub-domain numbering follows Report 3.1 (Taking Stock): 1.1 Collections & Archives, 1.2 Designations, 1.3 Cultural Heritage Landscapes, 1.4 Buildings & Structures, 1.5 IP & IPPs, 1.6 Furnishings & Equipment."
   },
   "evidenceStats": {
     "focusGroupsAndWorkshops": 40,
     "individualsEngaged": "130+",
     "organisationsEngaged": "80+",
+    "wp2StakeholderSessions": {
+      "sessions": 4,
+      "participants": 45,
+      "organisations": 38,
+      "themes": [
+        "Human and Knowledge Capital",
+        "Intangible Cultural Heritage (ICH)",
+        "Creative and Artistic Works",
+        "Collections, Archives and Digital Assets"
+      ]
+    },
     "caseStudiesCount": 8,
+    "caseStudySelection": {
+      "expressionsOfInterest": 30,
+      "surveyResponses": 21,
+      "selected": 8,
+      "inPersonVisits": 5,
+      "onlineInterviews": 3
+    },
     "technicalReportsCount": 15,
     "nationalSurveyN": 70,
     "internationalSurveyN": 103,
+    "literatureReviewWP22": {
+      "databases": [
+        "Scopus",
+        "Web of Science"
+      ],
+      "initialStocksResults": 12697,
+      "initialFlowsResults": 24445,
+      "closeReadingTotal": 202,
+      "coreRelevantPapersExNil": 162,
+      "additionalArtsSearchResults": 237890,
+      "additionalRelevantPapersExNil": 8
+    },
     "surveyFindings": {
       "internationalTriedMeasuring": "44%",
       "nationalFrequentlyMeasured": "42%",
@@ -73,6 +108,113 @@
         }
       }
     }
+  },
+  "literatureLineage": {
+    "source": "Bennett, E. & White, N. (2026). ACH Taxonomies Project report 2.2: Arts, Culture and Heritage within a Capitals Framework: A Literature Review.",
+    "keyFindings": [
+      "No single existing academic or policy taxonomy translates directly to an economic ACH capitals framework.",
+      "The language of 'flows of services' and 'benefits' is largely absent from arts and culture academic literature, which instead uses 'value' and 'impact'.",
+      "There is a major scarcity of arts and culture research considering assets/stocks in an economic context.",
+      "Spirituality and sense of place recur across Cultural Ecosystem Services and Heritage Values literature and were incorporated into the ACH framework.",
+      "Care and responsibility as a heritage value (Duval et al., 2019) helped inform the 'Sharing and Caring' cultural activity."
+    ],
+    "reviewedFrameworks": [
+      {
+        "name": "UNESCO 2003 ICH Convention & DCMS 2025 UK Consultation",
+        "domain": "Stocks (Intangible Cultural Heritage)",
+        "relevance": "Direct basis for 2.3 ICH (5 UNESCO domains expanded to 7 UK categories adding Sports & Games and Culinary Practices)."
+      },
+      {
+        "name": "Millennium Ecosystem Assessment (MEA), CICES & TEEB",
+        "domain": "Services (Cultural Ecosystem Services)",
+        "relevance": "Influential natural capital baselines, but critiqued for conflating services with benefits and treating built heritage as a service rather than a stock."
+      },
+      {
+        "name": "Fish et al. (2016) Relational Cultural Ecosystem Services",
+        "domain": "Services & Activities",
+        "relevance": "Directly inspired ACH relational service flows (Experiences, Identities, Capabilities) and cultural practices."
+      },
+      {
+        "name": "Chan et al. (2012)",
+        "domain": "Services, Benefits & Values",
+        "relevance": "Model delineating services, benefits, and values while allowing multiple benefits to flow from a single service."
+      },
+      {
+        "name": "Burra Charter (ICOMOS Australia) & Stephenson (2008) Cultural Values Model",
+        "domain": "Heritage Values",
+        "relevance": "Dominant heritage significance paradigms (aesthetic, historic, scientific, social, spiritual; forms, relationships, practices)."
+      },
+      {
+        "name": "Community Capitals Framework (Kline, 2016)",
+        "domain": "Capitals / Impacts",
+        "relevance": "7 community capitals (Financial, Built, Natural, Political, Social, Cultural, Human) used for asset mapping, though lacking monetised SCBA weights."
+      },
+      {
+        "name": "Cultural Gems Linked Open Data (Consoli et al., 2023)",
+        "domain": "Stocks / Ontologies",
+        "relevance": "European Commission JRC ontology mapping cultural/creative places and historic sites."
+      },
+      {
+        "name": "HBIM Level of Intangible Cultural Heritage (Heesom et al., 2020)",
+        "domain": "Stocks (Tangible + Intangible)",
+        "relevance": "Integrates intangible heritage (LOICH 1-3) into Heritage Building Information Modelling."
+      },
+      {
+        "name": "Sacco et al. (2018) Culture 3.0 & Foreman-Wernet (2020)",
+        "domain": "Arts & Culture Values",
+        "relevance": "Maps indirect developmental effects (cultural welfare, social cohesion, sustainability, lifelong learning, soft power) and intrinsic vs. extrinsic policy values."
+      }
+    ],
+    "stakeholderCardSortingExamples": [
+      {
+        "asset": "Blackpool Tower",
+        "mappedCategories": [
+          "Built Historic Environment",
+          "Historic Landscapes (seascape)",
+          "Cultural Venues (Tower Ballroom)",
+          "Intangible Heritage (stories & belonging)"
+        ],
+        "lesson": "Demonstrated why bottom-up bundled products and post-coordination are required."
+      },
+      {
+        "asset": "Notting Hill Carnival",
+        "mappedCategories": [
+          "Intangible Cultural Heritage",
+          "Historic Landscapes (streets)",
+          "Creative & Artistic Works (costumes as sub-asset)"
+        ],
+        "lesson": "Illustrated assets-within-assets and interplay of living heritage with urban space."
+      },
+      {
+        "asset": "Fair Isle Knitting",
+        "mappedCategories": [
+          "Intangible Cultural Heritage",
+          "Creative & Cultural Knowledge (tradition bearers)",
+          "Creative & Artistic Works (finished garments)"
+        ],
+        "lesson": "Highlighted the boundary between living cultural process and tangible product."
+      },
+      {
+        "asset": "Steelpan Music",
+        "mappedCategories": [
+          "Experiential",
+          "Identity",
+          "Capability (Educational)",
+          "Communal/Advocacy",
+          "Wellbeing"
+        ],
+        "lesson": "Showed a single ICH asset generates multiple simultaneous service flows and raised decolonial/positionality questions."
+      },
+      {
+        "asset": "Regional Touring Opera Production",
+        "mappedCategories": [
+          "Experiential (Enjoyment, Despair, Empathy)",
+          "Identity",
+          "Functional (Jobs)"
+        ],
+        "lesson": "Showed challenging emotions like 'despair' should not be flattened or automatically excluded as disbenefits."
+      }
+    ]
   },
   "vocabularies": [
     {
@@ -188,7 +330,7 @@
         {
           "id": "1.4",
           "name": "Buildings and Structures",
-          "description": "Single built works or structures including arts and cultural venues, community centres, streetscapes, and 'meanwhile spaces' (counted only when in use as a cultural venue at point of measurement to avoid double counting).",
+          "description": "Single built works or structures including arts and cultural venues, community centres, streetscapes, pubs, village halls, and 'meanwhile spaces' (counted only when in use as a cultural venue at point of measurement to avoid double counting).",
           "vocabularies": [
             "FISH Thesaurus of Monument Types",
             "OASIS Protection Status"
@@ -286,6 +428,7 @@
             "Communities of practice",
             "Creative clusters, corridors, and hubs",
             "Partnerships and freelance ecosystems",
+            "Community connectors ('The Maureens')",
             "Governance structures, policies, and open-source/copyleft norms"
           ]
         },
@@ -449,7 +592,8 @@
             "Awe",
             "Grief",
             "Guilt",
-            "Shame"
+            "Shame",
+            "Solace"
           ]
         },
         {
@@ -460,7 +604,8 @@
             "Vibes",
             "States",
             "Moods",
-            "Shared intensities"
+            "Shared intensities",
+            "Temporality (slowing time)"
           ]
         },
         {
@@ -516,7 +661,8 @@
             "Social bonds",
             "Spirituality",
             "Ontological security",
-            "Rootedness"
+            "Rootedness",
+            "Genealogy of belonging"
           ]
         }
       ],
@@ -540,6 +686,8 @@
             "Craft",
             "Construction & heritage repair",
             "Technical & digital skills",
+            "Archival & oral history skills",
+            "STEM & literacy/oracy",
             "Practice"
           ]
         },
@@ -573,7 +721,7 @@
             "Water resources",
             "Food",
             "Fuel",
-            "Renewable energy (e.g. festival solar/mobile power hubs)"
+            "Renewable energy (e.g. festival solar/mobile power hubs, all-electric heating)"
           ]
         },
         {
@@ -582,6 +730,7 @@
           "examples": [
             "Air quality regulation",
             "Carbon sequestration",
+            "Embodied carbon preservation",
             "Urban cooling",
             "Flood mitigation",
             "Noise mitigation",
@@ -592,7 +741,7 @@
           "name": "Supporting / Bundled",
           "description": "Essential intermediate services supporting other ecosystem services",
           "examples": [
-            "Habitat provision (e.g. swifts in churches, peregrine falcons on cathedrals, calaminarian grasslands)",
+            "Habitat provision (e.g. swifts in churches, peregrine falcons on cathedrals, calaminarian grasslands, canal biodiversity corridors)",
             "Soil formation",
             "Nutrient cycling"
           ]
@@ -611,7 +760,9 @@
             "Ticket transactions",
             "Property rental or sales",
             "Studio/venue hire",
-            "Equipment hire"
+            "Equipment hire",
+            "Commercial licensing (film/TV locations, archival images)",
+            "Active travel / transport corridors"
           ]
         },
         {
@@ -641,7 +792,7 @@
     {
       "id": "1",
       "name": "Personal Wellbeing",
-      "description": "Umbrella domain strongly correlated with the other 9 domains; uses ONS4 plus Hope and Fair Treatment (also measured via WEMWBS, WHOQOL, PANAS).",
+      "description": "Umbrella domain strongly correlated with the other 9 domains; uses ONS4 plus Hope and Fair Treatment (also measured via WEMWBS, WHOQOL, PANAS). Identified across all 8 case studies as the principal value of ACH work.",
       "subdomains": [
         {
           "id": "1.1",
@@ -1141,96 +1292,302 @@
       ]
     }
   ],
+  "caseStudiesOverview": {
+    "source": "Rypkema, D., & Cotton, K. (2026). ACH Taxonomies Report 4.1: Case Studies (Research Report Series 35/2026).",
+    "keyLessons": [
+      "Across all 8 case studies, 'wellbeing' was identified as the principal value of ACH work, delivered through both intentional programming and passive engagement.",
+      "ACH assets exhibit circular value loops where activities enhance rather than deplete the original asset.",
+      "Many organisations saw intangible assets (founder reputation, community goodwill, music traditions, volunteer networks) as more critical than physical buildings.",
+      "Regardless of size or sector, organisations need a shared taxonomy to attract public/private funding, strengthen credibility, and guide strategic planning.",
+      "In the absence of industry standards, organisations innovate with mixed methods (wellbeing postcards, personal letters, Feeling Words art exercises, Audience Finder, Measure Up)."
+    ]
+  },
   "caseStudies": [
     {
       "id": "cs-1",
-      "organisation": "From the Heart Theatre Company",
-      "source": "Executive Summary (Fig. 3), Reports 3.1, 3.2, 3.3",
-      "stock": "Theatre production about local Midlands history using regional accents ('The Allesley Silas', 'The Bear who went to War'), plus founder networks & organisational knowledge (1.5, 2.1, 2.2)",
-      "enablingActivity": "Co-create, produce, and perform the production (Creation and production; Transmission and engagement)",
-      "culturalActivity": "Audiences attend and local communities co-create (Using and engaging)",
-      "service": "Gain a positive sense of self and authentic regional identity (Identity service)",
-      "benefit": "Increases belonging to place, place satisfaction, and pride in place (5.1, 5.3, 5.4)"
+      "reportNumber": "1.0",
+      "organisation": "Chiswick House and Gardens Trust",
+      "location": "West London",
+      "sectorOrientation": "Heritage",
+      "source": "Report 4.1 (Case Study 1.0), Reports 3.2, 3.3",
+      "summary": "65-acre free-to-access Grade I listed estate (~1 million annual visits) that pivoted from an underperforming monumental House strategy to community-led activation of its Walled Kitchen Garden ('Growing Together') and a £6.4m capital project (Learning Hub + 19 artist studios).",
+      "stock": "65-acre Grade I listed gardens, Chiswick House, conservatory, Walled Kitchen Garden, stables/artist studios, community goodwill, 150+ volunteers, charity partnerships (ASC, Groundworks) (1.2, 1.3, 1.4, 2.1, 2.2)",
+      "enablingActivity": "Rewilding & 17th-century fruit garden restoration; 'Growing Together' & farm-to-plate schools programme; social prescribing; commercial artist studio licensing & café (~50% operating income) (Conservation & identification; Transmission & engagement; Use & trade)",
+      "culturalActivity": "~1 million free annual visits (walking, picnics, markets), seasonal kitchen garden access, and 150+ active volunteers (Using and engaging; Sharing and caring)",
+      "service": "Aesthetic/nature enjoyment, sense of belonging & ownership, horticultural skills/training, commercial/community floorspace, biodiversity & embodied carbon (All 5 service categories)",
+      "benefit": "Reduced isolation & improved relationships (2), physical/mental health (3), participation & volunteering (4), place satisfaction (5), school & volunteer skills (6), local jobs & creative enterprise (9), biodiversity & air quality (8)",
+      "beneficiaries": [
+        "Local residents & general public (~1m visits/yr)",
+        "150+ volunteers (gardeners, beekeepers, guides, archivists)",
+        "Artists, site employees & market traders",
+        "Targeted groups: schools, SEND groups, refugees, mental health/dementia/carer charities, low-income families"
+      ],
+      "measurementMethods": [
+        "Visitor surveys & e-surveys",
+        "Mobile tracking for big data footfall",
+        "Monetary valuation of volunteer time",
+        "Exploring tree canopy & carbon absorption metrics"
+      ],
+      "keyNumbers": [
+        "65 acres free since 1929",
+        "~1 million annual visits",
+        "150+ active volunteers",
+        "£6.4m capital project (19 artist studios + Learning Hub)",
+        "~50% operating income from commercial activities"
+      ]
     },
     {
       "id": "cs-2",
-      "organisation": "Rhiannon Faith Company",
-      "source": "Executive Summary (Fig. 4), Reports 3.2, 3.3",
-      "stock": "The Care Weekender Festival, 'Smack That (A Conversation)', 'A Place to Be', and socially-engaged dance theatre practice (1.5, 2.2, 2.3)",
-      "enablingActivity": "Promote and stage festival/performances; train 12 UK arts venues as J9 domestic abuse safe spaces; include childcare in touring budgets (Transmission and engagement; Creation and production)",
-      "culturalActivity": "People participate in performances, attend health/wellbeing stalls, and go on to volunteer locally (Using and engaging; Sharing and caring)",
-      "service": "Gain knowledge of how to seek mental health support; profound emotional/behavioural response (Capability service; Experiential service)",
-      "benefit": "Better longer-term mental health (3.2), civic engagement & pride (7.1), and fairer earnings/support for touring mothers (10.3)"
+      "reportNumber": "2.0",
+      "organisation": "Liverpool Cathedral",
+      "location": "Liverpool",
+      "sectorOrientation": "Arts, Culture, and Heritage",
+      "source": "Report 4.1 (Case Study 2.0), Reports 3.1, 3.2, 3.3",
+      "summary": "Monumental 20th-century cathedral designed by Giles Gilbert Scott functioning as 'the city's living room' and a free public 'third space'. Uses large-scale art installations ('Museum of the Moon', 'Helios') as a 'permission-giving' gateway to engage the 'messy middle' between culture and faith.",
+      "stock": "Grade I listed 20th-century cathedral & tower, Grand Organ, archives, precinct grounds, choral/spiritual tradition, reputation for innovation, 350+ volunteers, 'Insights' data team (1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3)",
+      "enablingActivity": "£1.2m/yr maintenance & pandemic 3D scan; hosting large-scale art installations (60,000+ visitors); 'The Slavery Truth Project' & Racial Justice Strategy; Micah food bank (400 families/week); tower tours, café & corporate hire (Conservation & identification; Transmission & engagement; Use & trade)",
+      "culturalActivity": "Free public dwelling, daily worship & chaplaincy (10% core worshippers, 40% engage spiritually), attending art/yoga/sleep-out events, 350 volunteers (Using and engaging; Sharing and caring)",
+      "service": "Awe, solace & aesthetic enjoyment, belonging/spirituality/collective memories, innovation & architectural/social justice knowledge, commercial & community floorspace, embodied carbon & meditative grounds (All 5 service categories)",
+      "benefit": "Personal wellbeing & solace (1), social cohesion & intercultural understanding (2), mental health/social prescribing (3), broadening cultural participation (4), social justice education (6), tourism & local employment (9)",
+      "beneficiaries": [
+        "Core worshippers (~10% of visitors)",
+        "Culture-motivated & 'messy middle' visitors (40% light a candle/pray/attend service)",
+        "350+ volunteers",
+        "City of Liverpool residents & deprived wards (Micah food bank)"
+      ],
+      "measurementMethods": [
+        "Automated daily door counters (since May 2018)",
+        "Postcode mapping & commercial spend tracking",
+        "Cathedral consortium 'Audience Finder' survey",
+        "Handwritten prayer card qualitative analysis",
+        "'Measure Up' social value proxy tool"
+      ],
+      "keyNumbers": [
+        "£1.2m annual maintenance budget",
+        "350+ volunteers",
+        "60,000+ visitors to Museum of the Moon",
+        "400 local families/week supported via Micah food bank",
+        "40% of visitors engage in a spiritual act"
+      ]
     },
     {
       "id": "cs-3",
-      "organisation": "Lincoln School of Creative Arts",
-      "source": "Executive Summary (Fig. 5), Report 3.3",
-      "stock": "Creative and cultural knowledge for the 'Nature and Culture for Well-being' unpaid carers project (2.1)",
-      "enablingActivity": "Co-produce creative arts workshops with Lincolnshire County Council (Creation and production; Transmission and engagement)",
-      "culturalActivity": "Unpaid carers create nature-based artworks (Using and engaging)",
-      "service": "Gain feelings of calm, joy, and restoration (Experiential service)",
-      "benefit": "Greater overall personal wellbeing and reduced anxiety/guilt (1.1, 1.3, 1.4)"
+      "reportNumber": "3.0",
+      "organisation": "Rhiannon Faith Company",
+      "location": "Harlow, Essex (and UK national touring)",
+      "sectorOrientation": "Arts",
+      "source": "Executive Summary (Fig. 4), Report 4.1 (Case Study 3.0), Reports 3.2, 3.3",
+      "summary": "Female-led Arts Council England NPO making 'radically tender dance theatre' co-created with people with lived experience of trauma, domestic abuse, and isolation. Operates a unique artist + counsellor co-facilitation model as a frontline creative health intervention.",
+      "stock": "Touring works ('Lay Down Your Burdens', 'DROWNTOWN', 'Smack That', '9 Acts of Care'), 'Harlow Cares' film, Harlow Playhouse, founder Rhiannon Faith, Care Policy, embedded psychologist/counsellor model, GP/Public Health Essex partnerships (1.4, 1.5, 2.1, 2.2, 2.3)",
+      "enablingActivity": "Co-creating flagship & community productions; 'DEEP and WIDE' touring workshops; 'Care Weekender' festival with health stalls; 'Care Cafe' peer groups; training 12 UK arts venues as J9 domestic abuse safe spaces; childcare lines in touring budgets (Creation & production; Transmission & engagement; Use & trade)",
+      "culturalActivity": "Co-creating autobiographical performances, attending workshops & Care Weekender stalls, volunteering & joining the Care House steering group (Using and engaging; Sharing and caring)",
+      "service": "Transformative emotional processing (counsellor-supported), sense of self/belonging/community, upskilling & leadership pathways, touring ticket transactions (Experiential, Identity, Capability, Functional)",
+      "benefit": "'Human regeneration' & resilience (1), reduced isolation & peer networks (2), preventative mental health & NHS avoided costs (3), town-centre placemaking & footfall (5), creative/leadership skills (6), civic activism (7), fair touring support for mothers (10)",
+      "beneficiaries": [
+        "Direct workshop participants (often social prescribing referrals)",
+        "Harlow local audiences & community",
+        "Local domestic abuse & homelessness charities",
+        "Harlow Council & urban regeneration planners",
+        "Public Health Essex & the NHS"
+      ],
+      "measurementMethods": [
+        "Pre/post-workshop Warwick-Edinburgh Mental Well-being Scale (WEMWBS)",
+        "Audience demographic & 1-10 scaled surveys",
+        "Open-ended 'audience postcards' & recorded workshop testimonials",
+        "Custom longitudinal metrics ('pride in Harlow', 'felt connected')"
+      ],
+      "keyNumbers": [
+        "2/3 of 9 Acts of Care participants reported increased personal resilience",
+        "7 participants joined the Care House steering group",
+        "12 UK arts venues trained as J9 safe spaces",
+        "DEEP (6 workshops, 15 people) & WIDE (50 ticket holders) touring model"
+      ]
     },
     {
       "id": "cs-4",
-      "organisation": "Liverpool Cathedral",
-      "source": "Reports 3.1, 3.2, 3.3",
-      "stock": "Grade I listed Cathedral building ('the city's living room'), art installations ('Museum of the Moon', 'Helios'), memorials, and co-created visitor knowledge (1.4, 1.2, 2.1)",
-      "enablingActivity": "Host large-scale installations, run 'The Slavery Truth Project', and support local food insecurity charities (Transmission and engagement; Conservation and identification)",
-      "culturalActivity": "60,000+ visitors gather, socialise, explore architecture/faith, and engage in reflective conversations (Using and engaging; Sharing and caring)",
-      "service": "Awe, spiritual/faith-based experience, intercultural dialogue, and community identity (Experiential service; Identity service)",
-      "benefit": "Stronger social relationships, trust, and community cohesion (2.1, 2.2, 2.4)"
+      "reportNumber": "4.0",
+      "organisation": "The Culture and Nature for Health and Wellbeing Project (Lincoln School of Creative Arts)",
+      "location": "Lincolnshire (Doddington Hall & Green Synergy)",
+      "sectorOrientation": "Arts",
+      "source": "Executive Summary (Fig. 5), Report 4.1 (Case Study 4.0), Report 3.3",
+      "summary": "Co-designed 10-month restorative creative workshop programme for unpaid carers (Lincolnshire County Council, Every-One, Age UK, Catkin, Lincoln School of Creative Arts) comparing a prestigious stately home (Doddington Hall) with an underserved community garden (Green Synergy).",
+      "stock": "Doddington Hall (designated stately home & ancient yew trees), Green Synergy community garden (with underlying Roman mosaics), co-created botanical artworks, multi-agency partnerships, 'Community Connectors' ('The Maureens') (1.2, 1.3, 1.4, 1.5, 2.1, 2.2)",
+      "enablingActivity": "Co-producing 10 monthly 4.5-hour creative workshops (print-making, leaf hammering, wreaths, mosaics); publishing downloadable mindfulness PDFs; training 12 support workers across two cohorts (Creation & production; Transmission & engagement)",
+      "culturalActivity": "Unpaid carers creating nature-based artworks, mindful birding & touching ancient trees, reclaiming spaces previously felt 'not for me', and exhibiting artwork to policymakers (Using and engaging; Sharing and caring)",
+      "service": "Restorative respite, calm & 'childlike joy' (Experiential), creative skill development & pride (Capability), safe peer support holding space for joy and grief (Identity)",
+      "benefit": "Enhanced personal wellbeing, reduced guilt & anxiety (1.1, 1.3, 1.4), peer community & improved family/carer relationships ('I feel like I've got my husband back') (2.1), burnout prevention & lower stress/blood pressure (3.1, 3.2)",
+      "beneficiaries": [
+        "Primary: Unpaid carers & 12 trained support workers",
+        "Secondary: Cared-for family members & wider households",
+        "Tertiary: Doddington Hall, Green Synergy, artists (Catkin), healthcare/voluntary professionals, University of Lincoln & County Council"
+      ],
+      "measurementMethods": [
+        "'Feeling Words' + oil pastel visual art exercise (Phase 1)",
+        "57 handwritten personal letters on high-quality stationery capturing household knock-on effects",
+        "'Impactosaurus' digital survey tool (Phase 2 comparison)",
+        "Critique of rigid KPIs (e.g. a carer gaining confidence to visit a GP skewing 'reduced GP visits')"
+      ],
+      "keyNumbers": [
+        "10 monthly sessions (10:00 AM - 2:30 PM co-designed timing)",
+        "2 contrasting sites (Doddington Hall & Green Synergy)",
+        "12 support workers trained (2 cohorts)",
+        "57 personal evaluation letters received"
+      ]
     },
     {
       "id": "cs-5",
-      "organisation": "Chiswick House and Gardens Trust",
-      "source": "Reports 3.2, 3.3",
-      "stock": "Neo-Palladian villa, Grade I listed 65-acre gardens, and walled kitchen garden (1.2, 1.3, 1.4)",
-      "enablingActivity": "Maintain open access and co-design 'Growing Together' participatory creative/gardening programmes with West London charities (Conservation and identification; Transmission and engagement)",
-      "culturalActivity": "Underserved communities visit, garden, and volunteer as guides, beekeepers, archivists, and rangers; local residents also benefit passively by walking past (Using and engaging; Sharing and caring)",
-      "service": "Restorative sensory/nature experience, skills exchange, and local identity (Experiential, Capability, Identity services)",
-      "benefit": "Increased participation, engagement, satisfaction with time use, and volunteering (4.1, 4.2, 4.3, 4.4)"
+      "reportNumber": "5.0",
+      "organisation": "From the Heart Theatre Company",
+      "location": "Coventry & English Midlands",
+      "sectorOrientation": "Arts",
+      "source": "Executive Summary (Fig. 3), Report 4.1 (Case Study 5.0), Reports 3.1, 3.2, 3.3",
+      "summary": "Coventry-based theatre company founded by Alan Pollock ('Made in the Midlands') fusing professional theatrical frameworks with hyperlocal community co-creation ('within two miles') to champion regional identity in England's 'flyover region'.",
+      "stock": "The Albany Theatre & partner venues, completed show IP ('The Allesley Silas', 'The Bear Who Went to War'), Midlands local talent pool, founder Alan Pollock's cultural capital & networks, accumulated co-creation practice (1.4, 1.5, 2.1, 2.2)",
+      "enablingActivity": "Professional theatrical production & community co-creation; hyperlocal casting & hands-on training (puppetry, set design, music); strategic partnerships (Belgrade Theatre, Warwickshire Libraries); raising £250k over 5 years; ticketing & multi-venue staging (Creation & production; Transmission & engagement; Use & trade)",
+      "culturalActivity": "Audiences seeing Midlands lives/accents on stage; diverse residents (Polish community, Iraqi/Ukrainian refugees, working-class families) co-creating and performing (Using and engaging)",
+      "service": "Profoundly affirming emotional/aesthetic experience (Experiential), validated regional identity & belonging (Identity), paid work & theatrical craft upskilling (Capability), local venue revenue & ticket sales (Functional)",
+      "benefit": "Post-lockdown wellbeing & confidence (1), cross-community cohesion & validation ('Thank you for telling our story') (2.4), lasting sense of place & pride (5.1, 5.3, 5.4), creative career progression (3 community actors signed agents) (6.1), economic spillovers (related novel hit #1 on Amazon) (9)",
+      "beneficiaries": [
+        "Diverse local communities (Coventry, Bedworth, Nuneaton, Polish & refugee communities)",
+        "Midlands-based creative professionals (talent retention)",
+        "Theatre audiences",
+        "Partner venues (Belgrade Theatre, Albany Theatre, local libraries)"
+      ],
+      "measurementMethods": [
+        "Qualitative audience Q&As & participant testimonials",
+        "Tracking direct career outcomes (actors securing agents/TV roles)",
+        "Ticket sales & tangential economic spillovers (Amazon book chart spike)"
+      ],
+      "keyNumbers": [
+        "£250,000 raised over 5 years (£80,000 per major project)",
+        "Hyperlocal casting within 2 miles of story setting",
+        "3 community actors secured professional agents",
+        "Related book hit #1 on Amazon chart"
+      ]
     },
     {
       "id": "cs-6",
-      "organisation": "Tiger Bay and the World Foundation",
-      "source": "Reports 3.1, 3.2, 3.3",
-      "stock": "Oral history recordings, archival photographs, and precarious tacit memories of Cardiff Docklands' global diaspora (1.1, 2.1)",
-      "enablingActivity": "Record/archive oral histories, curate exhibitions, train volunteers, and co-create DARPL school curriculum materials (Conservation and identification; Transmission and engagement)",
-      "culturalActivity": "Young people, students, residents, and global diaspora learn, volunteer, and research family/social history (Using and engaging; Sharing and caring)",
-      "service": "Archival/oral history skills transfer and critical reflection on historic inequalities (Capability service; Experiential & Identity services)",
-      "benefit": "Knowledge and skills, training, and personal development (6.1, 6.2, 6.4)"
+      "reportNumber": "6.0",
+      "organisation": "Canal and River Trust",
+      "location": "England and Wales (2,000-mile network)",
+      "sectorOrientation": "Heritage and Culture",
+      "source": "Report 4.1 (Case Study 6.0), Reports 3.1, 3.2, 3.3",
+      "summary": "Major 'waterways and well-being' charity managing 2,000 miles of historic canals, 2,700+ heritage assets, 1,800+ staff, and 5,500 volunteers. Pioneers joint Natural Capital and Cultural Heritage Capital accounting across blue/green corridors.",
+      "stock": "2,000-mile historic canal/river network, locks/bridges/aqueducts, towpaths, reservoirs, 2,700+ heritage assets, archives, canal oral histories/music, 'Life's Better by Water' brand, 5,500 volunteers, specialist lock/engineering skills (1.1, 1.2, 1.3, 1.4, 1.6, 2.1, 2.2, 2.3)",
+      "enablingActivity": "Dredging, lock repair & urban flood management; STEM/museum education & 'Let's Fish'; natural capital accounting; boat licensing (14% of income), dock rentals, EV charging (Ionity), & film/TV location hire ('Peaky Blinders', 'Slow Horses') (Conservation & identification; Transmission & engagement; Use & trade)",
+      "culturalActivity": "Free towpath walking/cycling/commuting (up to 70,000 daily users in hotspots), boating, angling, museum visits, Victorian reenactments, 5,500 volunteers, £6.7m fundraising (Using and engaging; Sharing and caring)",
+      "service": "Calming sensory 'blue space' & slower temporality (Experiential), canal community identity & ontological security (Identity), STEM & heritage boat repair skills (Capability), active travel/licensing/floorspace (Functional), flood mitigation, biodiversity corridors & embodied carbon (Environmental)",
+      "benefit": "Physical/mental health & blue-space social prescribing (1, 3), intergenerational family bonding & local identity (2, 5), recreation & volunteer fulfilment (4), STEM/vocational skills (6), local business spillovers & employment (9), progressive pay equity (-14.44% median gender pay gap) (10.3), priority species & flood defence (8)",
+      "beneficiaries": [
+        "Local residents & free towpath commuters/joggers/dog walkers",
+        "Boating community & industrial heritage enthusiasts",
+        "5,500 volunteers",
+        "Families (40% of museum visitors, 'grandparents' destination')",
+        "Film/TV creative industries & canal-side businesses",
+        "The natural environment (biodiversity)"
+      ],
+      "measurementMethods": [
+        "Natural Capital Accounting & Ecosystem Services Framework (ONS guidance)",
+        "SIC-SOC input-output modelling for GVA & employment",
+        "Waterways Engagement Monitor Survey (20,000 responses/year)",
+        "Towpath footfall counters (e.g. 70,000 daily users)",
+        "UCL & University of Exeter research projects separating Natural vs. Cultural Capital to prevent double counting"
+      ],
+      "keyNumbers": [
+        "2,000 miles of waterways & 2,700+ heritage assets",
+        "£233m+ annual revenue & £1bn+ fixed assets",
+        "1,800+ staff (-14.44% median gender pay gap) & 5,500 volunteers",
+        "20,000 annual survey responses",
+        "14% annual income from boating; £6.7m raised via donations/legacies"
+      ]
     },
     {
       "id": "cs-7",
-      "organisation": "The National Poetry Centre (Leeds)",
-      "source": "Reports 3.1, 3.2, 3.3",
-      "stock": "Redeveloped Trinity St David's listed disused church and national/international poetry networks (1.2, 1.4, 2.2)",
-      "enablingActivity": "£20m sustainable adaptive reuse of historic building and forging connections between poets, audiences, and reading groups (Conservation and identification; Transmission and engagement)",
-      "culturalActivity": "Audiences and volunteers create, share, and discuss poetry together (Using and engaging; Sharing and caring)",
-      "service": "Shared collective affect/atmospheres, community identity, and environmental conservation (Experiential, Identity, Environmental services)",
-      "benefit": "Reduced embodied carbon, energy use, and landfill (8.1, 8.2, 8.3); reduced loneliness via volunteering (2.3)"
+      "reportNumber": "7.0",
+      "organisation": "Tiger Bay and the World Foundation",
+      "location": "Butetown, Cardiff, Wales",
+      "sectorOrientation": "Heritage",
+      "source": "Report 4.1 (Case Study 7.0), Reports 3.1, 3.2, 3.3",
+      "summary": "Community-led anti-colonial heritage initiative preserving the multicultural history of Wales's oldest docklands community (50+ nationalities) through ~7,000 historic photographs and oral histories, advancing Wales's 'Nation of Sanctuary' and Well-being of Future Generations Act.",
+      "stock": "Digital collection of 6,940+ historic photographs, oral history recordings & transcripts, physical archive at Glamorgan Archives, Omeka Dublin Core platform, precarious diaspora memories, ~200 volunteers (~24 active), Cardiff University/DARPL/sports partnerships (1.1, 2.1, 2.2, 2.3)",
+      "enablingActivity": "Cataloguing & digitising archives into Dublin Core; curating Museum of Cardiff & Senedd exhibitions; co-creating DARPL anti-racist school curricula; MBA student digital strategy reviews (Conservation & identification; Transmission & engagement)",
+      "culturalActivity": "Global diaspora & academic digital research, youth sporting heritage projects (boxing, kayaking), audio/walking tours (Wales's first purpose-built mosque), volunteer archival & oral history training (Using and engaging; Sharing and caring)",
+      "service": "Historical appreciation & empathy (Experiential), 'genealogy of belonging' & diaspora/migrant inclusion (Identity), professional archival/oral history skills & international scholarly access (Capability), commercial licensing fees supporting archive upkeep (Functional)",
+      "benefit": "Personal wellbeing & youth engagement (1), inclusive Welsh identity, empathy & community cohesion (2.4), professional archival training & anti-racist public education (6.1, 6.2, 6.4)",
+      "beneficiaries": [
+        "Butetown & Cardiff local residents",
+        "Global Tiger Bay diaspora",
+        "International academics & remote researchers",
+        "University student & community volunteers (~200 base)",
+        "Young people, migrants/refugees, & faith groups"
+      ],
+      "measurementMethods": [
+        "Website analytics (Google Analytics with MBA students)",
+        "Number of schools using curriculum materials",
+        "Exhibition attendance tracking",
+        "Noted challenge: translating qualitative 'belonging' and 'empathy' into policymaker metrics"
+      ],
+      "keyNumbers": [
+        "6,940+ digitised historic photographs",
+        "50+ nationalities documented",
+        "2 paid staff, 6 trustees, ~200 volunteers (~24 active)",
+        "Aligned with Wales's Well-being of Future Generations Act"
+      ]
     },
     {
       "id": "cs-8",
-      "organisation": "Canal and River Trust",
-      "source": "Reports 3.1, 3.2, 3.3",
-      "stock": "Historic canal network, locks, canal-side sensory gardens, tacit lock-maintenance knowledge, and specialised equipment (1.3, 1.4, 1.6, 2.1)",
-      "enablingActivity": "Maintain waterways and sensory gardens; employ 1,800+ staff with progressive pay equity (Conservation and identification; Use and trade)",
-      "culturalActivity": "Public visits waterways/sensory gardens for recreation and wellbeing (Using and engaging)",
-      "service": "Sensory regulation, heritage skills activation, and employment/remuneration (Experiential, Capability, Functional services)",
-      "benefit": "Equitable earnings (-14.44% median gender pay gap in favour of female colleagues) (10.1, 10.3) and physical/mental health (3.1, 3.2)"
+      "reportNumber": "8.0",
+      "organisation": "The National Poetry Centre",
+      "location": "Leeds (Leeds Innovation Arc)",
+      "sectorOrientation": "Arts and Heritage",
+      "source": "Report 4.1 (Case Study 8.0), Reports 3.1, 3.2, 3.3",
+      "summary": "£20m startup national cultural HQ outside London (brainchild of Poet Laureate Simon Armitage, opening ~2028) rescuing Grade II listed Trinity St David's church as a free 'third space' for poetry, literacy, creative health ('poetic prescription'), and regional regeneration.",
+      "stock": "Grade II listed Trinity St David's church, National Poetry Archives (physical & digital), shared workspace & library, Simon Armitage's laureateship & reputation, University of Leeds & Leeds City Council partnerships, 1,500-year British poetry heritage (1.1, 1.2, 1.4, 2.1, 2.2, 2.3)",
+      "enablingActivity": "£20m sustainable all-electric adaptive reuse of listed church; schools literacy & oracy programmes; NHS 'Hope Collective' creative health pilot; Oxford University 'Unspoken Word' trauma research; café, bookshop & event hire (Conservation & identification; Transmission & engagement; Use & trade)",
+      "culturalActivity": "Free public dwell space, open-mic nights, poetry prizes, exhibitions, writing & sharing poems in NHS/community groups, volunteering (Using and engaging; Sharing and caring)",
+      "service": "Aesthetic joy & 'poetic prescription' emotional support (Experiential), national HQ belonging & diverse UK representation (Identity), literacy, oracy & employability skills (Capability), 40 permanent jobs + 100+ freelance contracts/yr & community workspace (Functional), embodied carbon preservation & zero-gas electrification (Environmental)",
+      "benefit": "Improved mood, wellness & preventative NHS savings (1, 3.2), reduced loneliness & inclusive cultural ownership (2.3, 2.4), youth literacy/oracy & life chances (6.1, 6.4), £82m 15-year economic impact (BCR > 2.0) & regional 'Levelling Up' (9), embodied carbon & active travel (8.1, 8.2, 8.5)",
+      "beneficiaries": [
+        "Leeds residents (especially deprived wards)",
+        "Poets, small presses & literary organisations",
+        "School children & young people",
+        "NHS service users & staff (Southwest Yorkshire Partnership Trust)",
+        "National & international visitors/academics"
+      ],
+      "measurementMethods": [
+        "Santec Economic Impact Study (BCR > 2.0; £82m over 15 years)",
+        "NHS Hope Collective mood/wellness pilot metrics",
+        "Oxford University 'Unspoken Word' research",
+        "Noted Green Book challenge: standard BCR methodologies favour high-growth cities (London) over regional cities like Leeds"
+      ],
+      "keyNumbers": [
+        "£20m capital budget (expected completion early 2028)",
+        "£82m estimated 15-year economic impact",
+        "Benefit-Cost Ratio (BCR) > 2.0",
+        "40 permanent jobs + 100+ freelance contracts annually"
+      ]
     },
     {
       "id": "cs-9",
-      "organisation": "Museum of Liverpool - The Hartley Hut (Illustrative Example)",
+      "reportNumber": "Illustrative",
+      "organisation": "Museum of Liverpool - The Hartley Hut",
+      "location": "Liverpool Waterfront",
+      "sectorOrientation": "Heritage",
       "source": "Report 3.2 (Conclusion)",
+      "summary": "Illustrative example of how community engagement shifted an octagonal granite dockside building from a planned catering lease (functional service) to a 'micro museum' celebrating dock workers' working-class identity.",
       "stock": "Octagonal granite dockside building and newly commissioned artwork using excavated dock pottery fragments (1.4, 1.1)",
-      "enablingActivity": "Shifted from planned catering lease (functional) to community-informed redevelopment as a 'micro museum' (Conservation and identification; Transmission and engagement)",
+      "enablingActivity": "Shifted from planned catering lease to community-informed redevelopment as a 'micro museum' (Conservation and identification; Transmission and engagement)",
       "culturalActivity": "Visitors discover, learn, and participate in dockside working history (Using and engaging)",
       "service": "Aesthetic experience, sense of place, and sense of history (Experiential & Identity services)",
-      "benefit": "Enhanced belonging and pride in place (5.3, 5.4)"
+      "benefit": "Enhanced belonging and pride in place (5.3, 5.4)",
+      "beneficiaries": [
+        "Local Liverpool waterfront communities",
+        "Museum visitors and tourists"
+      ],
+      "measurementMethods": [
+        "Community consultation & qualitative memory gathering"
+      ],
+      "keyNumbers": []
     }
   ],
   "valuationEvidenceExamples": {

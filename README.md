@@ -1,6 +1,6 @@
 # ACH Taxonomies Explorer
 
-An interactive, static React + TypeScript + Tailwind CSS v4 + D3 web application for exploring the **Historic England / DCMS / AHRC Arts, Culture and Heritage (ACH) Taxonomies Project** and **Culture and Heritage Capital (CHC) Cascade Model** (Leeson, 2026 · Schema `v2.0.0`).
+An interactive, static React + TypeScript + Tailwind CSS v4 + D3 web application for exploring the **Historic England / DCMS / AHRC Arts, Culture and Heritage (ACH) Taxonomies Project** and **Culture and Heritage Capital (CHC) Cascade Model** (Leeson, 2026 · Schema `v3.0.0`).
 
 Designed for heritage practitioners, cultural policy analysts, economists, and researchers preparing HM Treasury Green Book business cases, evaluations, and Linked Open Data mappings.
 

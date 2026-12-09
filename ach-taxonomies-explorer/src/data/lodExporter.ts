@@ -142,7 +142,7 @@ export function generateTurtle(scope: LodScope = 'full'): string {
     `    dcterms:title "Arts, Culture and Heritage (ACH) Taxonomies Framework"@en ;`,
     `    dcterms:description "${escapeTurtle(taxonomyData.metadata.funding)}"@en ;`,
     `    dcterms:source <${taxonomyData.metadata.hubUrl}> ;`,
-    `    skos:editorialNote "${escapeTurtle(taxonomyData.conceptualNotes.nonLinearity)}"@en ;`,
+    `    skos:editorialNote "${escapeTurtle(taxonomyData.conceptualNotes.nonLinearityAndCircularity)}"@en ;`,
     `    skos:hasTopConcept ach:Stocks, ach:Activities, ach:Services, ach:Benefits .`,
     ``,
   ];
@@ -349,7 +349,7 @@ export function generateJsonLd(scope: LodScope = 'full'): string {
       'dcterms:description': taxonomyData.metadata.funding,
       'dcterms:source': taxonomyData.metadata.hubUrl,
       'ach:schemaVersion': taxonomyData.metadata.schemaVersion,
-      'skos:editorialNote': taxonomyData.conceptualNotes.nonLinearity,
+      'skos:editorialNote': taxonomyData.conceptualNotes.nonLinearityAndCircularity,
     },
   ];
 
