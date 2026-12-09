@@ -254,37 +254,41 @@ export function App() {
           className="h-1 w-full bg-gradient-to-r from-slate-900 via-amber-600 via-teal-600 to-emerald-700"
         />
         {/* Masthead */}
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 pt-3.5 pb-2.5 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 pt-3 pb-2 sm:gap-4 sm:px-6 sm:pt-3.5 sm:pb-2.5 lg:px-8">
           <button
             id="tour-brand"
             type="button"
             onClick={() => handleNavigate('cascade')}
-            className="flex items-center gap-3 text-left"
+            className="flex min-w-0 items-center gap-2 text-left sm:gap-3"
           >
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-900 text-xs font-bold tracking-wider text-white">
+            <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-slate-900 text-[11px] font-bold tracking-wider text-white sm:h-9 sm:w-9 sm:text-xs">
               ACH
             </div>
-            <div>
+            <div className="min-w-0">
               <div className="flex items-center gap-2">
-                <span className="font-serif text-base font-semibold tracking-tight text-slate-900">
+                <span className="truncate font-serif text-sm font-semibold tracking-tight text-slate-900 sm:hidden">
+                  ACH Taxonomies
+                </span>
+                <span className="hidden font-serif text-base font-semibold tracking-tight text-slate-900 sm:inline">
                   ACH Taxonomies Explorer
                 </span>
                 <span className="hidden rounded-full border border-stone-200 bg-stone-100 px-2 py-0.5 text-[10px] font-semibold text-slate-600 sm:inline-block">
                   v{taxonomyData.metadata.schemaVersion}
                 </span>
               </div>
-              <span className="block text-[11px] font-medium text-slate-500">
+              <span className="hidden text-[11px] font-medium text-slate-500 sm:block">
                 Culture &amp; Heritage Capital (CHC) Framework · Historic England
               </span>
             </div>
           </button>
 
-          <div id="tour-utilities" className="flex items-center gap-1.5 sm:gap-2">
+          <div id="tour-utilities" className="flex shrink-0 items-center gap-1 sm:gap-2">
             <button
               type="button"
               onClick={() => setIsPaletteOpen(true)}
+              aria-label="Global search"
               title="Global search (Cmd/Ctrl + K)"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-xs font-medium text-slate-700 transition hover:border-stone-300 hover:bg-stone-100"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-stone-50 px-2 py-1.5 text-xs font-medium text-slate-700 transition hover:border-stone-300 hover:bg-stone-100 sm:px-2.5"
             >
               <Search className="h-3.5 w-3.5" aria-hidden="true" />
               <span className="hidden lg:inline">Search</span>
@@ -295,8 +299,9 @@ export function App() {
             <button
               type="button"
               onClick={() => setIsGlossaryOpen(true)}
+              aria-label="Open plain-language glossary"
               title="Open plain-language glossary"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-stone-300 hover:bg-stone-50"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-stone-300 hover:bg-stone-50 sm:px-2.5"
             >
               <BookA className="h-3.5 w-3.5" aria-hidden="true" />
               <span className="hidden md:inline">Glossary</span>
@@ -305,8 +310,9 @@ export function App() {
             <button
               type="button"
               onClick={handleCopyShareLink}
+              aria-label="Copy shareable link"
               title="Copy deep link to current view and selection"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-stone-300 hover:bg-stone-50 hover:text-slate-900"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-stone-300 hover:bg-stone-50 hover:text-slate-900 sm:px-2.5"
             >
               {copiedLink ? (
                 <Check className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />

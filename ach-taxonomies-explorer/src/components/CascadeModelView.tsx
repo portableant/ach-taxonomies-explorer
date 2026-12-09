@@ -65,12 +65,18 @@ export function CascadeModelView({ onNavigate }: CascadeModelViewProps) {
       >
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl space-y-3">
-            <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-stone-200 bg-stone-100 px-3 py-1 text-xs font-medium tracking-wide text-slate-700 uppercase">
+            <div className="inline-flex flex-wrap items-center gap-x-1.5 gap-y-0.5 rounded-full border border-stone-200 bg-stone-100 px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-slate-700 uppercase sm:gap-2 sm:px-3 sm:py-1 sm:text-xs">
               <span>Historic England · DCMS · AHRC</span>
               <span aria-hidden="true">·</span>
-              <span>{taxonomyData.metadata.projectTimeline}</span>
+              <span className="sm:hidden">2023–2026</span>
+              <span className="hidden sm:inline">
+                {taxonomyData.metadata.projectTimeline}
+              </span>
               <span aria-hidden="true">·</span>
-              <span>Schema v{taxonomyData.metadata.schemaVersion}</span>
+              <span className="sm:hidden">v{taxonomyData.metadata.schemaVersion}</span>
+              <span className="hidden sm:inline">
+                Schema v{taxonomyData.metadata.schemaVersion}
+              </span>
             </div>
             <h1
               id="cascade-hero-title"
