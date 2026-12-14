@@ -46,7 +46,7 @@ const STOCK_CATEGORY_CATALOG: Record<
 > = {
   historic_building: {
     label: 'Historic Building',
-    defaultArchetypeId: 'place-of-worship',
+    defaultArchetypeId: '',
     pressures: [
       'Roof water ingress',
       'Masonry spalling & salt decay',
