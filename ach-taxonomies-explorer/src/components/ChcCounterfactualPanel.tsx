@@ -198,32 +198,12 @@ function formatGbp(value: number): string {
   }).format(value);
 }
 
-function loadDraft(): DraftState {
-  if (typeof window === 'undefined') return DEFAULT_DRAFT;
+function clearLegacyDraftStorage(): void {
+  if (typeof window === 'undefined') return;
   try {
-    const raw = window.localStorage.getItem(DRAFT_STORAGE_KEY);
-    if (!raw) return DEFAULT_DRAFT;
-    const parsed = JSON.parse(raw) as Partial<DraftState>;
-    return {
-      ...DEFAULT_DRAFT,
-      ...parsed,
-      pressures: Array.isArray(parsed.pressures) ? parsed.pressures : DEFAULT_DRAFT.pressures,
-      interventions: Array.isArray(parsed.interventions)
-        ? parsed.interventions
-        : DEFAULT_DRAFT.interventions,
-      serviceFlows: Array.isArray(parsed.serviceFlows)
-        ? parsed.serviceFlows
-        : DEFAULT_DRAFT.serviceFlows,
-      benefitPathways: Array.isArray(parsed.benefitPathways)
-        ? parsed.benefitPathways
-        : DEFAULT_DRAFT.benefitPathways,
-      damageCurve: {
-        ...DEFAULT_DRAFT.damageCurve,
-        ...(parsed.damageCurve ?? {}),
-      },
-    };
+    window.localStorage.removeItem(DRAFT_STORAGE_KEY);
   } catch {
-    return DEFAULT_DRAFT;
+    // Ignore storage errors
   }
 }
 
@@ -351,7 +331,7 @@ const DELAY_CURVE_PRESETS: { label: string; k: number }[] = [
 ];
 
 export function ChcCounterfactualPanel() {
-  const [draft, setDraft] = useState<DraftState>(loadDraft);
+  const [draft, setDraft] = useState<DraftState>(() => ({ ...DEFAULT_DRAFT }));
   const [situation, setSituation] = useState<FormulaSituation>('uplift');
   const [guardrailsExpanded, setGuardrailsExpanded] = useState(false);
   const [copiedLink, setCopiedLink] = useState(false);
@@ -379,12 +359,8 @@ export function ChcCounterfactualPanel() {
     activeHighlights.includes(key);
 
   useEffect(() => {
-    try {
-      window.localStorage.setItem(DRAFT_STORAGE_KEY, JSON.stringify(draft));
-    } catch {
-      // Ignore storage quota errors
-    }
-  }, [draft]);
+    clearLegacyDraftStorage();
+  }, []);
 
   const parsedN = useMemo(() => {
     const num = Number(draft.annualWelfareValueN);
