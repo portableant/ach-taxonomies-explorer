@@ -19,6 +19,7 @@ const VALID_VIEWS = new Set<AppView>([
   'timeline',
   'lod',
   'pathway',
+  'counterfactual',
   'evidence',
 ]);
 

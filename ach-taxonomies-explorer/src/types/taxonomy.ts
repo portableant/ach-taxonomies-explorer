@@ -227,6 +227,7 @@ export type AppView =
   | 'timeline'
   | 'lod'
   | 'pathway'
+  | 'counterfactual'
   | 'evidence';
 
 export interface CaseStudyLinks {

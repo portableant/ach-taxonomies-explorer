@@ -57,6 +57,11 @@ const EvidenceLibraryView = lazy(() =>
     default: m.EvidenceLibraryView,
   }))
 );
+const ChcCounterfactualPanel = lazy(() =>
+  import('./components/ChcCounterfactualPanel').then((m) => ({
+    default: m.ChcCounterfactualPanel,
+  }))
+);
 
 const NAV_ITEMS: {
   id: AppView;
@@ -92,6 +97,11 @@ const NAV_ITEMS: {
     id: 'pathway',
     label: 'Pathway Builder',
     icon: Compass,
+  },
+  {
+    id: 'counterfactual',
+    label: 'CHC Seed Builder',
+    icon: Link2,
   },
   {
     id: 'evidence',
@@ -407,6 +417,9 @@ export function App() {
           >
             {activeView === 'cascade' && (
               <CascadeModelView key={`c-${viewKey}`} onNavigate={handleNavigate} />
+            )}
+            {activeView === 'counterfactual' && (
+              <ChcCounterfactualPanel key={`cf-${viewKey}`} />
             )}
             {activeView === 'explorer' && (
               <TaxonomyExplorerView
